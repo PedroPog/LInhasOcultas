@@ -1,0 +1,50 @@
+{
+    "activeFile": "mapa_oeste.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "mapa_oeste.tmx": {
+            "scale": 0.8015625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 319.3762183235868,
+                "y": 352.4366471734893
+            }
+        },
+        "mapa_oeste.tmx#TilesetTeste": {
+            "scaleInDock": 1
+        },
+        "mapa_teste.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 142.66666666666666,
+                "y": 187.66666666666663
+            }
+        },
+        "mapa_teste.tmx#TilesetTeste": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "D:/projeto fatec/LInhasOcultas/Mapas/mapas_exportados",
+    "last.imagePath": "D:/projeto fatec/LInhasOcultas/Mapas/assets",
+    "map.height": 12,
+    "map.lastUsedExportFilter": "Arquivos de mapa JSON (*.tmj *.json)",
+    "map.lastUsedFormat": "tmx",
+    "map.width": 20,
+    "openFiles": [
+        "mapa_teste.tmx",
+        "mapa_oeste.tmx"
+    ],
+    "project": "sem título.tiled-project",
+    "recentFiles": [
+        "mapa_teste.tmx",
+        "mapa_oeste.tmx"
+    ],
+    "tileset.embedInMap": true
+}

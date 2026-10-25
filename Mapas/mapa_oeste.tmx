@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="20">
+ <editorsettings>
+  <export target="mapas_exportados/mapa_oeste.json" format="json"/>
+ </editorsettings>
+ <tileset firstgid="1" name="TilesetTeste" tilewidth="32" tileheight="32" tilecount="16" columns="4">
+  <image source="assets/tileset_teste_32x32.png" width="128" height="128"/>
+  <tile id="4" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="1" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
+  <tile id="5" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="2" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
+  <tile id="6" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="3" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
+  <tile id="8" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="4" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
+  <tile id="9" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="5" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
+  <tile id="10" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="6" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
+  <tile id="11" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="7" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
+  <tile id="12" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="8" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
+ </tileset>
+ <layer id="1" name="Chao" width="20" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,8,7,7,7,8,1,1,1,1,
+1,4,4,4,4,4,4,4,1,1,1,8,7,7,7,8,1,1,1,1,
+1,4,4,4,14,4,4,4,1,1,1,8,7,7,7,8,1,1,1,1,
+1,4,4,4,4,4,4,4,1,1,1,8,7,7,7,8,1,1,1,1,
+1,4,4,4,4,4,4,4,1,1,1,8,7,7,7,8,1,1,1,1,
+1,1,1,1,1,2,1,1,1,1,1,8,7,7,7,8,1,1,1,8,
+1,1,1,1,1,2,1,1,1,1,1,8,7,7,7,8,1,1,1,8,
+1,1,1,1,1,2,2,2,2,2,2,3,3,3,3,2,1,1,1,8,
+1,1,1,1,1,8,7,7,7,8,2,3,3,3,3,2,2,1,1,8,
+1,1,1,1,1,8,7,7,7,8,1,8,7,7,7,8,2,1,1,8,
+1,1,1,1,1,8,7,7,7,8,1,8,7,7,7,8,2,1,1,8,
+1,1,1,1,1,8,8,8,8,8,1,8,7,7,7,8,2,2,2,2
+</data>
+ </layer>
+ <layer id="2" name="Paredes_e_Obstaculos" width="20" height="12">
+  <data encoding="csv">
+0,6,6,6,0,6,6,6,0,0,0,0,0,0,0,0,0,0,0,0,
+0,5,0,0,11,0,15,5,0,0,0,0,0,0,0,0,0,0,0,0,
+0,5,10,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,5,5,0,0,0,5,5,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,9,9,0,0,0,0,0,0,0,13,13,13,13,13,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,9,0,0,0,0,0,0,0,0,13,13,13,13,13,0,0,0,0,
+0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,13,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="3" name="Interacoes_e_Colisoes">
+  <object id="1" name="SpawnPlayer" type="Spawn" x="576" y="352" width="32" height="32">
+   <properties>
+    <property name="descricao" value="Spawn vindo do mapa leste (mapa_teste)"/>
+   </properties>
+  </object>
+  <object id="2" name="TransicaoParaMapaLeste" type="Transicao" x="608" y="352" width="32" height="32">
+   <properties>
+    <property name="destino" value="mapa_teste"/>
+    <property name="spawnX" type="int" value="32"/>
+    <property name="spawnY" type="int" value="352"/>
+   </properties>
+  </object>
+  <object id="3" name="BauRuinas" type="Interacao" x="128" y="32" width="32" height="32">
+   <properties>
+    <property name="aberto" type="bool" value="false"/>
+    <property name="itemRecompensa" value="Amuleto Antigo"/>
+    <property name="mensagem" value="Voce encontrou um Amuleto Antigo nas ruinas!"/>
+   </properties>
+  </object>
+  <object id="4" name="PlacaArcana" type="Interacao" x="192" y="32" width="32" height="32">
+   <properties>
+    <property name="mensagem" value="A placa emite uma aura misteriosa... Linhas Ocultas estao por perto."/>
+   </properties>
+  </object>
+  <object id="5" name="RioNorteColisao" type="Colisao" x="384" y="0" width="96" height="192">
+   <properties>
+    <property name="intransponivel" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="6" name="RioSulColisao" type="Colisao" x="384" y="288" width="96" height="96">
+   <properties>
+    <property name="intransponivel" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="7" name="CercaNortePonte" type="Colisao" x="352" y="192" width="160" height="32">
+   <properties>
+    <property name="solido" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="8" name="CercaSulPonte" type="Colisao" x="352" y="288" width="160" height="32">
+   <properties>
+    <property name="solido" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="9" name="ParedesRuinas" type="Colisao" x="32" y="0" width="224" height="64">
+   <properties>
+    <property name="solido" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
