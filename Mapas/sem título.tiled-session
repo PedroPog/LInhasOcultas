@@ -22,8 +22,8 @@
             "scale": 1.5,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 142.66666666666666,
-                "y": 187.66666666666663
+                "x": 320,
+                "y": 191.66666666666663
             }
         },
         "mapa_teste.tmx#TilesetTeste": {
