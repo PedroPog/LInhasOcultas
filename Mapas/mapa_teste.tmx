@@ -1,11 +1,48 @@
-<?xml version='1.0' encoding='utf-8'?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="14">
- <editorsettings>
-  <export target="mapas_exportados/mapa_teste.json" format="json" />
- </editorsettings>
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="13">
  <tileset firstgid="1" name="TilesetTeste" tilewidth="32" tileheight="32" tilecount="16" columns="4">
-  <image source="assets/tileset_teste_32x32.png" width="128" height="128" />
- <tile id="4" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="1" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32" /></objectgroup></tile><tile id="5" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="2" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32" /></objectgroup></tile><tile id="6" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="3" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32" /></objectgroup></tile><tile id="8" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="4" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32" /></objectgroup></tile><tile id="9" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="5" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32" /></objectgroup></tile><tile id="10" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="6" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32" /></objectgroup></tile><tile id="11" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="7" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32" /></objectgroup></tile><tile id="12" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="8" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32" /></objectgroup></tile></tileset>
+  <image source="assets/tileset_teste_32x32.png" width="128" height="128"/>
+  <tile id="4" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="5" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="2" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="6" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="3" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="8" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="4" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="9" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="5" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="10" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="6" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="11" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="7" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="12" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="8" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+ </tileset>
  <layer id="1" name="Chao" width="20" height="12">
   <data encoding="csv">
 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
@@ -41,69 +78,67 @@
  <objectgroup id="3" name="Interacoes_e_Colisoes">
   <object id="1" name="SpawnPlayer" type="Spawn" x="320" y="192" width="32" height="32">
    <properties>
-    <property name="descricao" value="Ponto de inicio do jogador" />
+    <property name="descricao" value="Ponto de inicio do jogador"/>
    </properties>
   </object>
   <object id="2" name="BauTesouro" type="Interacao" x="544" y="64" width="32" height="32">
    <properties>
-    <property name="aberto" type="bool" value="false" />
-    <property name="itemRecompensa" value="Chave Dourada" />
-    <property name="mensagem" value="Voce abriu o bau e encontrou uma Chave Dourada!" />
+    <property name="aberto" type="bool" value="false"/>
+    <property name="itemRecompensa" value="Chave Dourada"/>
+    <property name="mensagem" value="Voce abriu o bau e encontrou uma Chave Dourada!"/>
    </properties>
   </object>
   <object id="3" name="PortaCasa" type="Interacao" x="320" y="288" width="32" height="32">
    <properties>
-    <property name="itemNecessario" value="Chave Dourada" />
-    <property name="mensagemTrancada" value="A porta esta trancada. Precisa de uma Chave Dourada!" />
-    <property name="trancada" type="bool" value="true" />
+    <property name="destino" value="mapa_floor"/>
+    <property name="itemNecessario" value="Chave Dourada"/>
+    <property name="mensagemTrancada" value="A porta esta trancada. Precisa de uma Chave Dourada!"/>
+    <property name="spawnX" type="int" value="320"/>
+    <property name="spawnY" type="int" value="320"/>
+    <property name="trancada" type="bool" value="true"/>
    </properties>
   </object>
   <object id="4" name="PlacaMetal" type="Interacao" x="480" y="224" width="32" height="32">
    <properties>
-    <property name="mensagem" value="Voce pisou em uma placa secreta de metal!" />
+    <property name="mensagem" value="Voce pisou em uma placa secreta de metal!"/>
    </properties>
   </object>
   <object id="5" name="CaixasObstaculo" type="Colisao" x="224" y="64" width="32" height="64">
    <properties>
-    <property name="solido" type="bool" value="true" />
+    <property name="solido" type="bool" value="true"/>
    </properties>
   </object>
   <object id="6" name="LagoColisao" type="Colisao" x="32" y="192" width="96" height="128">
    <properties>
-    <property name="intransponivel" type="bool" value="true" />
+    <property name="intransponivel" type="bool" value="true"/>
    </properties>
   </object>
   <object id="7" name="ParedeNorte" type="Colisao" x="192" y="32" width="416" height="32">
    <properties>
-    <property name="solido" type="bool" value="true" />
+    <property name="solido" type="bool" value="true"/>
    </properties>
   </object>
   <object id="8" name="ParedeOeste" type="Colisao" x="192" y="64" width="32" height="224">
    <properties>
-    <property name="solido" type="bool" value="true" />
+    <property name="solido" type="bool" value="true"/>
    </properties>
   </object>
   <object id="9" name="ParedeLeste" type="Colisao" x="576" y="64" width="32" height="224">
    <properties>
-    <property name="solido" type="bool" value="true" />
+    <property name="solido" type="bool" value="true"/>
    </properties>
   </object>
   <object id="10" name="ParedeSulEsquerda" type="Colisao" x="192" y="288" width="128" height="32">
    <properties>
-    <property name="solido" type="bool" value="true" />
+    <property name="solido" type="bool" value="true"/>
    </properties>
   </object>
   <object id="11" name="ParedeSulDireita" type="Colisao" x="352" y="288" width="256" height="32">
    <properties>
-    <property name="solido" type="bool" value="true" />
+    <property name="solido" type="bool" value="true"/>
    </properties>
   </object>
-  <object id="13" name="CercaColisao" type="Colisao" x="32" y="128" width="96" height="32">
-   <properties>
-    <property name="intransponivel" type="bool" value="true" />
-   </properties>
-  </object>
-  <object id="14" name="TransicaoParaMapaOeste" type="Transicao" x="0" y="352" width="32" height="32">
+  <object id="12" name="TransicaoParaMapaOeste" type="Transicao" x="0" y="352" width="32" height="32">
    <properties>
     <property name="destino" value="mapa_oeste"/>
     <property name="spawnX" type="int" value="576"/>

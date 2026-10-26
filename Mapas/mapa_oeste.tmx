@@ -1,18 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="20">
- <editorsettings>
-  <export target="mapas_exportados/mapa_oeste.json" format="json"/>
- </editorsettings>
  <tileset firstgid="1" name="TilesetTeste" tilewidth="32" tileheight="32" tilecount="16" columns="4">
   <image source="assets/tileset_teste_32x32.png" width="128" height="128"/>
-  <tile id="4" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="1" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
-  <tile id="5" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="2" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
-  <tile id="6" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="3" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
-  <tile id="8" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="4" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
-  <tile id="9" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="5" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
-  <tile id="10" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="6" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
-  <tile id="11" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="7" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
-  <tile id="12" type="Colisao" class="Colisao"><objectgroup draworder="index" id="2"><object id="8" name="ColisaoTile" type="Colisao" class="Colisao" x="0" y="0" width="32" height="32"/></objectgroup></tile>
  </tileset>
  <layer id="1" name="Chao" width="20" height="12">
   <data encoding="csv">

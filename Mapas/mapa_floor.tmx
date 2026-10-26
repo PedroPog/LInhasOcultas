@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="10">
+ <tileset firstgid="1" name="TilesetFloor" tilewidth="32" tileheight="32" tilecount="70" columns="10">
+  <image source="assets/tileset_floor_32x32.png" width="320" height="224"/>
+ </tileset>
+ <layer id="1" name="Chao" width="20" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,17,18,1,1,1,1,1,1,1,1,1,1,19,20,1,1,1,
+1,1,1,1,1,1,44,44,44,44,44,44,44,44,1,1,1,1,1,1,
+1,1,1,9,1,1,44,44,44,44,44,44,44,44,1,1,10,1,1,1,
+1,1,1,1,1,1,44,44,44,44,44,44,44,44,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,34,35,1,1,1,1,1,1,1,1,1,
+1,1,1,1,18,1,1,1,1,34,35,1,1,1,1,17,1,1,1,1,
+1,1,1,1,1,1,1,1,1,34,35,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,19,1,1,1,34,35,1,1,1,20,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,34,35,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,9,1,1,34,35,1,1,10,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,34,35,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <layer id="2" name="Paredes_e_Obstaculos" width="20" height="12">
+  <data encoding="csv">
+21,22,21,22,21,22,21,22,21,22,21,22,21,22,21,22,21,22,21,22,
+21,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,22,
+23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,
+21,0,0,0,0,23,0,0,0,0,0,0,0,0,24,0,0,0,0,22,
+23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,
+21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,
+23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,
+21,0,0,26,0,0,0,0,0,0,0,0,0,0,0,0,23,0,0,22,
+23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,
+21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,
+23,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,24,
+21,25,21,25,21,25,21,25,21,0,0,25,21,25,21,25,21,25,21,25
+</data>
+ </layer>
+ <objectgroup id="3" name="Interacoes_e_Colisoes">
+  <object id="1" name="SpawnPlayer" type="Spawn" x="320" y="320" width="32" height="32">
+   <properties>
+    <property name="descricao" value="Ponto de entrada do jogador vindo da casa"/>
+   </properties>
+  </object>
+  <object id="2" name="TransicaoParaMapaTeste" type="Transicao" x="320" y="352" width="32" height="32">
+   <properties>
+    <property name="destino" value="mapa_teste"/>
+    <property name="spawnX" type="int" value="320"/>
+    <property name="spawnY" type="int" value="256"/>
+   </properties>
+  </object>
+  <object id="3" name="AnotacoesHenrique" type="Interacao" x="320" y="64" width="32" height="32">
+   <properties>
+    <property name="mensagem" value="Anotacoes do Vo Henrique: &quot;A arte nunca foi feita para esconder a verdade, mas para revela-la a quem sabe olhar.&quot; Voce encontrou uma pista secreta!"/>
+    <property name="tipo" value="placa"/>
+   </properties>
+  </object>
+  <object id="4" name="BauJardim" type="Interacao" x="448" y="96" width="32" height="32">
+   <properties>
+    <property name="aberto" type="bool" value="false"/>
+    <property name="itemRecompensa" value="Criptex de Madeira"/>
+    <property name="mensagem" value="Voce abriu o bau secreto e encontrou o Criptex de Madeira do Vo Henrique!"/>
+   </properties>
+  </object>
+  <object id="5" name="ParedeNorte" type="Colisao" x="0" y="0" width="640" height="32">
+   <properties>
+    <property name="solido" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="6" name="ParedeOeste" type="Colisao" x="0" y="32" width="32" height="352">
+   <properties>
+    <property name="solido" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="7" name="ParedeLeste" type="Colisao" x="608" y="32" width="32" height="352">
+   <properties>
+    <property name="solido" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="8" name="ParedeSulEsquerda" type="Colisao" x="32" y="352" width="288" height="32">
+   <properties>
+    <property name="solido" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="9" name="ParedeSulDireita" type="Colisao" x="352" y="352" width="256" height="32">
+   <properties>
+    <property name="solido" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

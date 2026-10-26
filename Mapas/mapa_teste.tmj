@@ -579,6 +579,21 @@
               "name": "trancada",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "destino",
+              "type": "string",
+              "value": "mapa_floor"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 320
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 320
             }
           ],
           "rotation": 0,
@@ -731,6 +746,34 @@
           "width": 256,
           "x": 352,
           "y": 288
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "TransicaoParaMapaOeste",
+          "properties": [
+            {
+              "name": "destino",
+              "type": "string",
+              "value": "mapa_oeste"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 576
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 352
+            }
+          ],
+          "rotation": 0,
+          "type": "Transicao",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 352
         }
       ],
       "opacity": 1,
@@ -741,7 +784,7 @@
     }
   ],
   "nextlayerid": 4,
-  "nextobjectid": 12,
+  "nextobjectid": 13,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.11.0",
