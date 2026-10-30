@@ -1,6 +1,7 @@
 {
-    "activeFile": "mapa_oeste.tmx",
+    "activeFile": "mapa_street.tmj",
     "expandedProjectPaths": [
+        "ferramentas",
         "."
     ],
     "file.lastUsedOpenFilter": "Todos os Ficheiros (*)",
@@ -8,40 +9,74 @@
         "": {
             "scaleInDock": 1
         },
-        "mapa_floor.tmx": {
-            "scale": 0.8881510416666667,
+        "mapa_cidade.tmj": {
+            "scale": 0.5,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 319.765430288814,
-                "y": 191.97185163465767
+                "x": 954,
+                "y": 828
             }
+        },
+        "mapa_cidade.tmj#Tileset16": {
+            "scaleInDock": 2
+        },
+        "mapa_floor.tmx": {
+            "scale": 2,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 358,
+                "y": 209
+            }
+        },
+        "mapa_floor.tmx#Tileset16": {
+            "scaleInDock": 1
         },
         "mapa_floor.tmx#TilesetFloor": {
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "mapa_floor.tmx#TilesetFloor 16x": {
+            "scaleInDock": 1
+        },
         "mapa_oeste.tmx": {
-            "scale": 0.8015625,
+            "scale": 1.5,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 363.0409356725147,
-                "y": 276.33528265107213
+                "x": 320.6666666666667,
+                "y": 165.99999999999997
             }
+        },
+        "mapa_oeste.tmx#Tileset16": {
+            "scaleInDock": 1
         },
         "mapa_oeste.tmx#TilesetTeste": {
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "mapa_street.tmj": {
+            "scale": 5.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 712.1818181818182,
+                "y": 313.0909090909091
+            }
+        },
+        "mapa_street.tmj#Tileset16": {
+            "scaleInDock": 3
+        },
         "mapa_teste.tmx": {
             "expandedObjectLayers": [
                 3
             ],
-            "scale": 0.75,
+            "scale": 5.5,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 320.66666666666663,
-                "y": 191.3333333333333
+                "x": 270.54545454545456,
+                "y": 295.6363636363636
             }
+        },
+        "mapa_teste.tmx#Tileset16": {
+            "scaleInDock": 1
         },
         "mapa_teste.tmx#TilesetTeste": {
             "scaleInDock": 1,
@@ -84,22 +119,31 @@
             "scaleInDock": 1
         }
     },
-    "last.exportedFilePath": "/home/desenvolvimento/Documentos/PROJETOS_PESSOAL/Ativos/LInhasOcultas/Mapas/mapas_exportados",
-    "last.imagePath": "D:/projeto fatec/LInhasOcultas/Mapas/assets",
-    "map.height": 12,
+    "last.exportedFilePath": "D:/projeto fatec/LInhasOcultas/Mapas/mapas_exportados",
+    "last.externalTilesetPath": "D:/projeto fatec/LInhasOcultas/Smaug 1/Tilemap",
+    "last.imagePath": "D:/projeto fatec/LInhasOcultas/Smaug 1/Tilemap",
+    "map.height": 45,
     "map.lastUsedExportFilter": "Arquivos de mapa JSON (*.tmj *.json)",
     "map.lastUsedFormat": "json",
-    "map.width": 20,
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 60,
     "openFiles": [
-        "mapa_teste.tmx",
-        "mapa_floor.tmx",
+        "mapa_street.tmj",
         "mapa_oeste.tmx"
     ],
     "project": "sem título.tiled-project",
     "recentFiles": [
-        "mapa_teste.tmx",
+        "mapa_oeste.tmx",
+        "mapa_street.tmj",
         "mapa_floor.tmx",
-        "mapa_oeste.tmx"
+        "mapa_teste.tmx",
+        "mapa_cidade.tmj"
     ],
-    "tileset.embedInMap": true
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFilter": "Todos os Ficheiros (*)",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
 }

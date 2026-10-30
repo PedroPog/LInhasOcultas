@@ -1,38 +1,447 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="10">
- <tileset firstgid="1" name="TilesetFloor" tilewidth="32" tileheight="32" tilecount="70" columns="10">
-  <image source="assets/tileset_floor_32x32.png" width="320" height="224"/>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="40" height="24" tilewidth="16" tileheight="16" infinite="0" nextlayerid="4" nextobjectid="10">
+ <tileset firstgid="1" name="Tileset16" tilewidth="16" tileheight="16" tilecount="520" columns="10">
+  <image source="../assets/tileset_16.png" width="160" height="832"/>
+  <tile id="20" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="21" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="22" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="23" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="24" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="25" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="26" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="27" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="28" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="29" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="36" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="75" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="76" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="77" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="85" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="86" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="87" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="95" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="96" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="97" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="99" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="105" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="106" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="107" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="108" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="115" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="116" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="117" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="118" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="127" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="128" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="135" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="144" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="145" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="146" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="150" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="151" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="152" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="153" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="154" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="157" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="180" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="181" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="182" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="183" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="184" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="185" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="190" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="191" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="192" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="193" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="194" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="195" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="200" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="201" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="202" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="203" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="204" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="205" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="206" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="207" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="210" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="211" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="212" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="213" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="214" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="215" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="216" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="217" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="220" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="221" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="226" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="227" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="230" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="231" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="236" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="237" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
  </tileset>
- <layer id="1" name="Chao" width="20" height="12">
+ <layer id="1" name="Chao" width="40" height="24">
   <data encoding="csv">
-1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
-1,1,1,17,18,1,1,1,1,1,1,1,1,1,1,19,20,1,1,1,
-1,1,1,1,1,1,44,44,44,44,44,44,44,44,1,1,1,1,1,1,
-1,1,1,9,1,1,44,44,44,44,44,44,44,44,1,1,10,1,1,1,
-1,1,1,1,1,1,44,44,44,44,44,44,44,44,1,1,1,1,1,1,
-1,1,1,1,1,1,1,1,1,34,35,1,1,1,1,1,1,1,1,1,
-1,1,1,1,18,1,1,1,1,34,35,1,1,1,1,17,1,1,1,1,
-1,1,1,1,1,1,1,1,1,34,35,1,1,1,1,1,1,1,1,1,
-1,1,1,1,1,19,1,1,1,34,35,1,1,1,20,1,1,1,1,1,
-1,1,1,1,1,1,1,1,1,34,35,1,1,1,1,1,1,1,1,1,
-1,1,1,1,1,1,9,1,1,34,35,1,1,10,1,1,1,1,1,1,
-1,1,1,1,1,1,1,1,1,34,35,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,17,1,18,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,19,1,20,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,9,1,1,1,1,1,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,1,1,1,1,10,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,18,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,17,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,19,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,20,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,9,1,1,1,1,1,34,34,35,35,1,1,1,1,10,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,34,34,35,35,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
 </data>
  </layer>
- <layer id="2" name="Paredes_e_Obstaculos" width="20" height="12">
+ <layer id="2" name="Paredes_e_Obstaculos" width="40" height="24">
   <data encoding="csv">
-21,22,21,22,21,22,21,22,21,22,21,22,21,22,21,22,21,22,21,22,
-21,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,22,
-23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,
-21,0,0,0,0,23,0,0,0,0,0,0,0,0,24,0,0,0,0,22,
-23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,
-21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,
-23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,
-21,0,0,26,0,0,0,0,0,0,0,0,0,0,0,0,23,0,0,22,
-23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,
-21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,
-23,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,24,
-21,25,21,25,21,25,21,25,21,0,0,25,21,25,21,25,21,25,21,25
+21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,
+21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,21,21,22,22,
+21,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,22,
+21,21,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,0,22,22,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+21,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,22,
+21,21,0,0,0,0,0,0,0,0,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,0,0,22,22,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+21,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,22,
+21,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,22,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+21,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,22,
+21,21,0,0,0,0,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,0,0,0,0,0,22,22,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+21,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,22,
+21,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,22,
+23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,
+23,23,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,0,24,24,
+21,21,25,25,21,21,25,25,21,21,25,25,21,21,25,25,21,21,0,0,0,0,25,25,21,21,25,25,21,21,25,25,21,21,25,25,21,21,25,25,
+21,21,25,25,21,21,25,25,21,21,25,25,21,21,25,25,21,21,0,0,0,0,25,25,21,21,25,25,21,21,25,25,21,21,25,25,21,21,25,25
 </data>
  </layer>
  <objectgroup id="3" name="Interacoes_e_Colisoes">

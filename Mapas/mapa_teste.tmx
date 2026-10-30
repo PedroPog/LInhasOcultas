@@ -1,78 +1,2256 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="13">
- <tileset firstgid="1" name="TilesetTeste" tilewidth="32" tileheight="32" tilecount="16" columns="4">
-  <image source="assets/tileset_teste_32x32.png" width="128" height="128"/>
-  <tile id="4" type="Colisao">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="40" height="24" tilewidth="16" tileheight="16" infinite="0" nextlayerid="4" nextobjectid="13">
+ <tileset firstgid="1" name="Tileset16" tilewidth="16" tileheight="16" tilecount="520" columns="10">
+  <image source="../assets/tileset_16.png" width="160" height="832"/>
+  <tile id="20" type="Colisao">
    <objectgroup draworder="index">
-    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
    </objectgroup>
   </tile>
-  <tile id="5" type="Colisao">
+  <tile id="21" type="Colisao">
    <objectgroup draworder="index">
-    <object id="2" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
    </objectgroup>
   </tile>
-  <tile id="6" type="Colisao">
+  <tile id="22" type="Colisao">
    <objectgroup draworder="index">
-    <object id="3" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
    </objectgroup>
   </tile>
-  <tile id="8" type="Colisao">
+  <tile id="23" type="Colisao">
    <objectgroup draworder="index">
-    <object id="4" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
    </objectgroup>
   </tile>
-  <tile id="9" type="Colisao">
+  <tile id="24" type="Colisao">
    <objectgroup draworder="index">
-    <object id="5" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
    </objectgroup>
   </tile>
-  <tile id="10" type="Colisao">
+  <tile id="25" type="Colisao">
    <objectgroup draworder="index">
-    <object id="6" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
    </objectgroup>
   </tile>
-  <tile id="11" type="Colisao">
+  <tile id="26" type="Colisao">
    <objectgroup draworder="index">
-    <object id="7" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
    </objectgroup>
   </tile>
-  <tile id="12" type="Colisao">
+  <tile id="27" type="Colisao">
    <objectgroup draworder="index">
-    <object id="8" name="ColisaoTile" type="Colisao" x="0" y="0" width="32" height="32"/>
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="28" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="29" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="36" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="75" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="76" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="77" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="85" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="86" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="87" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="95" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="96" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="97" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="99" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="105" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="106" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="107" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="108" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="115" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="116" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="117" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="118" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="127" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="128" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="135" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="144" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="145" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="146" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="150" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="151" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="152" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="153" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="154" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="157" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="180" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="181" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="182" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="183" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="184" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="185" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="190" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="191" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="192" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="193" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="194" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="195" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="200" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="201" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="202" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="203" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="204" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="205" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="206" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="207" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="210" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="211" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="212" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="213" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="214" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="215" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="216" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="217" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="220" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="221" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="226" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="227" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="230" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="231" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="236" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="237" type="Colisao">
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="240" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_cornija_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="241" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_cornija_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="242" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_cornija_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="243" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_janela_acesa"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="244" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_janela_arcondicionado"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="245" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_cornija_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="246" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_cornija_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="247" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_cornija_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="248" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_janela_acesa"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="249" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_janela_arcondicionado"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="250" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_parede_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="251" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_janela"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="252" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_parede_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="253" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_janela_tabuas"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="254" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_parede_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="255" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_parede_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="256" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_janela"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="257" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_parede_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="258" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_janela_tabuas"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="259" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_parede_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="260" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_parede_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="261" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_porta_topo"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="262" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_parede_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="263" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_janela_floreira"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="264" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_parede_grafite"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="265" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_parede_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="266" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_porta_topo"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="267" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_parede_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="268" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_janela_floreira"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="269" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_parede_grafite"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="270" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_base_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="271" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_porta_base"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="272" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_base_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="273" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_base_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="274" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_base_porao"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="275" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_base_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="276" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_porta_base"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="277" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_base_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="278" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_base_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="279" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_base_porao"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="280" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_cornija_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="281" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_cornija_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="282" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_cornija_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="283" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_janela_acesa"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="284" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_janela_arcondicionado"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="285" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_cornija_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="286" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_cornija_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="287" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_cornija_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="288" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_janela_acesa"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="289" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_janela_arcondicionado"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="290" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_parede_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="291" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_janela"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="292" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_parede_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="293" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_janela_tabuas"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="294" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_parede_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="295" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_parede_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="296" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_janela"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="297" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_parede_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="298" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_janela_tabuas"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="299" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_parede_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="300" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_parede_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="301" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_porta_topo"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="302" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_parede_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="303" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_janela_floreira"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="304" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_parede_grafite"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="305" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_parede_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="306" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_porta_topo"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="307" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_parede_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="308" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_janela_floreira"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="309" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_parede_grafite"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="310" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_base_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="311" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_porta_base"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="312" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_base_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="313" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_base_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="314" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_base_porao"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="315" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_base_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="316" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_porta_base"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="317" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_base_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="318" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_base_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="319" type="Colisao">
+   <properties>
+    <property name="nome" value="cinza_base_porao"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="320">
+   <properties>
+    <property name="nome" value="toldo_vermelho_0_0"/>
+   </properties>
+  </tile>
+  <tile id="321">
+   <properties>
+    <property name="nome" value="toldo_vermelho_1_0"/>
+   </properties>
+  </tile>
+  <tile id="322">
+   <properties>
+    <property name="nome" value="toldo_vermelho_2_0"/>
+   </properties>
+  </tile>
+  <tile id="323">
+   <properties>
+    <property name="nome" value="toldo_verde_0_0"/>
+   </properties>
+  </tile>
+  <tile id="324">
+   <properties>
+    <property name="nome" value="toldo_verde_1_0"/>
+   </properties>
+  </tile>
+  <tile id="325">
+   <properties>
+    <property name="nome" value="toldo_verde_2_0"/>
+   </properties>
+  </tile>
+  <tile id="326">
+   <properties>
+    <property name="nome" value="toldo_azul_0_0"/>
+   </properties>
+  </tile>
+  <tile id="327">
+   <properties>
+    <property name="nome" value="toldo_azul_1_0"/>
+   </properties>
+  </tile>
+  <tile id="328">
+   <properties>
+    <property name="nome" value="toldo_azul_2_0"/>
+   </properties>
+  </tile>
+  <tile id="329">
+   <properties>
+    <property name="nome" value="neon_open"/>
+   </properties>
+  </tile>
+  <tile id="330" type="Colisao">
+   <properties>
+    <property name="nome" value="vitrine_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="331" type="Colisao">
+   <properties>
+    <property name="nome" value="vitrine_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="332" type="Colisao">
+   <properties>
+    <property name="nome" value="vitrine_2_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="333" type="Colisao">
+   <properties>
+    <property name="nome" value="loja_porta"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="334" type="Colisao">
+   <properties>
+    <property name="nome" value="loja_porta_aberta"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="335" type="Colisao">
+   <properties>
+    <property name="nome" value="porta_enrolar_fechada_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="336" type="Colisao">
+   <properties>
+    <property name="nome" value="porta_enrolar_fechada_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="337" type="Colisao">
+   <properties>
+    <property name="nome" value="porta_enrolar_fechada_2_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="338">
+   <properties>
+    <property name="nome" value="placa_pizza_0_0"/>
+   </properties>
+  </tile>
+  <tile id="339">
+   <properties>
+    <property name="nome" value="placa_pizza_1_0"/>
+   </properties>
+  </tile>
+  <tile id="340">
+   <properties>
+    <property name="nome" value="placa_deli_0_0"/>
+   </properties>
+  </tile>
+  <tile id="341">
+   <properties>
+    <property name="nome" value="placa_deli_1_0"/>
+   </properties>
+  </tile>
+  <tile id="342">
+   <properties>
+    <property name="nome" value="placa_bodega_0_0"/>
+   </properties>
+  </tile>
+  <tile id="343">
+   <properties>
+    <property name="nome" value="placa_bodega_1_0"/>
+   </properties>
+  </tile>
+  <tile id="344">
+   <properties>
+    <property name="nome" value="placa_bar_0_0"/>
+   </properties>
+  </tile>
+  <tile id="345">
+   <properties>
+    <property name="nome" value="placa_bar_1_0"/>
+   </properties>
+  </tile>
+  <tile id="346">
+   <properties>
+    <property name="nome" value="placa_laundry_0_0"/>
+   </properties>
+  </tile>
+  <tile id="347">
+   <properties>
+    <property name="nome" value="placa_laundry_1_0"/>
+   </properties>
+  </tile>
+  <tile id="348">
+   <properties>
+    <property name="nome" value="letreiro_vertical"/>
+   </properties>
+  </tile>
+  <tile id="349">
+   <properties>
+    <property name="nome" value="placa_nome_rua"/>
+   </properties>
+  </tile>
+  <tile id="350" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_sup_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="351" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_sup_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="352" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_sup_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="353" type="Colisao">
+   <properties>
+    <property name="nome" value="chamine"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="354" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_arcondicionado"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="355" type="Colisao">
+   <properties>
+    <property name="nome" value="acesso_telhado_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="356" type="Colisao">
+   <properties>
+    <property name="nome" value="acesso_telhado_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="358">
+   <properties>
+    <property name="nome" value="caixa_dagua_0_0"/>
+   </properties>
+  </tile>
+  <tile id="359">
+   <properties>
+    <property name="nome" value="caixa_dagua_1_0"/>
+   </properties>
+  </tile>
+  <tile id="360" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_meio_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="361" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_meio_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="362" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_meio_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="363" type="Colisao">
+   <properties>
+    <property name="nome" value="respiro"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="364" type="Colisao">
+   <properties>
+    <property name="nome" value="claraboia"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="365" type="Colisao">
+   <properties>
+    <property name="nome" value="acesso_telhado_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="366" type="Colisao">
+   <properties>
+    <property name="nome" value="acesso_telhado_1_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="368">
+   <properties>
+    <property name="nome" value="caixa_dagua_0_1"/>
+   </properties>
+  </tile>
+  <tile id="369">
+   <properties>
+    <property name="nome" value="caixa_dagua_1_1"/>
+   </properties>
+  </tile>
+  <tile id="370" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_inf_esq"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="371" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_inf_meio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="372" type="Colisao">
+   <properties>
+    <property name="nome" value="telhado_inf_dir"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="373">
+   <properties>
+    <property name="nome" value="antena_tv"/>
+   </properties>
+  </tile>
+  <tile id="374">
+   <properties>
+    <property name="nome" value="pombos"/>
+   </properties>
+  </tile>
+  <tile id="378" type="Colisao">
+   <properties>
+    <property name="nome" value="caixa_dagua_0_2"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="379" type="Colisao">
+   <properties>
+    <property name="nome" value="caixa_dagua_1_2"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="380">
+   <properties>
+    <property name="nome" value="escada_incendio_plataforma_esq"/>
+   </properties>
+  </tile>
+  <tile id="381">
+   <properties>
+    <property name="nome" value="escada_incendio_plataforma_meio"/>
+   </properties>
+  </tile>
+  <tile id="382">
+   <properties>
+    <property name="nome" value="escada_incendio_plataforma_dir"/>
+   </properties>
+  </tile>
+  <tile id="383">
+   <properties>
+    <property name="nome" value="escada_incendio_escada"/>
+   </properties>
+  </tile>
+  <tile id="384">
+   <properties>
+    <property name="nome" value="escada_incendio_diagonal"/>
+   </properties>
+  </tile>
+  <tile id="385">
+   <properties>
+    <property name="nome" value="varal_0_0"/>
+   </properties>
+  </tile>
+  <tile id="386">
+   <properties>
+    <property name="nome" value="varal_1_0"/>
+   </properties>
+  </tile>
+  <tile id="387">
+   <properties>
+    <property name="nome" value="varal_2_0"/>
+   </properties>
+  </tile>
+  <tile id="388" type="Colisao">
+   <properties>
+    <property name="nome" value="stoop_topo"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="389">
+   <properties>
+    <property name="nome" value="stoop_degraus"/>
+   </properties>
+  </tile>
+  <tile id="390">
+   <properties>
+    <property name="nome" value="calcada_sup_esq"/>
+   </properties>
+  </tile>
+  <tile id="391">
+   <properties>
+    <property name="nome" value="calcada_sup_meio"/>
+   </properties>
+  </tile>
+  <tile id="392">
+   <properties>
+    <property name="nome" value="calcada_sup_dir"/>
+   </properties>
+  </tile>
+  <tile id="393">
+   <properties>
+    <property name="nome" value="calcada"/>
+   </properties>
+  </tile>
+  <tile id="394">
+   <properties>
+    <property name="nome" value="calcada_rachada"/>
+   </properties>
+  </tile>
+  <tile id="395">
+   <properties>
+    <property name="nome" value="calcada_manchada"/>
+   </properties>
+  </tile>
+  <tile id="396">
+   <properties>
+    <property name="nome" value="canteiro_arvore"/>
+   </properties>
+  </tile>
+  <tile id="397">
+   <properties>
+    <property name="nome" value="grade_metro"/>
+   </properties>
+  </tile>
+  <tile id="398">
+   <properties>
+    <property name="nome" value="porta_porao_fechada_0_0"/>
+   </properties>
+  </tile>
+  <tile id="399">
+   <properties>
+    <property name="nome" value="porta_porao_fechada_1_0"/>
+   </properties>
+  </tile>
+  <tile id="400">
+   <properties>
+    <property name="nome" value="calcada_meio_esq"/>
+   </properties>
+  </tile>
+  <tile id="401">
+   <properties>
+    <property name="nome" value="calcada_meio_meio"/>
+   </properties>
+  </tile>
+  <tile id="402">
+   <properties>
+    <property name="nome" value="calcada_meio_dir"/>
+   </properties>
+  </tile>
+  <tile id="403">
+   <properties>
+    <property name="nome" value="porta_porao_aberta_0_0"/>
+   </properties>
+  </tile>
+  <tile id="404">
+   <properties>
+    <property name="nome" value="porta_porao_aberta_1_0"/>
+   </properties>
+  </tile>
+  <tile id="405">
+   <properties>
+    <property name="nome" value="asfalto_buraco"/>
+   </properties>
+  </tile>
+  <tile id="406">
+   <properties>
+    <property name="nome" value="beco"/>
+   </properties>
+  </tile>
+  <tile id="407">
+   <properties>
+    <property name="nome" value="beco_poca"/>
+   </properties>
+  </tile>
+  <tile id="408">
+   <properties>
+    <property name="nome" value="vapor"/>
+   </properties>
+  </tile>
+  <tile id="409">
+   <properties>
+    <property name="nome" value="lixo_chao"/>
+   </properties>
+  </tile>
+  <tile id="410">
+   <properties>
+    <property name="nome" value="calcada_inf_esq"/>
+   </properties>
+  </tile>
+  <tile id="411">
+   <properties>
+    <property name="nome" value="calcada_inf_meio"/>
+   </properties>
+  </tile>
+  <tile id="412">
+   <properties>
+    <property name="nome" value="calcada_inf_dir"/>
+   </properties>
+  </tile>
+  <tile id="413" type="Colisao">
+   <properties>
+    <property name="nome" value="caixa_correio"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="414" type="Colisao">
+   <properties>
+    <property name="nome" value="caixa_jornal_vermelha"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="415" type="Colisao">
+   <properties>
+    <property name="nome" value="caixa_jornal_azul"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="416" type="Colisao">
+   <properties>
+    <property name="nome" value="caixa_jornal_amarela"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="417" type="Colisao">
+   <properties>
+    <property name="nome" value="caixas_papelao"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="418" type="Colisao">
+   <properties>
+    <property name="nome" value="engradados"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="419" type="Colisao">
+   <properties>
+    <property name="nome" value="hidrante"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="420">
+   <properties>
+    <property name="nome" value="jato_agua"/>
+   </properties>
+  </tile>
+  <tile id="421">
+   <properties>
+    <property name="nome" value="orelhao_0_0"/>
+   </properties>
+  </tile>
+  <tile id="422">
+   <properties>
+    <property name="nome" value="parquimetro_0_0"/>
+   </properties>
+  </tile>
+  <tile id="423">
+   <properties>
+    <property name="nome" value="poste_0_0"/>
+   </properties>
+  </tile>
+  <tile id="424">
+   <properties>
+    <property name="nome" value="arvore_0_0"/>
+   </properties>
+  </tile>
+  <tile id="425">
+   <properties>
+    <property name="nome" value="arvore_1_0"/>
+   </properties>
+  </tile>
+  <tile id="426" type="Colisao">
+   <properties>
+    <property name="nome" value="banca_jornal_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="427" type="Colisao">
+   <properties>
+    <property name="nome" value="banca_jornal_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="428" type="Colisao">
+   <properties>
+    <property name="nome" value="banca_jornal_2_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="431" type="Colisao">
+   <properties>
+    <property name="nome" value="orelhao_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="432" type="Colisao">
+   <properties>
+    <property name="nome" value="parquimetro_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="433">
+   <properties>
+    <property name="nome" value="poste_0_1"/>
+   </properties>
+  </tile>
+  <tile id="434">
+   <properties>
+    <property name="nome" value="arvore_0_1"/>
+   </properties>
+  </tile>
+  <tile id="435">
+   <properties>
+    <property name="nome" value="arvore_1_1"/>
+   </properties>
+  </tile>
+  <tile id="436" type="Colisao">
+   <properties>
+    <property name="nome" value="banca_jornal_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="437" type="Colisao">
+   <properties>
+    <property name="nome" value="banca_jornal_1_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="438" type="Colisao">
+   <properties>
+    <property name="nome" value="banca_jornal_2_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="440" type="Colisao">
+   <properties>
+    <property name="nome" value="entrada_metro_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="441">
+   <properties>
+    <property name="nome" value="entrada_metro_1_0"/>
+   </properties>
+  </tile>
+  <tile id="442" type="Colisao">
+   <properties>
+    <property name="nome" value="entrada_metro_2_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="443" type="Colisao">
+   <properties>
+    <property name="nome" value="poste_0_2"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="444" type="Colisao">
+   <properties>
+    <property name="nome" value="arvore_0_2"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="445" type="Colisao">
+   <properties>
+    <property name="nome" value="arvore_1_2"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="450" type="Colisao">
+   <properties>
+    <property name="nome" value="entrada_metro_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="451">
+   <properties>
+    <property name="nome" value="entrada_metro_1_1"/>
+   </properties>
+  </tile>
+  <tile id="452" type="Colisao">
+   <properties>
+    <property name="nome" value="entrada_metro_2_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="453" type="Colisao">
+   <properties>
+    <property name="nome" value="taxi_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="454" type="Colisao">
+   <properties>
+    <property name="nome" value="taxi_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="455" type="Colisao">
+   <properties>
+    <property name="nome" value="taxi_2_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="456" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_sedan_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="457" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_sedan_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="458" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_sedan_2_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="460">
+   <properties>
+    <property name="nome" value="alambrado_0_0"/>
+   </properties>
+  </tile>
+  <tile id="461">
+   <properties>
+    <property name="nome" value="alambrado_1_0"/>
+   </properties>
+  </tile>
+  <tile id="462">
+   <properties>
+    <property name="nome" value="alambrado_2_0"/>
+   </properties>
+  </tile>
+  <tile id="463" type="Colisao">
+   <properties>
+    <property name="nome" value="taxi_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="464" type="Colisao">
+   <properties>
+    <property name="nome" value="taxi_1_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="465" type="Colisao">
+   <properties>
+    <property name="nome" value="taxi_2_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="466" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_sedan_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="467" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_sedan_1_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="468" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_sedan_2_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="470" type="Colisao">
+   <properties>
+    <property name="nome" value="alambrado_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="471" type="Colisao">
+   <properties>
+    <property name="nome" value="alambrado_1_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="472" type="Colisao">
+   <properties>
+    <property name="nome" value="alambrado_2_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="473" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_azul_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="474" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_azul_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="475" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_azul_2_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="476" type="Colisao">
+   <properties>
+    <property name="nome" value="lata_lixo"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="477" type="Colisao">
+   <properties>
+    <property name="nome" value="lata_lixo_caida"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="478" type="Colisao">
+   <properties>
+    <property name="nome" value="sacos_lixo"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="480" type="Colisao">
+   <properties>
+    <property name="nome" value="cacamba_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="481" type="Colisao">
+   <properties>
+    <property name="nome" value="cacamba_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="483" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_azul_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="484" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_azul_1_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="485" type="Colisao">
+   <properties>
+    <property name="nome" value="carro_azul_2_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="486" type="Colisao">
+   <properties>
+    <property name="nome" value="bicicleta_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="487" type="Colisao">
+   <properties>
+    <property name="nome" value="bicicleta_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="490" type="Colisao">
+   <properties>
+    <property name="nome" value="cacamba_0_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="491" type="Colisao">
+   <properties>
+    <property name="nome" value="cacamba_1_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="492" type="Colisao">
+   <properties>
+    <property name="nome" value="carrinho"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="493">
+   <properties>
+    <property name="nome" value="boombox"/>
+   </properties>
+  </tile>
+  <tile id="494" type="Colisao">
+   <properties>
+    <property name="nome" value="cone"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="495" type="Colisao">
+   <properties>
+    <property name="nome" value="barreira"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="496" type="Colisao">
+   <properties>
+    <property name="nome" value="pallet"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="497">
+   <properties>
+    <property name="nome" value="gato"/>
+   </properties>
+  </tile>
+  <tile id="498">
+   <properties>
+    <property name="nome" value="semaforo_pedestre"/>
+   </properties>
+  </tile>
+  <tile id="499" type="Colisao">
+   <properties>
+    <property name="nome" value="hidrante_vermelho"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="500">
+   <properties>
+    <property name="nome" value="escada_porao_0_0"/>
+   </properties>
+  </tile>
+  <tile id="501" type="Colisao">
+   <properties>
+    <property name="nome" value="escada_porao_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="502">
+   <properties>
+    <property name="nome" value="numero_predio"/>
+   </properties>
+  </tile>
+  <tile id="503">
+   <properties>
+    <property name="nome" value="cartaz"/>
+   </properties>
+  </tile>
+  <tile id="504">
+   <properties>
+    <property name="nome" value="luminaria_parede"/>
+   </properties>
+  </tile>
+  <tile id="505">
+   <properties>
+    <property name="nome" value="calha"/>
+   </properties>
+  </tile>
+  <tile id="506" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_janela_pessoa"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="507" type="Colisao">
+   <properties>
+    <property name="nome" value="amarelo_janela_quebrada"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="508" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_grafite_grande_0_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="509" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_grafite_grande_1_0"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="510">
+   <properties>
+    <property name="nome" value="escada_porao_0_1"/>
+   </properties>
+  </tile>
+  <tile id="511" type="Colisao">
+   <properties>
+    <property name="nome" value="escada_porao_1_1"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="512">
+   <properties>
+    <property name="nome" value="brownstone_porta_aberta"/>
+   </properties>
+  </tile>
+  <tile id="513" type="Colisao">
+   <properties>
+    <property name="nome" value="brownstone_janela_acesa2"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="514">
+   <properties>
+    <property name="nome" value="tijolo_porta_aberta"/>
+   </properties>
+  </tile>
+  <tile id="515" type="Colisao">
+   <properties>
+    <property name="nome" value="tijolo_janela_acesa2"/>
+   </properties>
+   <objectgroup draworder="index">
+    <object id="1" name="ColisaoTile" type="Colisao" x="0" y="0" width="16" height="16"/>
    </objectgroup>
   </tile>
  </tileset>
- <layer id="1" name="Chao" width="20" height="12">
+ <layer id="1" name="Chao" width="40" height="24">
   <data encoding="csv">
-1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
-1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
-1,1,1,1,1,1,1,3,3,3,3,3,3,3,3,4,4,4,1,1,
-1,1,1,1,1,1,1,3,3,3,3,3,3,3,3,4,4,4,1,1,
-1,1,1,1,1,1,1,3,3,3,3,3,3,3,3,3,3,3,1,1,
-8,8,8,8,8,1,1,3,3,3,3,14,14,3,3,3,3,3,1,1,
-8,7,7,7,8,1,1,3,3,3,3,14,14,3,3,3,3,3,1,1,
-8,7,7,7,8,1,1,3,3,3,3,3,3,3,3,15,3,3,1,1,
-8,7,7,7,8,1,1,3,3,3,3,3,3,3,3,3,3,3,1,1,
-8,7,7,7,8,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,
-8,8,8,8,8,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,
-2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,144,144,144,144,144,144,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,144,144,144,144,144,144,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,144,144,144,144,144,144,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,144,144,144,144,144,144,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,141,141,141,141,
+141,141,141,141,141,141,141,141,141,141,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,141,141,141,141,
+148,148,148,148,148,148,148,148,148,148,141,141,141,141,143,143,143,143,143,143,143,143,223,224,223,224,143,143,143,143,143,143,143,143,143,143,141,141,141,141,
+148,148,148,148,148,148,148,148,148,148,141,141,141,141,143,143,143,143,143,143,143,143,233,234,233,234,143,143,143,143,143,143,143,143,143,143,141,141,141,141,
+148,148,147,147,147,147,147,147,148,148,141,141,141,141,143,143,143,143,143,143,143,143,223,224,223,224,143,143,143,143,143,143,143,143,143,143,141,141,141,141,
+148,148,147,147,147,147,147,147,148,148,141,141,141,141,143,143,143,143,143,143,143,143,233,234,233,234,143,143,143,143,143,143,143,143,143,143,141,141,141,141,
+148,148,147,147,147,147,147,147,148,148,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,225,226,143,143,143,143,141,141,141,141,
+148,148,147,147,147,147,147,147,148,148,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,235,236,143,143,143,143,141,141,141,141,
+148,148,147,147,147,147,147,147,148,148,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,141,141,141,141,
+148,148,147,147,147,147,147,147,148,148,141,141,141,141,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,143,141,141,141,141,
+148,148,147,147,147,147,147,147,148,148,141,141,141,141,141,141,141,141,141,141,142,142,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+148,148,147,147,147,147,147,147,148,148,141,141,141,141,141,141,141,141,141,141,142,142,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+148,148,148,148,148,148,148,148,148,148,141,141,141,141,141,141,141,141,141,141,142,142,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+148,148,148,148,148,148,148,148,148,148,141,141,141,141,141,141,141,141,141,141,142,142,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,
+142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,142,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141,141
 </data>
  </layer>
- <layer id="2" name="Paredes_e_Obstaculos" width="20" height="12">
+ <layer id="2" name="Paredes_e_Obstaculos" width="40" height="24">
   <data encoding="csv">
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,9,9,0,0,0,6,6,6,6,6,6,6,6,6,6,6,6,6,0,
-0,9,0,0,0,0,5,10,0,0,0,0,0,0,0,0,0,11,5,0,
-0,0,0,0,0,0,5,10,0,0,0,0,0,0,0,0,0,0,5,0,
-0,13,13,13,0,0,5,0,0,0,0,0,0,0,0,0,0,0,5,0,
-0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,5,0,
-0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,5,0,
-0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,5,0,
-0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,5,0,
-0,0,0,0,0,0,5,5,5,5,12,5,5,5,5,5,5,5,5,0,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,201,202,201,202,0,0,0,0,0,0,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,0,0,
+0,0,211,212,211,212,0,0,0,0,0,0,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,146,0,0,
+0,0,201,202,0,0,0,0,0,0,0,0,145,145,203,204,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,205,206,145,145,0,0,
+0,0,211,212,0,0,0,0,0,0,0,0,145,145,213,214,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,215,216,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,203,204,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,213,214,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,155,155,155,155,155,155,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,155,155,155,155,155,155,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,145,145,145,145,145,145,207,208,145,145,145,145,145,145,145,145,145,145,145,145,145,145,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,145,145,145,145,145,145,145,145,217,218,145,145,145,145,145,145,145,145,145,145,145,145,145,145,145,145,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 </data>
  </layer>
  <objectgroup id="3" name="Interacoes_e_Colisoes">
