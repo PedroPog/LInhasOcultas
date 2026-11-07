@@ -1,35 +1,62 @@
 {
-    "activeFile": "mapa_street.tmj",
+    "activeFile": "mapas_oficial/mapa_quarto.tmj",
     "expandedProjectPaths": [
-        "ferramentas",
-        "."
+        ".",
+        "mapas_oficial"
     ],
     "file.lastUsedOpenFilter": "Todos os Ficheiros (*)",
     "fileStates": {
         "": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "mapa_bairro.tmj": {
+            "scale": 2.2265625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.44912280701755,
+                "y": 191.77543859649126
+            }
+        },
+        "mapa_bairro.tmj#Tileset16": {
             "scaleInDock": 1
         },
         "mapa_cidade.tmj": {
-            "scale": 0.5,
+            "scale": 1,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 954,
-                "y": 828
+                "x": 1121,
+                "y": 617
             }
         },
         "mapa_cidade.tmj#Tileset16": {
             "scaleInDock": 2
         },
+        "mapa_floor.tmj": {
+            "scale": 2.2265625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.44912280701755,
+                "y": 191.77543859649126
+            }
+        },
+        "mapa_floor.tmj#Tileset16": {
+            "scaleInDock": 1
+        },
         "mapa_floor.tmx": {
-            "scale": 2,
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 1,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 358,
-                "y": 209
+                "x": 519,
+                "y": 96
             }
         },
         "mapa_floor.tmx#Tileset16": {
-            "scaleInDock": 1
+            "scaleInDock": 1,
+            "scaleInEditor": 1
         },
         "mapa_floor.tmx#TilesetFloor": {
             "scaleInDock": 1,
@@ -38,11 +65,22 @@
         "mapa_floor.tmx#TilesetFloor 16x": {
             "scaleInDock": 1
         },
+        "mapa_oeste.tmj": {
+            "scale": 2.2265625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.44912280701755,
+                "y": 191.77543859649126
+            }
+        },
+        "mapa_oeste.tmj#Tileset16": {
+            "scaleInDock": 1
+        },
         "mapa_oeste.tmx": {
             "scale": 1.5,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 320.6666666666667,
+                "x": 321,
                 "y": 165.99999999999997
             }
         },
@@ -53,16 +91,41 @@
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "mapa_quarto.tmj": {
+            "scale": 2.277455357142857,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 112.18661178084879,
+                "y": 87.81730863471532
+            }
+        },
+        "mapa_quarto.tmj#tileset_quarto_completo": {
+            "scaleInDock": 1
+        },
         "mapa_street.tmj": {
-            "scale": 5.5,
+            "scale": 1,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 712.1818181818182,
-                "y": 313.0909090909091
+                "x": 485.5,
+                "y": 360
             }
         },
         "mapa_street.tmj#Tileset16": {
             "scaleInDock": 3
+        },
+        "mapa_street.tmj#TimeMap Street": {
+            "scaleInDock": 3
+        },
+        "mapa_teste.tmj": {
+            "scale": 0.75,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 82,
+                "y": -13.333333333333371
+            }
+        },
+        "mapa_teste.tmj#Tileset16": {
+            "scaleInDock": 1
         },
         "mapa_teste.tmx": {
             "expandedObjectLayers": [
@@ -71,7 +134,7 @@
             "scale": 5.5,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 270.54545454545456,
+                "x": 270.6363636363636,
                 "y": 295.6363636363636
             }
         },
@@ -117,6 +180,79 @@
         },
         "mapas_exportados/mapa_teste.json#TilesetTeste": {
             "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_teste.tmx": {
+            "scale": 2.2265625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 319.77543859649126,
+                "y": 191.77543859649126
+            }
+        },
+        "mapas_exportados/mapa_teste.tmx#TilesetTeste": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/CidadePequena.tmj": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 640,
+                "y": 448
+            }
+        },
+        "mapas_oficial/CidadePequena.tmj#Sidewalk": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/CidadePequena.tmj#TimeMap Street": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/CidadePequena.tmj#colisao": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/CidadePequena.tmj#predios": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/Street.tmj": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 0.75,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 800,
+                "y": 526.6666666666667
+            }
+        },
+        "mapas_oficial/Street.tmj#Sidewalk": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/Street.tmj#TimeMap Street": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/Street_backup_original.tmj": {
+            "scale": 1.1875,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 480.42105263157896,
+                "y": 137.26315789473685
+            }
+        },
+        "mapas_oficial/Street_backup_original.tmj#Sidewalk": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/Street_backup_original.tmj#TimeMap Street": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/mapa_quarto.tmj": {
+            "scale": 4,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 91.5,
+                "y": 114.75
+            }
+        },
+        "mapas_oficial/mapa_quarto.tmj#tileset_quarto_completo": {
+            "scaleInDock": 2
         }
     },
     "last.exportedFilePath": "D:/projeto fatec/LInhasOcultas/Mapas/mapas_exportados",
@@ -129,16 +265,22 @@
     "map.tileWidth": 16,
     "map.width": 60,
     "openFiles": [
-        "mapa_street.tmj",
-        "mapa_oeste.tmx"
+        "mapas_oficial/mapa_quarto.tmj"
     ],
     "project": "sem título.tiled-project",
     "recentFiles": [
-        "mapa_oeste.tmx",
-        "mapa_street.tmj",
-        "mapa_floor.tmx",
+        "mapas_oficial/mapa_quarto.tmj",
+        "mapas_oficial/CidadePequena.tmj",
+        "mapas_oficial/Street.tmj",
+        "mapa_cidade.tmj",
         "mapa_teste.tmx",
-        "mapa_cidade.tmj"
+        "mapa_teste.tmj",
+        "mapa_quarto.tmj",
+        "mapa_oeste.tmx",
+        "mapa_oeste.tmj",
+        "mapa_floor.tmj",
+        "mapa_bairro.tmj",
+        "mapas_oficial/Street_backup_original.tmj"
     ],
     "tileset.embedInMap": true,
     "tileset.lastUsedFilter": "Todos os Ficheiros (*)",

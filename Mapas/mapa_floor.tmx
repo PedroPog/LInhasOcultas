@@ -450,20 +450,20 @@
     <property name="descricao" value="Ponto de entrada do jogador vindo da casa"/>
    </properties>
   </object>
-  <object id="2" name="TransicaoParaMapaTeste" type="Transicao" x="320" y="352" width="32" height="32">
+  <object id="2" name="TransicaoParaMapaTeste" type="Transicao" x="288" y="352" width="64" height="32">
    <properties>
     <property name="destino" value="mapa_teste"/>
     <property name="spawnX" type="int" value="320"/>
     <property name="spawnY" type="int" value="256"/>
    </properties>
   </object>
-  <object id="3" name="AnotacoesHenrique" type="Interacao" x="320" y="64" width="32" height="32">
+  <object id="3" name="AnotacoesHenrique" type="Interacao" x="320" y="64" width="16" height="16">
    <properties>
     <property name="mensagem" value="Anotacoes do Vo Henrique: &quot;A arte nunca foi feita para esconder a verdade, mas para revela-la a quem sabe olhar.&quot; Voce encontrou uma pista secreta!"/>
     <property name="tipo" value="placa"/>
    </properties>
   </object>
-  <object id="4" name="BauJardim" type="Interacao" x="448" y="96" width="32" height="32">
+  <object id="4" name="BauJardim" type="Interacao" x="448" y="111.938" width="16" height="16">
    <properties>
     <property name="aberto" type="bool" value="false"/>
     <property name="itemRecompensa" value="Criptex de Madeira"/>
