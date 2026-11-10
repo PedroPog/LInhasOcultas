@@ -1,0 +1,228 @@
+{
+ "tile": 16,
+ "largura": 44,
+ "altura": 32,
+ "spawn": [
+  21,
+  20
+ ],
+ "museu_destino": "Cena Floor",
+ "museu_spawn": [
+  320,
+  336
+ ],
+ "placas": [
+  {
+   "x": 17,
+   "y": 27,
+   "mensagem": "MUSEU DA CIDADE - entrada pela escadaria."
+  },
+  {
+   "x": 4,
+   "y": 9,
+   "mensagem": "Bem-vindo a praca da cidade. Lojas ao norte, museu ao sul."
+  }
+ ],
+ "locais": [
+  {
+   "tipo": "casa",
+   "nome": "Casa 1",
+   "arquivo": "casa_1",
+   "x": 5,
+   "y": 3,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    8,
+    8
+   ],
+   "mensagem": "Casa de um morador antigo. Talvez ele lembre do vovo.",
+   "cor": [
+    176,
+    96,
+    72
+   ],
+   "icone": null
+  },
+  {
+   "tipo": "loja",
+   "nome": "Antiquario",
+   "arquivo": "antiquario",
+   "x": 12,
+   "y": 3,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    15,
+    8
+   ],
+   "mensagem": "Antiquario. Objetos antigos da cidade... algo do vovo pode ter passado por aqui.",
+   "cor": [
+    168,
+    52,
+    52
+   ],
+   "icone": "vaso"
+  },
+  {
+   "tipo": "loja",
+   "nome": "Livraria / Arquivo",
+   "arquivo": "livraria",
+   "x": 19,
+   "y": 3,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    22,
+    8
+   ],
+   "mensagem": "Livraria e Arquivo. Jornais antigos e registros da cidade.",
+   "cor": [
+    58,
+    70,
+    140
+   ],
+   "icone": "livro"
+  },
+  {
+   "tipo": "loja",
+   "nome": "Molduras",
+   "arquivo": "molduras",
+   "x": 26,
+   "y": 3,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    29,
+    8
+   ],
+   "mensagem": "Loja de Molduras. Quadros e molduras de todas as epocas.",
+   "cor": [
+    66,
+    112,
+    62
+   ],
+   "icone": "quadro"
+  },
+  {
+   "tipo": "casa",
+   "nome": "Casa 2",
+   "arquivo": "casa_2",
+   "x": 33,
+   "y": 3,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    36,
+    8
+   ],
+   "mensagem": "Casa de um morador. Ele conheceu o vovo?",
+   "cor": [
+    150,
+    84,
+    64
+   ],
+   "icone": null
+  },
+  {
+   "tipo": "loja",
+   "nome": "Quimico / Ferragens",
+   "arquivo": "quimico",
+   "x": 5,
+   "y": 11,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    8,
+    16
+   ],
+   "mensagem": "Quimico e Ferragens. Reagentes, ferramentas e tintas.",
+   "cor": [
+    196,
+    150,
+    48
+   ],
+   "icone": "ferramenta"
+  },
+  {
+   "tipo": "loja",
+   "nome": "Relojoeiro",
+   "arquivo": "relojoeiro",
+   "x": 33,
+   "y": 11,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    36,
+    16
+   ],
+   "mensagem": "Relojoeiro. O tique-taque de dezenas de relogios enche a loja.",
+   "cor": [
+    110,
+    70,
+    140
+   ],
+   "icone": "relogio"
+  },
+  {
+   "tipo": "casa",
+   "nome": "Casa 3",
+   "arquivo": "casa_3",
+   "x": 5,
+   "y": 21,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    8,
+    26
+   ],
+   "mensagem": "Casa de uma moradora. As janelas estao sempre acesas.",
+   "cor": [
+    186,
+    160,
+    120
+   ],
+   "icone": null
+  },
+  {
+   "tipo": "casa",
+   "nome": "Casa 4",
+   "arquivo": "casa_4",
+   "x": 33,
+   "y": 21,
+   "w": 6,
+   "h": 6,
+   "porta": [
+    36,
+    26
+   ],
+   "mensagem": "Casa de um morador. Ha um jardim bem cuidado na frente.",
+   "cor": [
+    160,
+    90,
+    70
+   ],
+   "icone": null
+  },
+  {
+   "tipo": "museu",
+   "nome": "MUSEU",
+   "arquivo": "museu",
+   "x": 19,
+   "y": 22,
+   "w": 6,
+   "h": 5,
+   "porta": [
+    22,
+    26
+   ],
+   "mensagem": null,
+   "cor": [
+    150,
+    140,
+    128
+   ],
+   "icone": null
+  }
+ ]
+}
