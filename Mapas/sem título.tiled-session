@@ -1,5 +1,5 @@
 {
-    "activeFile": "",
+    "activeFile": "mapas_oficial/mapa_quarto.tmj",
     "expandedProjectPaths": [
         "mapas_oficial",
         "."
@@ -8,7 +8,7 @@
     "fileStates": {
         "": {
             "scaleInDock": 1,
-            "scaleInEditor": 4
+            "scaleInEditor": 1
         },
         "mapa_bairro.tmj": {
             "scale": 2.2265625,
@@ -250,11 +250,11 @@
             "expandedObjectLayers": [
                 8
             ],
-            "scale": 4,
+            "scale": 1,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 347,
-                "y": 196.75
+                "x": 528,
+                "y": 206
             }
         },
         "mapas_oficial/mapa_pequeno.tmj#cidadePequena": {
@@ -269,7 +269,7 @@
                 4
             ],
             "scale": 4,
-            "selectedLayer": 0,
+            "selectedLayer": 4,
             "viewCenter": {
                 "x": 134.5,
                 "y": 88.5
@@ -293,13 +293,14 @@
     "map.tileWidth": 16,
     "map.width": 2,
     "openFiles": [
+        "mapas_oficial/mapa_quarto.tmj",
         "mapas_oficial/mapa_pequeno.tmj"
     ],
     "project": "sem título.tiled-project",
     "recentFiles": [
         "mapas_oficial/mapa_pequeno.tmj",
-        "mapa_floor.tmj",
         "mapas_oficial/mapa_quarto.tmj",
+        "mapa_floor.tmj",
         "mapas_oficial/Street.tmj",
         "mapas_oficial/Street_backup_original.tmj",
         "mapas_oficial/CidadePequena.tmj",
