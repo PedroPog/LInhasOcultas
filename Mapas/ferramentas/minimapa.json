@@ -1,0 +1,82 @@
+{
+ "Museu 1 Andar": {
+  "anim": "museu1",
+  "x0": 34,
+  "y0": 64,
+  "esc": 0.375,
+  "lista": [
+   396,
+   92,
+   208
+  ]
+ },
+ "Museu 2 Andar": {
+  "anim": "museu2",
+  "x0": 34,
+  "y0": 64,
+  "esc": 0.375,
+  "lista": [
+   396,
+   92,
+   208
+  ]
+ },
+ "Cidade": {
+  "anim": "cidade",
+  "x0": 44,
+  "y0": 66,
+  "esc": 0.3125,
+  "lista": [
+   302,
+   160,
+   300
+  ],
+  "portas": [
+   {
+    "local": "casa1_historiador",
+    "x": 56.5,
+    "y": 123.5
+   },
+   {
+    "local": "casa2_rosa",
+    "x": 91.5,
+    "y": 123.5
+   },
+   {
+    "local": "casa3_escultor",
+    "x": 226.5,
+    "y": 123.5
+   },
+   {
+    "local": "casa4_arquivista",
+    "x": 261.5,
+    "y": 123.5
+   },
+   {
+    "local": "loja1_antiquario",
+    "x": 61.5,
+    "y": 193.5
+   },
+   {
+    "local": "loja2_livraria",
+    "x": 111.5,
+    "y": 193.5
+   },
+   {
+    "local": "loja3_quimico",
+    "x": 211.5,
+    "y": 193.5
+   },
+   {
+    "local": "loja4_relojoeiro",
+    "x": 261.5,
+    "y": 193.5
+   },
+   {
+    "local": "loja5_molduras",
+    "x": 261.5,
+    "y": 258.5
+   }
+  ]
+ }
+}

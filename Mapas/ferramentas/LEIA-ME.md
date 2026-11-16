@@ -96,3 +96,39 @@ ponto e para olhando em volta em cada um. As salas onde a Camila chega no andar 
 ficam fora da ronda; para mudar isso, edite `ANDARES` no começo do script.
 
 Para uma ronda fixa (na ordem 0, 1, 2...), desmarque a variável `aleatorio` da instância do Vigia.
+
+## Barulho (museu)
+
+Correr (Shift) faz barulho; andar quase não faz. O medidor aparece no HUD ("Barulho NN%") e baixa sozinho.
+
+| Barulho | O vigia que estiver perto (alcance = barulho × 4 px) |
+|---|---|
+| 40% ou mais | faz "hm?" (`Sons/vigia_ouviu.wav`) e vem **andando** até onde a Camila estava |
+| 80% ou mais | **apita** (`Sons/apito.wav`) e **persegue correndo** (2,6× a velocidade), atualizando o alvo a cada 0,5 s |
+
+Ele sempre anda pela rede de navegação (não atravessa parede). Os números (barulho por passo, queda por segundo,
+limiares, alcance e velocidades) estão no comentário do começo do evento externo `SistemaBarulho`.
+Passos: `Sons/passo.wav` (andando) e `Sons/passo_corrida.wav` (correndo) — `python Mapas/ferramentas/gerar_sons_barulho.py Sons` refaz os 4 sons.
+
+## Luz do museu
+
+O luar (objeto `Luar`) só entra por janelas da **parede externa** (a parede de cima das salas de cima), um facho por
+janela. Os corredores são iluminados pelas arandelas. `python Mapas/ferramentas/luz_museu.py` arruma isso: troca
+janelas de parede interna por parede + arandela, põe até 2 janelas em vãos livres das salas de cima e recria os fachos.
+Janela e parede são colisão, então a navegação do vigia não muda.
+
+## HUD do museu
+
+Evento externo `SistemaHUD` (ligado nos dois andares, depois do `SistemaNoite`): painel da esquerda com o relógio dos
+portões, 10 molduras que ficam douradas a cada enigma resolvido e o contador de espíritos; painel da direita com o
+medidor de barulho (marcas em 40% e 80%) e um aviso. Ícones em `assets/hud/` — `python Mapas/ferramentas/gerar_hud.py`
+refaz os ícones e a escuridão do Puzzle Impressionismo (`assets/puzzles/pi_escuro.png`, origem no centro: 900, 550).
+
+## Mapa Antigo (tecla M)
+
+Só abre se a Camila pegou o mapa no quarto (`Inventario.Mapa`). Evento externo `SistemaMapa` (Cidade e os dois
+andares do museu). Na cidade marca as portas onde ela já conversou; no museu, cada enigma cuja pista ela ouviu na cidade
+(`Recursos[recurso]` do Interativo do enigma) ganha uma estrela no mapa e a dica (variável `dica` do Interativo) na
+lista; enigma resolvido aparece como "(resolvido)". Enquanto o mapa está aberto a Camila não anda.
+Desenhos em `assets/mapa/` — `python Mapas/ferramentas/gerar_minimapa.py` refaz os pergaminhos a partir dos mapas
+reais (rode de novo se mudar a cidade ou o museu) e grava a escala/posições em `minimapa.json`.
