@@ -108,6 +108,41 @@ gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects2= [];
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects3= [];
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects4= [];
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects5= [];
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects1= [];
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects2= [];
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects3= [];
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects4= [];
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects5= [];
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects1= [];
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects2= [];
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects3= [];
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects4= [];
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects5= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects1= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects2= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects3= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects4= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects5= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects1= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects2= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects3= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects4= [];
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects5= [];
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects1= [];
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects2= [];
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects3= [];
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects4= [];
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects5= [];
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects1= [];
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects2= [];
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects3= [];
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects4= [];
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects5= [];
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects1= [];
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects2= [];
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects3= [];
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects4= [];
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects5= [];
 
 
 gdjs.Casa_32AlvaroCode.mapOfGDgdjs_9546Casa_959532AlvaroCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Casa_32AlvaroCode.GDSensorObjects1});
@@ -2818,6 +2853,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -3254,6 +3294,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Casa_32AlvaroCode.GDPlaye
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3300,6 +3344,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -3805,6 +3850,41 @@ gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects5.length = 0;
 
 gdjs.Casa_32AlvaroCode.eventsList27(runtimeScene);
 gdjs.Casa_32AlvaroCode.GDMapObjects1.length = 0;
@@ -3902,6 +3982,41 @@ gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Casa_32AlvaroCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudIconeObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDHudTextoPObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMapaObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects1.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects2.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects3.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects4.length = 0;
+gdjs.Casa_32AlvaroCode.GDMiniTextoObjects5.length = 0;
 
 
 return;

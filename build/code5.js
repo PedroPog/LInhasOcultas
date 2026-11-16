@@ -13,21 +13,31 @@ gdjs.Museu_321_32AndarCode.GDVigiaObjects3_1final = [];
 
 gdjs.Museu_321_32AndarCode.GDVigiaObjects4_1final = [];
 
+gdjs.Museu_321_32AndarCode.GDVigiaObjects6_1final = [];
+
 gdjs.Museu_321_32AndarCode.forEachIndex2 = 0;
 
 gdjs.Museu_321_32AndarCode.forEachIndex3 = 0;
+
+gdjs.Museu_321_32AndarCode.forEachIndex5 = 0;
 
 gdjs.Museu_321_32AndarCode.forEachObjects2 = [];
 
 gdjs.Museu_321_32AndarCode.forEachObjects3 = [];
 
+gdjs.Museu_321_32AndarCode.forEachObjects5 = [];
+
 gdjs.Museu_321_32AndarCode.forEachTemporary2 = null;
 
 gdjs.Museu_321_32AndarCode.forEachTemporary3 = null;
 
+gdjs.Museu_321_32AndarCode.forEachTemporary5 = null;
+
 gdjs.Museu_321_32AndarCode.forEachTotalCount2 = 0;
 
 gdjs.Museu_321_32AndarCode.forEachTotalCount3 = 0;
+
+gdjs.Museu_321_32AndarCode.forEachTotalCount5 = 0;
 
 gdjs.Museu_321_32AndarCode.GDMapObjects1= [];
 gdjs.Museu_321_32AndarCode.GDMapObjects2= [];
@@ -317,6 +327,62 @@ gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects5= [];
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects6= [];
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects7= [];
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects8= [];
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1= [];
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects2= [];
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3= [];
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects4= [];
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects5= [];
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects6= [];
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects7= [];
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects8= [];
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects1= [];
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects2= [];
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects3= [];
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects4= [];
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects5= [];
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects6= [];
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects7= [];
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects8= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects1= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects2= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects3= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects4= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects5= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects6= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects7= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects8= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects3= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects4= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects5= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects6= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects7= [];
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects8= [];
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects1= [];
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2= [];
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects3= [];
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects4= [];
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects5= [];
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects6= [];
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects7= [];
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects8= [];
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1= [];
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects2= [];
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3= [];
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4= [];
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects5= [];
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6= [];
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects7= [];
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects8= [];
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects1= [];
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2= [];
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects3= [];
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects4= [];
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects5= [];
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects6= [];
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects7= [];
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects8= [];
 
 
 gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Museu_321_32AndarCode.GDSensorObjects1});
@@ -2965,10 +3031,274 @@ gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_321_32AndarCode
 }
 
 
-};gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDLuzVigiaObjects2Objects = Hashtable.newFrom({"LuzVigia": gdjs.Museu_321_32AndarCode.GDLuzVigiaObjects2});
-gdjs.Museu_321_32AndarCode.eventsList26 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList26 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDPlayerObjects1, gdjs.Museu_321_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_321_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(2)) < 0.2 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_321_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(43).add(4);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/passo_corrida.wav", false, 55, gdjs.randomFloatInRange(0.92, 1.08));
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_321_32AndarCode.GDPlayerObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDPlayerObjects1[i].getVariableNumber(gdjs.Museu_321_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(2)) >= 0.2 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_321_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(43).add(1);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/passo.wav", false, 22, gdjs.randomFloatInRange(0.92, 1.08));
+}
+}
+
+}
+
 
 };gdjs.Museu_321_32AndarCode.eventsList27 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_321_32AndarCode.GDVigiaObjects4_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects5);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects5[i].getVariableNumber(gdjs.Museu_321_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(20)) < 2.6 ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects4_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects5[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects4_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects5[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects5);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects5[i].getVariableString(gdjs.Museu_321_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(3)) != "alerta" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects4_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects5[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects4_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects5[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects4_1final, gdjs.Museu_321_32AndarCode.GDVigiaObjects4);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects4 */
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/apito.wav", false, 70, gdjs.randomFloatInRange(0.92, 1.08));
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(3)).setString("alerta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(20)).setNumber(2.6);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(21)).setNumber(0);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariableNumber(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(21)) <= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDPlayerObjects2, gdjs.Museu_321_32AndarCode.GDPlayerObjects3);
+
+/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(11)).setNumber((( gdjs.Museu_321_32AndarCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects3[0].getPointX("")));
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(12)).setNumber((( gdjs.Museu_321_32AndarCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects3[0].getPointY("")));
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(21)).setNumber(0.5);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList28 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 80);
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList27(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() < 80);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{gdjs.Museu_321_32AndarCode.GDVigiaObjects3_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects4);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariableString(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(3)) == "patrulha" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects3_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects3_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects4);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariableString(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(3)) == "procurando" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects3_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects3_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects3_1final, gdjs.Museu_321_32AndarCode.GDVigiaObjects3);
+}
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDPlayerObjects2, gdjs.Museu_321_32AndarCode.GDPlayerObjects3);
+
+/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects3 */
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/vigia_ouviu.wav", false, 75, gdjs.randomFloatInRange(0.92, 1.08));
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)).setString("alerta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(20)).setNumber(1.0);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(11)).setNumber((( gdjs.Museu_321_32AndarCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects3[0].getPointX("")));
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(12)).setNumber((( gdjs.Museu_321_32AndarCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects3[0].getPointY("")));
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDLuzVigiaObjects2Objects = Hashtable.newFrom({"LuzVigia": gdjs.Museu_321_32AndarCode.GDLuzVigiaObjects2});
+gdjs.Museu_321_32AndarCode.eventsList29 = function(runtimeScene) {
+
+};gdjs.Museu_321_32AndarCode.eventsList30 = function(runtimeScene) {
 
 {
 
@@ -3006,7 +3336,7 @@ if (true) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList28 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList31 = function(runtimeScene) {
 
 {
 
@@ -3098,7 +3428,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList29 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList32 = function(runtimeScene) {
 
 {
 
@@ -3113,17 +3443,61 @@ isConditionTrue_0 = false;
 }
 }
 if (isConditionTrue_0) {
-/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects4 */
-{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
-    gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(0);
+/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects6 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(15)).setNumber(0);
 }
 }
-{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
-    gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(16)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(40).getAsNumber());
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(16)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(40).getAsNumber());
 }
 }
-{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
-    gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(17)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(41).getAsNumber());
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(17)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(41).getAsNumber());
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList33 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects5, gdjs.Museu_321_32AndarCode.GDVigiaObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects6.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].getVariableNumber(gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(15)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects6[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects6.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects6.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].getVariableNumber(gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(16)) >= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects6[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects6.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(41).getAsNumber() >= 0);
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects6 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(17)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(41).getAsNumber());
 }
 }
 }
@@ -3131,7 +3505,86 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList30 = function(runtimeScene) {
+{
+
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects5, gdjs.Museu_321_32AndarCode.GDVigiaObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_321_32AndarCode.GDVigiaObjects6_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects5, gdjs.Museu_321_32AndarCode.GDVigiaObjects7);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects7.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects7[i].getVariableNumber(gdjs.Museu_321_32AndarCode.GDVigiaObjects7[i].getVariables().getFromIndex(15)) == 1 ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects7[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects7[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects7.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects7.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects6_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects7[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects6_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects7[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects5, gdjs.Museu_321_32AndarCode.GDVigiaObjects7);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects7.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects7[i].getVariableNumber(gdjs.Museu_321_32AndarCode.GDVigiaObjects7[i].getVariables().getFromIndex(16)) < 0 ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects7[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects7[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects7.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects7.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects6_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects7[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects6_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects7[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects6_1final, gdjs.Museu_321_32AndarCode.GDVigiaObjects6);
+}
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList32(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(41).getAsNumber() < 0);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects5 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects5[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(15)).setNumber(1);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList34 = function(runtimeScene) {
 
 {
 
@@ -3141,20 +3594,39 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString()) > 0);
 }
 if (isConditionTrue_0) {
-/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects4 */
-{runtimeScene.getScene().getVariables().getFromIndex(40).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects4[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects4[0].getPointX("")) + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects4[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString()) - 1))));
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects4, gdjs.Museu_321_32AndarCode.GDVigiaObjects5);
+
+{runtimeScene.getScene().getVariables().getFromIndex(40).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects5[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects5[0].getPointX("")) + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects5[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString()) - 1))));
 }
 {runtimeScene.getScene().getVariables().getFromIndex(41).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber() + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(34).getAsNumber() + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber() + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString()) - 1))));
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList29(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList33(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList31 = function(runtimeScene) {
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString()) == 0);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDVigiaObjects4 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(1);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList35 = function(runtimeScene) {
 
 {
 
@@ -3188,7 +3660,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList32 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList36 = function(runtimeScene) {
 
 {
 
@@ -3222,7 +3694,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList31(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList35(runtimeScene);} //End of subevents
 }
 
 }
@@ -3253,7 +3725,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList33 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList37 = function(runtimeScene) {
 
 {
 
@@ -3319,13 +3791,13 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList32(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList36(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList34 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList38 = function(runtimeScene) {
 
 {
 
@@ -3404,7 +3876,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList35 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList39 = function(runtimeScene) {
 
 {
 
@@ -3424,7 +3896,7 @@ gdjs.Museu_321_32AndarCode.GDVigiaObjects5.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList33(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList37(runtimeScene);} //End of subevents
 }
 
 }
@@ -3447,13 +3919,13 @@ gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList34(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList38(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList36 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList40 = function(runtimeScene) {
 
 {
 
@@ -3550,7 +4022,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList37 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList41 = function(runtimeScene) {
 
 {
 
@@ -3614,13 +4086,9 @@ if (isConditionTrue_0) {
     gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(14)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber());
 }
 }
-{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
-    gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(1);
-}
-}
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList30(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList34(runtimeScene);} //End of subevents
 }
 
 }
@@ -3713,7 +4181,7 @@ gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32Anda
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList35(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList39(runtimeScene);} //End of subevents
 }
 
 }
@@ -3739,13 +4207,13 @@ gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32Anda
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList36(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList40(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList38 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList42 = function(runtimeScene) {
 
 {
 
@@ -3767,7 +4235,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList28(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList31(runtimeScene);} //End of subevents
 }
 
 }
@@ -3794,7 +4262,7 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getScene().getVariables().getFromIndex(35).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(12))));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(36).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(2))) * 1.8);
+{runtimeScene.getScene().getVariables().getFromIndex(36).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(2))) * (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(20))));
 }
 {runtimeScene.getScene().getVariables().getFromIndex(37).setNumber(1);
 }
@@ -3813,13 +4281,13 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList37(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList41(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList39 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList43 = function(runtimeScene) {
 
 {
 
@@ -3929,7 +4397,7 @@ if (isConditionTrue_0) {
 
 };gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDVigiaObjects3Objects = Hashtable.newFrom({"Vigia": gdjs.Museu_321_32AndarCode.GDVigiaObjects3});
 gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDPlayerObjects3Objects = Hashtable.newFrom({"Player": gdjs.Museu_321_32AndarCode.GDPlayerObjects3});
-gdjs.Museu_321_32AndarCode.eventsList40 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList44 = function(runtimeScene) {
 
 {
 
@@ -3946,7 +4414,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList41 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList45 = function(runtimeScene) {
 
 {
 
@@ -4076,7 +4544,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList40(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList44(runtimeScene);} //End of subevents
 }
 
 }
@@ -4126,7 +4594,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList42 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList46 = function(runtimeScene) {
 
 {
 
@@ -4413,13 +4881,13 @@ gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32Anda
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList41(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList45(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList43 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList47 = function(runtimeScene) {
 
 {
 
@@ -4448,7 +4916,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList44 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList48 = function(runtimeScene) {
 
 {
 
@@ -4481,14 +4949,14 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList43(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList47(runtimeScene);} //Subevents end.
 }
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList45 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList49 = function(runtimeScene) {
 
 {
 
@@ -4500,7 +4968,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList44(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList48(runtimeScene);} //End of subevents
 }
 
 }
@@ -4550,7 +5018,7 @@ gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_321_32AndarCode.GDVi
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList46 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList50 = function(runtimeScene) {
 
 {
 
@@ -4579,16 +5047,16 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList47 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList51 = function(runtimeScene) {
 
-};gdjs.Museu_321_32AndarCode.eventsList48 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList52 = function(runtimeScene) {
 
-};gdjs.Museu_321_32AndarCode.eventsList49 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList53 = function(runtimeScene) {
 
 };gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDLuzCameraObjects2Objects = Hashtable.newFrom({"LuzCamera": gdjs.Museu_321_32AndarCode.GDLuzCameraObjects2});
-gdjs.Museu_321_32AndarCode.eventsList50 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList54 = function(runtimeScene) {
 
-};gdjs.Museu_321_32AndarCode.eventsList51 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList55 = function(runtimeScene) {
 
 {
 
@@ -4634,7 +5102,7 @@ if (true) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList52 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList56 = function(runtimeScene) {
 
 {
 
@@ -4691,7 +5159,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList53 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList57 = function(runtimeScene) {
 
 {
 
@@ -4742,13 +5210,13 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList52(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList56(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList54 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList58 = function(runtimeScene) {
 
 {
 
@@ -4802,7 +5270,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList55 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList59 = function(runtimeScene) {
 
 {
 
@@ -4819,7 +5287,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList56 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList60 = function(runtimeScene) {
 
 {
 
@@ -4838,7 +5306,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList55(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList59(runtimeScene);} //End of subevents
 }
 
 }
@@ -4890,7 +5358,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList57 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList61 = function(runtimeScene) {
 
 {
 
@@ -4925,7 +5393,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList54(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList58(runtimeScene);} //End of subevents
 }
 
 }
@@ -5006,13 +5474,13 @@ gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDPlayerObjects2, gdjs.Museu_321_32And
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList56(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList60(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList58 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList62 = function(runtimeScene) {
 
 {
 
@@ -5041,7 +5509,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList59 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList63 = function(runtimeScene) {
 
 {
 
@@ -5074,16 +5542,16 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList58(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList62(runtimeScene);} //Subevents end.
 }
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList60 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList64 = function(runtimeScene) {
 
-};gdjs.Museu_321_32AndarCode.eventsList61 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList65 = function(runtimeScene) {
 
 {
 
@@ -5104,9 +5572,9 @@ gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects3, gdjs.Museu_321_32Anda
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList62 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList66 = function(runtimeScene) {
 
-};gdjs.Museu_321_32AndarCode.eventsList63 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList67 = function(runtimeScene) {
 
 {
 
@@ -5134,6 +5602,10 @@ if (isConditionTrue_0) {
 }
 }
 {for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(20)).setNumber(1.8);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
     gdjs.Museu_321_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(11)).setNumber(runtimeScene.getGame().getVariables().getFromIndex(19).getChild("VistoX").getAsNumber() - 16);
 }
 }
@@ -5147,7 +5619,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList64 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList68 = function(runtimeScene) {
 
 {
 
@@ -5224,7 +5696,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList61(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList65(runtimeScene);} //Subevents end.
 }
 }
 
@@ -5241,13 +5713,13 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList63(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList67(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList65 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList69 = function(runtimeScene) {
 
 {
 
@@ -5259,7 +5731,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList59(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList63(runtimeScene);} //End of subevents
 }
 
 }
@@ -5297,13 +5769,13 @@ gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_321_32AndarCode
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList64(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList68(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList66 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList70 = function(runtimeScene) {
 
 {
 
@@ -5332,11 +5804,11 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList67 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList71 = function(runtimeScene) {
 
 };gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDEspiritoObjects2Objects = Hashtable.newFrom({"Espirito": gdjs.Museu_321_32AndarCode.GDEspiritoObjects2});
 gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDPlayerObjects2Objects = Hashtable.newFrom({"Player": gdjs.Museu_321_32AndarCode.GDPlayerObjects2});
-gdjs.Museu_321_32AndarCode.eventsList68 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList72 = function(runtimeScene) {
 
 {
 
@@ -5394,11 +5866,11 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList69 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList73 = function(runtimeScene) {
 
 };gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDEspiritoObjects1Objects = Hashtable.newFrom({"Espirito": gdjs.Museu_321_32AndarCode.GDEspiritoObjects1});
 gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.Museu_321_32AndarCode.GDPlayerObjects1});
-gdjs.Museu_321_32AndarCode.eventsList70 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList74 = function(runtimeScene) {
 
 {
 
@@ -5560,7 +6032,7 @@ gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDEspiritoObjects2, gdjs.Museu_321_32A
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList71 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList75 = function(runtimeScene) {
 
 {
 
@@ -5583,14 +6055,14 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList70(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList74(runtimeScene);} //Subevents end.
 }
 }
 
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList72 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList76 = function(runtimeScene) {
 
 {
 
@@ -5742,7 +6214,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList73 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList77 = function(runtimeScene) {
 
 {
 
@@ -5766,7 +6238,7 @@ let isConditionTrue_0 = false;
 {
 gdjs.copyArray(runtimeScene.getObjects("TextoHUD"), gdjs.Museu_321_32AndarCode.GDTextoHUDObjects2);
 {for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDTextoHUDObjects2.length ;i < len;++i) {
-    gdjs.Museu_321_32AndarCode.GDTextoHUDObjects2[i].getBehavior("Text").setText("Portões fecham em " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(37).getAsNumber()) + ":" + runtimeScene.getGame().getVariables().getFromIndex(39).getAsString() + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(38).getAsNumber()) + "     Puzzles " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(34).getAsNumber()) + "/10     Espíritos " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(27).getAsNumber()) + "/10");
+    gdjs.Museu_321_32AndarCode.GDTextoHUDObjects2[i].getBehavior("Text").setText("Portões fecham em " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(37).getAsNumber()) + ":" + runtimeScene.getGame().getVariables().getFromIndex(39).getAsString() + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(38).getAsNumber()) + "     Puzzles " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(34).getAsNumber()) + "/10     Espíritos " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(27).getAsNumber()) + "/10" + "     Barulho " + gdjs.evtTools.common.toString(Math.round(runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber())) + "%");
 }
 }
 }
@@ -5810,15 +6282,551 @@ gdjs.copyArray(runtimeScene.getObjects("TextoHUD"), gdjs.Museu_321_32AndarCode.G
 }
 
 
+};gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudDesenhoObjects1Objects = Hashtable.newFrom({"HudDesenho": gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudIconeObjects2Objects = Hashtable.newFrom({"HudIcone": gdjs.Museu_321_32AndarCode.GDHudIconeObjects2});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudIconeObjects2Objects = Hashtable.newFrom({"HudIcone": gdjs.Museu_321_32AndarCode.GDHudIconeObjects2});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudIconeObjects2Objects = Hashtable.newFrom({"HudIcone": gdjs.Museu_321_32AndarCode.GDHudIconeObjects2});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudIconeObjects2Objects = Hashtable.newFrom({"HudIcone": gdjs.Museu_321_32AndarCode.GDHudIconeObjects2});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudTextoObjects2Objects = Hashtable.newFrom({"HudTexto": gdjs.Museu_321_32AndarCode.GDHudTextoObjects2});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudTextoObjects2Objects = Hashtable.newFrom({"HudTexto": gdjs.Museu_321_32AndarCode.GDHudTextoObjects2});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudTextoObjects2Objects = Hashtable.newFrom({"HudTexto": gdjs.Museu_321_32AndarCode.GDHudTextoObjects2});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudTextoPObjects1Objects = Hashtable.newFrom({"HudTextoP": gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1});
+gdjs.Museu_321_32AndarCode.eventsList78 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudIconeObjects1, gdjs.Museu_321_32AndarCode.GDHudIconeObjects2);
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudIconeObjects2Objects, 12, 10, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getBehavior("Animation").setAnimationName("relogio");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].setZOrder(205);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudIconeObjects1, gdjs.Museu_321_32AndarCode.GDHudIconeObjects2);
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudIconeObjects2Objects, 92, 10, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getBehavior("Animation").setAnimationName("quadro");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].setZOrder(205);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudIconeObjects1, gdjs.Museu_321_32AndarCode.GDHudIconeObjects2);
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudIconeObjects2Objects, 292, 10, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getBehavior("Animation").setAnimationName("espirito");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].setZOrder(205);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudIconeObjects1, gdjs.Museu_321_32AndarCode.GDHudIconeObjects2);
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudIconeObjects2Objects, 478, 8, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getBehavior("Animation").setAnimationName("ouvido_0");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].returnVariable(gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getVariables().getFromIndex(0)).setString("ouvido");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].setZOrder(205);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudTextoObjects1, gdjs.Museu_321_32AndarCode.GDHudTextoObjects2);
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudTextoObjects2Objects, 32, 9, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].returnVariable(gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].getVariables().getFromIndex(0)).setString("tempo");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].setZOrder(210);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudTextoObjects1, gdjs.Museu_321_32AndarCode.GDHudTextoObjects2);
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudTextoObjects2Objects, 246, 9, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].returnVariable(gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].getVariables().getFromIndex(0)).setString("enigmas");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].setZOrder(210);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudTextoObjects1, gdjs.Museu_321_32AndarCode.GDHudTextoObjects2);
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudTextoObjects2Objects, 312, 9, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].returnVariable(gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].getVariables().getFromIndex(0)).setString("espiritos");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].setZOrder(210);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+/* Reuse gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1 */
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudTextoPObjects1Objects, 499, 24, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i].returnVariable(gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i].getVariables().getFromIndex(0)).setString("barulho");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i].setZOrder(210);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList79 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() < runtimeScene.getGame().getVariables().getFromIndex(34).getAsNumber());
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3[i].setFillColor("226;184;80");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() >= runtimeScene.getGame().getVariables().getFromIndex(34).getAsNumber());
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3[i].setFillColor("58;48;74");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3[i].drawRectangle(112 + runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() * 13, 11, 122 + runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() * 13, 26);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() < runtimeScene.getGame().getVariables().getFromIndex(34).getAsNumber());
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3[i].setFillColor("255;232;150");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3[i].drawRectangle(113 + runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() * 13, 12, 121 + runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() * 13, 14);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() >= runtimeScene.getGame().getVariables().getFromIndex(34).getAsNumber());
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3[i].setFillColor("18;14;28");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3[i].drawRectangle(114 + runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() * 13, 13, 120 + runtimeScene.getScene().getVariables().getFromIndex(47).getAsNumber() * 13, 24);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(47).add(1);
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList80 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.common.mod(Math.floor(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 6), 2) == 0);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("255;120;110");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList81 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(31).getAsNumber() < 60);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudTextoObjects1, gdjs.Museu_321_32AndarCode.GDHudTextoObjects2);
+
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects2[i].setColor("255;110;110");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(31).getAsNumber() >= 60);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDHudTextoObjects1 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].setColor("255;240;210");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList82 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() < 15);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1, gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2);
+
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2[i].getBehavior("Text").setText("silêncio");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2[i].setColor("170;170;190");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 15);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() < 40);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1, gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2);
+
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2[i].getBehavior("Text").setText("passos");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2[i].setColor("200;230;200");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 40);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() < 80);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1, gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2);
+
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2[i].getBehavior("Text").setText("o vigia pode ouvir!");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2[i].setColor("246;200;70");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 80);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i].getBehavior("Text").setText("ele vai correr atrás!");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i].setColor("255;120;110");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList83 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() < 40);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudIconeObjects1, gdjs.Museu_321_32AndarCode.GDHudIconeObjects2);
+
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getBehavior("Animation").setAnimationName("ouvido_0");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getBehavior("Opacity").setOpacity(255);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 40);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() < 80);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDHudIconeObjects1, gdjs.Museu_321_32AndarCode.GDHudIconeObjects2);
+
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getBehavior("Animation").setAnimationName("ouvido_1");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects2[i].getBehavior("Opacity").setOpacity(255);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 80);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDHudIconeObjects1 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects1[i].getBehavior("Animation").setAnimationName("ouvido_2");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects1[i].getBehavior("Opacity").setOpacity(160 + 95 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 14));
+}
+}
+}
+
+}
+
+
 };gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDBrilhoObjects3Objects = Hashtable.newFrom({"Brilho": gdjs.Museu_321_32AndarCode.GDBrilhoObjects3});
-gdjs.Museu_321_32AndarCode.eventsList74 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList84 = function(runtimeScene) {
 
 };gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDPoeiraObjects3Objects = Hashtable.newFrom({"Poeira": gdjs.Museu_321_32AndarCode.GDPoeiraObjects3});
-gdjs.Museu_321_32AndarCode.eventsList75 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList85 = function(runtimeScene) {
 
-};gdjs.Museu_321_32AndarCode.eventsList76 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList86 = function(runtimeScene) {
 
-};gdjs.Museu_321_32AndarCode.eventsList77 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList87 = function(runtimeScene) {
 
 {
 
@@ -5920,7 +6928,7 @@ if (true) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList78 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList88 = function(runtimeScene) {
 
 {
 
@@ -5941,7 +6949,7 @@ gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDBrilhoObjects2, gdjs.Museu_321_32And
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList79 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList89 = function(runtimeScene) {
 
 {
 
@@ -5964,7 +6972,7 @@ gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.Museu_321_32AndarCode.GDMapO
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList80 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList90 = function(runtimeScene) {
 
 {
 
@@ -6002,7 +7010,7 @@ gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_321_32AndarCode.
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList81 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList91 = function(runtimeScene) {
 
 {
 
@@ -6044,7 +7052,7 @@ gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_321_32AndarCode.
 gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDPlayerObjects3Objects = Hashtable.newFrom({"Player": gdjs.Museu_321_32AndarCode.GDPlayerObjects3});
 gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDQuadroAssombradoObjects3Objects = Hashtable.newFrom({"QuadroAssombrado": gdjs.Museu_321_32AndarCode.GDQuadroAssombradoObjects3});
 gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDPlayerObjects3Objects = Hashtable.newFrom({"Player": gdjs.Museu_321_32AndarCode.GDPlayerObjects3});
-gdjs.Museu_321_32AndarCode.eventsList82 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList92 = function(runtimeScene) {
 
 {
 
@@ -6090,11 +7098,11 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList83 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList93 = function(runtimeScene) {
 
 };gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDEspiritoObjects1Objects = Hashtable.newFrom({"Espirito": gdjs.Museu_321_32AndarCode.GDEspiritoObjects1});
 gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDTextoSussurroObjects1Objects = Hashtable.newFrom({"TextoSussurro": gdjs.Museu_321_32AndarCode.GDTextoSussurroObjects1});
-gdjs.Museu_321_32AndarCode.eventsList84 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList94 = function(runtimeScene) {
 
 {
 
@@ -6209,7 +7217,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList85 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList95 = function(runtimeScene) {
 
 {
 
@@ -6237,7 +7245,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList86 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList96 = function(runtimeScene) {
 
 {
 
@@ -6285,10 +7293,743 @@ gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.Museu_321_32AndarCode.GDMapO
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList87 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList97 = function(runtimeScene) {
+
+};gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMapaObjects2Objects = Hashtable.newFrom({"MiniMapa": gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects3Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects6Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects6Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6});
+gdjs.Museu_321_32AndarCode.eventsList98 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDInterativoObjects5, gdjs.Museu_321_32AndarCode.GDInterativoObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild(((gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getVariables()).getFromIndex(9).getAsString()).getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDInterativoObjects6 */
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects6Objects, runtimeScene.getScene().getVariables().getFromIndex(48).getAsNumber() + ((( gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getPointX("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(50).getAsNumber() - 5, runtimeScene.getScene().getVariables().getFromIndex(49).getAsNumber() + ((( gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getPointY("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(50).getAsNumber() - 5, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6[i].setZOrder(410);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(52).concatenateString("• (resolvido) " + ((gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getVariables()).getFromIndex(24).getAsString() + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine());
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDInterativoObjects5, gdjs.Museu_321_32AndarCode.GDInterativoObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(9).getChild(((gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getVariables()).getFromIndex(9).getAsString()).getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(15).getChild(((gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getVariables()).getFromIndex(19).getAsString()).getAsBoolean();
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDInterativoObjects6 */
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects6Objects, runtimeScene.getScene().getVariables().getFromIndex(48).getAsNumber() + ((( gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getPointX("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(50).getAsNumber() - 5, runtimeScene.getScene().getVariables().getFromIndex(49).getAsNumber() + ((( gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getPointY("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(50).getAsNumber() - 5, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6[i].getBehavior("Animation").setAnimationName("pista");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6[i].setZOrder(410);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(52).concatenateString("• " + ((gdjs.Museu_321_32AndarCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_321_32AndarCode.GDInterativoObjects6[0].getVariables()).getFromIndex(24).getAsString() + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine());
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList99 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Interativo"), gdjs.Museu_321_32AndarCode.GDInterativoObjects4);
+
+for (gdjs.Museu_321_32AndarCode.forEachIndex5 = 0;gdjs.Museu_321_32AndarCode.forEachIndex5 < gdjs.Museu_321_32AndarCode.GDInterativoObjects4.length;++gdjs.Museu_321_32AndarCode.forEachIndex5) {
+gdjs.Museu_321_32AndarCode.GDInterativoObjects5.length = 0;
+
+
+gdjs.Museu_321_32AndarCode.forEachTemporary5 = gdjs.Museu_321_32AndarCode.GDInterativoObjects4[gdjs.Museu_321_32AndarCode.forEachIndex5];
+gdjs.Museu_321_32AndarCode.GDInterativoObjects5.push(gdjs.Museu_321_32AndarCode.forEachTemporary5);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDInterativoObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDInterativoObjects5[i].getVariableString(gdjs.Museu_321_32AndarCode.GDInterativoObjects5[i].getVariables().getFromIndex(0)) == "puzzle" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDInterativoObjects5[k] = gdjs.Museu_321_32AndarCode.GDInterativoObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDInterativoObjects5.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents: 
+gdjs.Museu_321_32AndarCode.eventsList98(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(52).getAsString() == "");
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(52).setString("Nenhuma pista neste andar ainda. As conversas da cidade viram estrelas aqui.");
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4});
+gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects3Objects = Hashtable.newFrom({"MiniMarca": gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3});
+gdjs.Museu_321_32AndarCode.eventsList100 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa1_historiador").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 56, 124, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa2_rosa").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 92, 124, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa3_escultor").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 226, 124, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa4_arquivista").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 262, 124, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja1_antiquario").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 62, 194, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja2_livraria").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 112, 194, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja3_quimico").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 212, 194, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja4_relojoeiro").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 262, 194, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja5_molduras").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 262, 258, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa1_historiador").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 56, 124, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa2_rosa").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 92, 124, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa3_escultor").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 226, 124, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa4_arquivista").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 262, 124, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja1_antiquario").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 62, 194, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja2_livraria").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 112, 194, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja3_quimico").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 212, 194, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja4_relojoeiro").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects4Objects, 262, 194, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja5_molduras").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects3Objects, 262, 258, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniTextoObjects2Objects = Hashtable.newFrom({"MiniTexto": gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2});
+gdjs.Museu_321_32AndarCode.eventsList101 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_321_32AndarCode.GDPlayerObjects3);
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMarcaObjects3Objects, runtimeScene.getScene().getVariables().getFromIndex(48).getAsNumber() + ((( gdjs.Museu_321_32AndarCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects3[0].getPointX("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(50).getAsNumber() - 5, runtimeScene.getScene().getVariables().getFromIndex(49).getAsNumber() + ((( gdjs.Museu_321_32AndarCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects3[0].getPointY("")) + 24) * runtimeScene.getScene().getVariables().getFromIndex(50).getAsNumber() - 5, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3[i].getBehavior("Animation").setAnimationName("voce");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3[i].setZOrder(420);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3[i].returnVariable(gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3[i].getVariables().getFromIndex(0)).setString("voce");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(51).getAsString() != "cidade");
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList99(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(51).getAsString() == "cidade");
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(52).setString("Já conversei com " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(24).getAsNumber()) + " de 9.");
+}
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList100(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniTextoObjects2Objects, runtimeScene.getScene().getVariables().getFromIndex(53).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(54).getAsNumber(), "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2[i].setZOrder(420);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2[i].setWrapping(true);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2[i].setWrappingWidth(runtimeScene.getScene().getVariables().getFromIndex(55).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(52).getAsString());
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_321_32AndarCode.eventsList102 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Mapa").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2.length = 0;
+
+{runtimeScene.getGame().getVariables().getFromIndex(46).setBoolean(true);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/dialogo_avancar.wav", false, 60, 1);
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDMiniMapaObjects2Objects, 0, 0, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2[i].getBehavior("Animation").setAnimationName(runtimeScene.getScene().getVariables().getFromIndex(51).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2[i].setZOrder(400);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(52).setString("");
+}
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList101(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Mapa").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("[pensativa]Eu não peguei o mapa do vô... ele ficou no meu quarto.");
+}
+}
+
+}
+
 
 };gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDRetratoDialogoObjects1Objects = Hashtable.newFrom({"RetratoDialogo": gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects1});
-gdjs.Museu_321_32AndarCode.eventsList88 = function(runtimeScene) {
+gdjs.Museu_321_32AndarCode.eventsList103 = function(runtimeScene) {
 
 {
 
@@ -6387,7 +8128,7 @@ gdjs.copyArray(runtimeScene.getObjects("RetratoDialogo"), gdjs.Museu_321_32Andar
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList89 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList104 = function(runtimeScene) {
 
 {
 
@@ -6411,7 +8152,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Museu_321_32AndarCode.eventsList90 = function(runtimeScene) {
+};gdjs.Museu_321_32AndarCode.eventsList105 = function(runtimeScene) {
 
 {
 
@@ -6480,6 +8221,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -6901,6 +8647,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_321_32AndarCode.GDP
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -6947,6 +8697,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -7072,6 +8823,194 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_321_32AndarCode.GDPlayerObjects1);
+{runtimeScene.getScene().getVariables().getFromIndex(43).setNumber(0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(44).setBoolean(false);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(45).setNumber(Math.round(((( gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects1[0].getPointX("")) + 8) / 16));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(46).setNumber(Math.round((( gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects1[0].getPointY("")) / 16));
+}
+}
+
+}
+
+
+{
+
+gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length = 0;
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_321_32AndarCode.GDPlayerObjects1_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_321_32AndarCode.GDPlayerObjects2);
+{isConditionTrue_1 = (Math.round(((( gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects2[0].getPointX("")) + 8) / 16) != runtimeScene.getScene().getVariables().getFromIndex(45).getAsNumber());
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDPlayerObjects1_1final.indexOf(gdjs.Museu_321_32AndarCode.GDPlayerObjects2[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDPlayerObjects1_1final.push(gdjs.Museu_321_32AndarCode.GDPlayerObjects2[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_321_32AndarCode.GDPlayerObjects2);
+{isConditionTrue_1 = (Math.round((( gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects2[0].getPointY("")) / 16) != runtimeScene.getScene().getVariables().getFromIndex(46).getAsNumber());
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDPlayerObjects1_1final.indexOf(gdjs.Museu_321_32AndarCode.GDPlayerObjects2[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDPlayerObjects1_1final.push(gdjs.Museu_321_32AndarCode.GDPlayerObjects2[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDPlayerObjects1_1final, gdjs.Museu_321_32AndarCode.GDPlayerObjects1);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDPlayerObjects1 */
+{runtimeScene.getScene().getVariables().getFromIndex(45).setNumber(Math.round(((( gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects1[0].getPointX("")) + 8) / 16));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(46).setNumber(Math.round((( gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects1[0].getPointY("")) / 16));
+}
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList26(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(43).sub(12 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(43).setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber(), 0, 100));
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_321_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_321_32AndarCode.forEachIndex2 = 0;gdjs.Museu_321_32AndarCode.forEachIndex2 < gdjs.Museu_321_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_321_32AndarCode.forEachIndex2) {
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_321_32AndarCode.GDPlayerObjects2);
+gdjs.Museu_321_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_321_32AndarCode.forEachTemporary2 = gdjs.Museu_321_32AndarCode.GDVigiaObjects1[gdjs.Museu_321_32AndarCode.forEachIndex2];
+gdjs.Museu_321_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_321_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_321_32AndarCode.GDVigiaObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects3);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "patrulha" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects2_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects2_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects3);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "procurando" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects2_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects2_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2, gdjs.Museu_321_32AndarCode.GDVigiaObjects3);
+
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "alerta" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_321_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_321_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_321_32AndarCode.GDVigiaObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_321_32AndarCode.GDVigiaObjects2_1final.indexOf(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[j]) === -1 )
+            gdjs.Museu_321_32AndarCode.GDVigiaObjects2_1final.push(gdjs.Museu_321_32AndarCode.GDVigiaObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_321_32AndarCode.GDVigiaObjects2_1final, gdjs.Museu_321_32AndarCode.GDVigiaObjects2);
+}
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 40);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.sqrt(((( gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects2[0].getPointX("")) - (( gdjs.Museu_321_32AndarCode.GDVigiaObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects2[0].getPointX(""))) * ((( gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects2[0].getPointX("")) - (( gdjs.Museu_321_32AndarCode.GDVigiaObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects2[0].getPointX(""))) + ((( gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects2[0].getPointY("")) - (( gdjs.Museu_321_32AndarCode.GDVigiaObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects2[0].getPointY(""))) * ((( gdjs.Museu_321_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects2[0].getPointY("")) - (( gdjs.Museu_321_32AndarCode.GDVigiaObjects2.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDVigiaObjects2[0].getPointY("")))) <= runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() * 4);
+}
+}
+}
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_321_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(21)).sub(gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_321_32AndarCode.eventsList28(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("LuzVigia"), gdjs.Museu_321_32AndarCode.GDLuzVigiaObjects1);
 gdjs.copyArray(runtimeScene.getObjects("PontoRota"), gdjs.Museu_321_32AndarCode.GDPontoRotaObjects1);
 gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_321_32AndarCode.GDVigiaObjects1);
@@ -7091,7 +9030,7 @@ gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_321_32AndarCode.GDVi
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList27(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList30(runtimeScene);} //End of subevents
 }
 
 }
@@ -7161,7 +9100,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList38(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList42(runtimeScene);} //Subevents end.
 }
 }
 
@@ -7220,7 +9159,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList39(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList43(runtimeScene);} //Subevents end.
 }
 }
 
@@ -7254,7 +9193,7 @@ if (true) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList42(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList46(runtimeScene);} //Subevents end.
 }
 }
 
@@ -7287,7 +9226,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList45(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList49(runtimeScene);} //End of subevents
 }
 
 }
@@ -7356,7 +9295,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList46(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList50(runtimeScene);} //Subevents end.
 }
 }
 
@@ -7531,7 +9470,7 @@ gdjs.copyArray(runtimeScene.getObjects("LuzCamera"), gdjs.Museu_321_32AndarCode.
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList51(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList55(runtimeScene);} //End of subevents
 }
 
 }
@@ -7580,7 +9519,7 @@ gdjs.Museu_321_32AndarCode.GDCameraObjects2.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList53(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList57(runtimeScene);} //Subevents end.
 }
 }
 
@@ -7616,7 +9555,7 @@ if (true) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList57(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList61(runtimeScene);} //Subevents end.
 }
 }
 
@@ -7649,7 +9588,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList65(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList69(runtimeScene);} //End of subevents
 }
 
 }
@@ -7754,7 +9693,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList66(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList70(runtimeScene);} //Subevents end.
 }
 }
 
@@ -7936,7 +9875,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList68(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList72(runtimeScene);} //Subevents end.
 }
 }
 
@@ -8033,7 +9972,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList71(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList75(runtimeScene);} //End of subevents
 }
 
 }
@@ -8071,7 +10010,7 @@ let isConditionTrue_0 = false;
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList72(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList76(runtimeScene);} //End of subevents
 }
 
 }
@@ -8090,7 +10029,7 @@ let isConditionTrue_0 = false;
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList73(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList77(runtimeScene);} //End of subevents
 }
 
 }
@@ -8139,6 +10078,373 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1);
+gdjs.copyArray(runtimeScene.getObjects("HudIcone"), gdjs.Museu_321_32AndarCode.GDHudIconeObjects1);
+gdjs.copyArray(runtimeScene.getObjects("HudTexto"), gdjs.Museu_321_32AndarCode.GDHudTextoObjects1);
+gdjs.copyArray(runtimeScene.getObjects("HudTextoP"), gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudIconeObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudIconeObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_321_32AndarCode.mapOfGDgdjs_9546Museu_9595321_959532AndarCode_9546GDHudDesenhoObjects1Objects, 0, 0, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setZOrder(190);
+}
+}
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList78(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1);
+gdjs.copyArray(runtimeScene.getObjects("TextoHUD"), gdjs.Museu_321_32AndarCode.GDTextoHUDObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDTextoHUDObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDTextoHUDObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("200;160;90");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(6, 4, 356, 33);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("18;14;28");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(7, 5, 355, 32);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("90;70;50");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(84, 9, 85, 29);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(284, 9, 285, 29);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("200;160;90");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(470, 4, 634, 43);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("18;14;28");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(471, 5, 633, 42);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(47).setNumber(0);
+}
+}
+
+}
+
+
+{
+
+
+const repeatCount2 = 10;
+for (let repeatIndex2 = 0;repeatIndex2 < repeatCount2;++repeatIndex2) {
+
+let isConditionTrue_0 = false;
+if (true)
+{
+
+{ //Subevents: 
+gdjs.Museu_321_32AndarCode.eventsList79(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("40;34;56");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(498, 9, 628, 21);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() < 40);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("120;200;140");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 40);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() < 80);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("246;200;70");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() >= 80);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("226;60;60");
+}
+}
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList80(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() > 0.5);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(499, 10, 499 + 128 * runtimeScene.getScene().getVariables().getFromIndex(43).getAsNumber() / 100, 20);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("HudDesenho"), gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].setFillColor("236;226;206");
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(550, 8, 551, 22);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1[i].drawRectangle(601, 8, 602, 22);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("HudTexto"), gdjs.Museu_321_32AndarCode.GDHudTextoObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getVariableString(gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getVariables().getFromIndex(0)) == "tempo" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[k] = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDHudTextoObjects1 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(37).getAsNumber()) + ":" + runtimeScene.getGame().getVariables().getFromIndex(39).getAsString() + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(38).getAsNumber()));
+}
+}
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList81(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("HudTexto"), gdjs.Museu_321_32AndarCode.GDHudTextoObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getVariableString(gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getVariables().getFromIndex(0)) == "enigmas" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[k] = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDHudTextoObjects1 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(34).getAsNumber()) + "/10");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("HudTexto"), gdjs.Museu_321_32AndarCode.GDHudTextoObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getVariableString(gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getVariables().getFromIndex(0)) == "espiritos" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[k] = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDHudTextoObjects1 */
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDHudTextoObjects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(27).getAsNumber()) + "/10");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("HudTextoP"), gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i].getVariableString(gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i].getVariables().getFromIndex(0)) == "barulho" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[k] = gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList82(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("HudIcone"), gdjs.Museu_321_32AndarCode.GDHudIconeObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDHudIconeObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDHudIconeObjects1[i].getVariableString(gdjs.Museu_321_32AndarCode.GDHudIconeObjects1[i].getVariables().getFromIndex(0)) == "ouvido" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDHudIconeObjects1[k] = gdjs.Museu_321_32AndarCode.GDHudIconeObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects1.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList83(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("Luar"), gdjs.Museu_321_32AndarCode.GDLuarObjects1);
 gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_321_32AndarCode.GDRelampagoObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TextoSala"), gdjs.Museu_321_32AndarCode.GDTextoSalaObjects1);
@@ -8175,7 +10481,7 @@ gdjs.copyArray(runtimeScene.getObjects("ZonaSala"), gdjs.Museu_321_32AndarCode.G
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList77(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList87(runtimeScene);} //End of subevents
 }
 
 }
@@ -8199,7 +10505,7 @@ if (true) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList78(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList88(runtimeScene);} //Subevents end.
 }
 }
 
@@ -8232,7 +10538,7 @@ if (true) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList79(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList89(runtimeScene);} //Subevents end.
 }
 }
 
@@ -8254,7 +10560,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList80(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList90(runtimeScene);} //End of subevents
 }
 
 }
@@ -8276,7 +10582,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList81(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList91(runtimeScene);} //End of subevents
 }
 
 }
@@ -8339,7 +10645,7 @@ if (true) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList82(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList92(runtimeScene);} //Subevents end.
 }
 }
 
@@ -8459,7 +10765,7 @@ gdjs.Museu_321_32AndarCode.GDTextoSussurroObjects1.length = 0;
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList84(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList94(runtimeScene);} //End of subevents
 }
 
 }
@@ -8487,7 +10793,7 @@ if (true) {
 }
 
 { //Subevents: 
-gdjs.Museu_321_32AndarCode.eventsList85(runtimeScene);} //Subevents end.
+gdjs.Museu_321_32AndarCode.eventsList95(runtimeScene);} //Subevents end.
 }
 }
 
@@ -8555,7 +10861,7 @@ gdjs.copyArray(runtimeScene.getObjects("Transicao"), gdjs.Museu_321_32AndarCode.
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList86(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList96(runtimeScene);} //End of subevents
 }
 
 }
@@ -8597,6 +10903,156 @@ if (isConditionTrue_0) {
 {for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDPistaBrasaoObjects2.length ;i < len;++i) {
     gdjs.Museu_321_32AndarCode.GDPistaBrasaoObjects2[i].getBehavior("Opacity").setOpacity(90);
 }
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(46).setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(47).setBoolean(false);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getGame().getVariables().getFromIndex(47).setBoolean(false);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "m");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Escape");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("MiniMapa"), gdjs.Museu_321_32AndarCode.GDMiniMapaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("MiniMarca"), gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("MiniTexto"), gdjs.Museu_321_32AndarCode.GDMiniTextoObjects1);
+{runtimeScene.getGame().getVariables().getFromIndex(46).setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(47).setBoolean(true);
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMapaObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMapaObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniTextoObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniTextoObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/dialogo_avancar.wav", false, 55, 1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "m");
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(47).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+}
+}
+}
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_321_32AndarCode.eventsList102(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("MiniMarca"), gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1[i].getVariableString(gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1[i].getVariables().getFromIndex(0)) == "voce" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1[k] = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1 */
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_321_32AndarCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1[i].setPosition(runtimeScene.getScene().getVariables().getFromIndex(48).getAsNumber() + ((( gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects1[0].getPointX("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(50).getAsNumber() - 5,runtimeScene.getScene().getVariables().getFromIndex(49).getAsNumber() + ((( gdjs.Museu_321_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_321_32AndarCode.GDPlayerObjects1[0].getPointY("")) + 24) * runtimeScene.getScene().getVariables().getFromIndex(50).getAsNumber() - 5);
+}
+}
+{for(var i = 0, len = gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1.length ;i < len;++i) {
+    gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1[i].getBehavior("Opacity").setOpacity(150 + 105 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 8));
 }
 }
 }
@@ -8712,7 +11168,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList88(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList103(runtimeScene);} //End of subevents
 }
 
 }
@@ -8749,7 +11205,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Museu_321_32AndarCode.eventsList89(runtimeScene);} //End of subevents
+gdjs.Museu_321_32AndarCode.eventsList104(runtimeScene);} //End of subevents
 }
 
 }
@@ -9108,8 +11564,64 @@ gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects5.length = 0;
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects6.length = 0;
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects7.length = 0;
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects8.length = 0;
 
-gdjs.Museu_321_32AndarCode.eventsList90(runtimeScene);
+gdjs.Museu_321_32AndarCode.eventsList105(runtimeScene);
 gdjs.Museu_321_32AndarCode.GDMapObjects1.length = 0;
 gdjs.Museu_321_32AndarCode.GDMapObjects2.length = 0;
 gdjs.Museu_321_32AndarCode.GDMapObjects3.length = 0;
@@ -9398,6 +11910,62 @@ gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects5.length = 0;
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects6.length = 0;
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects7.length = 0;
 gdjs.Museu_321_32AndarCode.GDRetratoDialogoObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudDesenhoObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudIconeObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDHudTextoPObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMapaObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniMarcaObjects8.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects1.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects2.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects3.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects4.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects5.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects6.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects7.length = 0;
+gdjs.Museu_321_32AndarCode.GDMiniTextoObjects8.length = 0;
 
 
 return;

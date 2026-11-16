@@ -35,6 +35,20 @@ gdjs.Intro_32LogoCode.GDLuzCameraObjects1= [];
 gdjs.Intro_32LogoCode.GDLuzCameraObjects2= [];
 gdjs.Intro_32LogoCode.GDRetratoDialogoObjects1= [];
 gdjs.Intro_32LogoCode.GDRetratoDialogoObjects2= [];
+gdjs.Intro_32LogoCode.GDHudDesenhoObjects1= [];
+gdjs.Intro_32LogoCode.GDHudDesenhoObjects2= [];
+gdjs.Intro_32LogoCode.GDHudIconeObjects1= [];
+gdjs.Intro_32LogoCode.GDHudIconeObjects2= [];
+gdjs.Intro_32LogoCode.GDHudTextoObjects1= [];
+gdjs.Intro_32LogoCode.GDHudTextoObjects2= [];
+gdjs.Intro_32LogoCode.GDHudTextoPObjects1= [];
+gdjs.Intro_32LogoCode.GDHudTextoPObjects2= [];
+gdjs.Intro_32LogoCode.GDMiniMapaObjects1= [];
+gdjs.Intro_32LogoCode.GDMiniMapaObjects2= [];
+gdjs.Intro_32LogoCode.GDMiniMarcaObjects1= [];
+gdjs.Intro_32LogoCode.GDMiniMarcaObjects2= [];
+gdjs.Intro_32LogoCode.GDMiniTextoObjects1= [];
+gdjs.Intro_32LogoCode.GDMiniTextoObjects2= [];
 
 
 gdjs.Intro_32LogoCode.eventsList0 = function(runtimeScene) {
@@ -162,6 +176,20 @@ gdjs.Intro_32LogoCode.GDLuzCameraObjects1.length = 0;
 gdjs.Intro_32LogoCode.GDLuzCameraObjects2.length = 0;
 gdjs.Intro_32LogoCode.GDRetratoDialogoObjects1.length = 0;
 gdjs.Intro_32LogoCode.GDRetratoDialogoObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDHudIconeObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDHudIconeObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDHudTextoObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDHudTextoObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDHudTextoPObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDHudTextoPObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDMiniMapaObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDMiniMapaObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDMiniTextoObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDMiniTextoObjects2.length = 0;
 
 gdjs.Intro_32LogoCode.eventsList0(runtimeScene);
 gdjs.Intro_32LogoCode.GDLogoEquipeObjects1.length = 0;
@@ -198,6 +226,20 @@ gdjs.Intro_32LogoCode.GDLuzCameraObjects1.length = 0;
 gdjs.Intro_32LogoCode.GDLuzCameraObjects2.length = 0;
 gdjs.Intro_32LogoCode.GDRetratoDialogoObjects1.length = 0;
 gdjs.Intro_32LogoCode.GDRetratoDialogoObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDHudIconeObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDHudIconeObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDHudTextoObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDHudTextoObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDHudTextoPObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDHudTextoPObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDMiniMapaObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDMiniMapaObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Intro_32LogoCode.GDMiniTextoObjects1.length = 0;
+gdjs.Intro_32LogoCode.GDMiniTextoObjects2.length = 0;
 
 
 return;

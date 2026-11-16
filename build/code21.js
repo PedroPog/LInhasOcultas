@@ -173,6 +173,41 @@ gdjs.Cena_32FloorCode.GDRetratoDialogoObjects2= [];
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects3= [];
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects4= [];
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects5= [];
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects1= [];
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects2= [];
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects3= [];
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects4= [];
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects5= [];
+gdjs.Cena_32FloorCode.GDHudIconeObjects1= [];
+gdjs.Cena_32FloorCode.GDHudIconeObjects2= [];
+gdjs.Cena_32FloorCode.GDHudIconeObjects3= [];
+gdjs.Cena_32FloorCode.GDHudIconeObjects4= [];
+gdjs.Cena_32FloorCode.GDHudIconeObjects5= [];
+gdjs.Cena_32FloorCode.GDHudTextoObjects1= [];
+gdjs.Cena_32FloorCode.GDHudTextoObjects2= [];
+gdjs.Cena_32FloorCode.GDHudTextoObjects3= [];
+gdjs.Cena_32FloorCode.GDHudTextoObjects4= [];
+gdjs.Cena_32FloorCode.GDHudTextoObjects5= [];
+gdjs.Cena_32FloorCode.GDHudTextoPObjects1= [];
+gdjs.Cena_32FloorCode.GDHudTextoPObjects2= [];
+gdjs.Cena_32FloorCode.GDHudTextoPObjects3= [];
+gdjs.Cena_32FloorCode.GDHudTextoPObjects4= [];
+gdjs.Cena_32FloorCode.GDHudTextoPObjects5= [];
+gdjs.Cena_32FloorCode.GDMiniMapaObjects1= [];
+gdjs.Cena_32FloorCode.GDMiniMapaObjects2= [];
+gdjs.Cena_32FloorCode.GDMiniMapaObjects3= [];
+gdjs.Cena_32FloorCode.GDMiniMapaObjects4= [];
+gdjs.Cena_32FloorCode.GDMiniMapaObjects5= [];
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects1= [];
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects2= [];
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects3= [];
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects4= [];
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects5= [];
+gdjs.Cena_32FloorCode.GDMiniTextoObjects1= [];
+gdjs.Cena_32FloorCode.GDMiniTextoObjects2= [];
+gdjs.Cena_32FloorCode.GDMiniTextoObjects3= [];
+gdjs.Cena_32FloorCode.GDMiniTextoObjects4= [];
+gdjs.Cena_32FloorCode.GDMiniTextoObjects5= [];
 
 
 gdjs.Cena_32FloorCode.mapOfGDgdjs_9546Cena_959532FloorCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Cena_32FloorCode.GDSensorObjects1});
@@ -4000,6 +4035,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -4421,6 +4461,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Cena_32FloorCode.GDPlayer
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -4467,6 +4511,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -5214,6 +5259,41 @@ gdjs.Cena_32FloorCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects5.length = 0;
 
 gdjs.Cena_32FloorCode.eventsList48(runtimeScene);
 gdjs.Cena_32FloorCode.GDMapObjects1.length = 0;
@@ -5376,6 +5456,41 @@ gdjs.Cena_32FloorCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Cena_32FloorCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDHudIconeObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDHudTextoPObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMapaObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects1.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects2.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects3.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects4.length = 0;
+gdjs.Cena_32FloorCode.GDMiniTextoObjects5.length = 0;
 
 
 return;

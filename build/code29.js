@@ -108,6 +108,41 @@ gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects2= [];
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects3= [];
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects4= [];
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects5= [];
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects1= [];
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects2= [];
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects3= [];
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects4= [];
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects5= [];
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects1= [];
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects2= [];
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects3= [];
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects4= [];
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects5= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects1= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects2= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects3= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects4= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects5= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects1= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects2= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects3= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects4= [];
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects5= [];
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects1= [];
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects2= [];
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects3= [];
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects4= [];
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects5= [];
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects1= [];
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects2= [];
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects3= [];
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects4= [];
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects5= [];
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects1= [];
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects2= [];
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects3= [];
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects4= [];
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects5= [];
 
 
 gdjs.Loja_32LivrariaCode.mapOfGDgdjs_9546Loja_959532LivrariaCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Loja_32LivrariaCode.GDSensorObjects1});
@@ -2818,6 +2853,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -3254,6 +3294,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Loja_32LivrariaCode.GDPla
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3300,6 +3344,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -3805,6 +3850,41 @@ gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects5.length = 0;
 
 gdjs.Loja_32LivrariaCode.eventsList27(runtimeScene);
 gdjs.Loja_32LivrariaCode.GDMapObjects1.length = 0;
@@ -3902,6 +3982,41 @@ gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Loja_32LivrariaCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudIconeObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDHudTextoPObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMapaObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects1.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects2.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects3.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects4.length = 0;
+gdjs.Loja_32LivrariaCode.GDMiniTextoObjects5.length = 0;
 
 
 return;

@@ -127,6 +127,48 @@ gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects3= [];
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects4= [];
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects5= [];
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects6= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects1= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects2= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects3= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects4= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects5= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects6= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects1= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects2= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects3= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects4= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects5= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects6= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects1= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects2= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects3= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects4= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects5= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects6= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects1= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects2= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects3= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects4= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects5= [];
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects6= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects1= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects2= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects3= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects4= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects5= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects6= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects1= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects2= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects3= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects4= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects5= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects6= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects1= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects2= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects3= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects4= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects5= [];
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects6= [];
 
 
 gdjs.Puzzle_32ImpressionismoCode.eventsList0 = function(runtimeScene) {
@@ -187,10 +229,75 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Puzzle_32ImpressionismoCode.mapOfGDgdjs_9546Puzzle_959532ImpressionismoCode_9546GDPinceladaObjects6Objects = Hashtable.newFrom({"Pincelada": gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6});
-gdjs.Puzzle_32ImpressionismoCode.eventsList1 = function(runtimeScene) {
+};gdjs.Puzzle_32ImpressionismoCode.eventsList1 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber() < 200);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").setNumber(gdjs.randomInRange(40, 118));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber() >= 200);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").setNumber(gdjs.randomInRange(364, 430));
+}
+}
+
+}
+
 
 };gdjs.Puzzle_32ImpressionismoCode.eventsList2 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber() < 364);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber() + 166 > 284);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").getAsNumber() < 188);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").getAsNumber() + 64 > 108);
+}
+}
+}
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Puzzle_32ImpressionismoCode.eventsList1(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Puzzle_32ImpressionismoCode.mapOfGDgdjs_9546Puzzle_959532ImpressionismoCode_9546GDPinceladaObjects6Objects = Hashtable.newFrom({"Pincelada": gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6});
+gdjs.Puzzle_32ImpressionismoCode.eventsList3 = function(runtimeScene) {
+
+};gdjs.Puzzle_32ImpressionismoCode.eventsList4 = function(runtimeScene) {
 
 {
 
@@ -233,13 +340,29 @@ if (true)
     gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].setZOrder(10);
 }
 }
+{for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6.length ;i < len;++i) {
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].returnVariable(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].getVariables().getFromIndex(6)).setNumber(gdjs.randomFloatInRange(0, 6.28));
+}
+}
+{for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6.length ;i < len;++i) {
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].returnVariable(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].getVariables().getFromIndex(7)).setNumber((gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].getAngle()));
+}
+}
+{for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6.length ;i < len;++i) {
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].setX((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].getVariables().getFromIndex(0))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].getVariables().getFromIndex(2))));
+}
+}
+{for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6.length ;i < len;++i) {
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].setY((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].getVariables().getFromIndex(1))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects6[i].getVariables().getFromIndex(3))));
+}
+}
 }
 }
 
 }
 
 
-};gdjs.Puzzle_32ImpressionismoCode.eventsList3 = function(runtimeScene) {
+};gdjs.Puzzle_32ImpressionismoCode.eventsList5 = function(runtimeScene) {
 
 {
 
@@ -251,7 +374,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Puzzle_32ImpressionismoCode.eventsList2(runtimeScene);} //End of subevents
+gdjs.Puzzle_32ImpressionismoCode.eventsList4(runtimeScene);} //End of subevents
 }
 
 }
@@ -269,7 +392,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Puzzle_32ImpressionismoCode.eventsList4 = function(runtimeScene) {
+};gdjs.Puzzle_32ImpressionismoCode.eventsList6 = function(runtimeScene) {
 
 {
 
@@ -294,7 +417,7 @@ if (true)
 {
 
 { //Subevents: 
-gdjs.Puzzle_32ImpressionismoCode.eventsList3(runtimeScene);} //Subevents end.
+gdjs.Puzzle_32ImpressionismoCode.eventsList5(runtimeScene);} //Subevents end.
 }
 }
 
@@ -313,7 +436,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Puzzle_32ImpressionismoCode.eventsList5 = function(runtimeScene) {
+};gdjs.Puzzle_32ImpressionismoCode.eventsList7 = function(runtimeScene) {
 
 {
 
@@ -365,6 +488,9 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Sorteado").setBoolean(true);
 }
+
+{ //Subevents
+gdjs.Puzzle_32ImpressionismoCode.eventsList2(runtimeScene);} //End of subevents
 }
 
 }
@@ -403,14 +529,14 @@ if (true)
 {
 
 { //Subevents: 
-gdjs.Puzzle_32ImpressionismoCode.eventsList4(runtimeScene);} //Subevents end.
+gdjs.Puzzle_32ImpressionismoCode.eventsList6(runtimeScene);} //Subevents end.
 }
 }
 
 }
 
 
-};gdjs.Puzzle_32ImpressionismoCode.eventsList6 = function(runtimeScene) {
+};gdjs.Puzzle_32ImpressionismoCode.eventsList8 = function(runtimeScene) {
 
 {
 
@@ -484,7 +610,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Puzzle_32ImpressionismoCode.eventsList7 = function(runtimeScene) {
+};gdjs.Puzzle_32ImpressionismoCode.eventsList9 = function(runtimeScene) {
 
 {
 
@@ -556,7 +682,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Puzzle_32ImpressionismoCode.eventsList8 = function(runtimeScene) {
+};gdjs.Puzzle_32ImpressionismoCode.eventsList10 = function(runtimeScene) {
 
 {
 
@@ -662,7 +788,7 @@ gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32Impressioni
 }
 
 
-};gdjs.Puzzle_32ImpressionismoCode.eventsList9 = function(runtimeScene) {
+};gdjs.Puzzle_32ImpressionismoCode.eventsList11 = function(runtimeScene) {
 
 {
 
@@ -705,7 +831,7 @@ gdjs.copyArray(runtimeScene.getObjects("Escuro"), gdjs.Puzzle_32ImpressionismoCo
 }
 
 { //Subevents
-gdjs.Puzzle_32ImpressionismoCode.eventsList5(runtimeScene);} //End of subevents
+gdjs.Puzzle_32ImpressionismoCode.eventsList7(runtimeScene);} //End of subevents
 }
 
 }
@@ -721,7 +847,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Puzzle_32ImpressionismoCode.eventsList6(runtimeScene);} //End of subevents
+gdjs.Puzzle_32ImpressionismoCode.eventsList8(runtimeScene);} //End of subevents
 }
 
 }
@@ -784,7 +910,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Puzzle_32ImpressionismoCode.eventsList7(runtimeScene);} //End of subevents
+gdjs.Puzzle_32ImpressionismoCode.eventsList9(runtimeScene);} //End of subevents
 }
 
 }
@@ -801,11 +927,23 @@ gdjs.copyArray(runtimeScene.getObjects("Pincelada"), gdjs.Puzzle_32Impressionism
 {runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(Math.min(1, Math.abs(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber()) / 30));
 }
 {for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].setX((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(0))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(2))) * runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber());
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].returnVariable(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(4)).setNumber(((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(4))) + (((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(0))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(2))) * runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() + Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 1.4 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(6)))) * 4 * Math.max(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber())) - (gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getPointX(""))) * 55 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)) * Math.max(0, 1 - 7 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
 }
 }
 {for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].setY((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(1))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(3))) * runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber());
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].returnVariable(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(5)).setNumber(((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(5))) + (((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(1))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(3))) * runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() + Math.cos(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 1.4 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(6)))) * 4 * Math.max(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber())) - (gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getPointY(""))) * 55 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)) * Math.max(0, 1 - 7 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+{for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1.length ;i < len;++i) {
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].setX(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getX() + ((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(4))) * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+{for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1.length ;i < len;++i) {
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].setY(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getY() + ((gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(5))) * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+{for(var i = 0, len = gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1.length ;i < len;++i) {
+    gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].setAngle(gdjs.evtTools.common.lerp((gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getAngle()), (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(7))) * Math.max(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()) + Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 2 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Puzzle_32ImpressionismoCode.GDPinceladaObjects1[i].getVariables().getFromIndex(6)))) * 6 * Math.max(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()), Math.min(1, 6 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene))));
 }
 }
 }
@@ -884,7 +1022,7 @@ if(isConditionTrue_1) {
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Puzzle_32ImpressionismoCode.eventsList8(runtimeScene);} //End of subevents
+gdjs.Puzzle_32ImpressionismoCode.eventsList10(runtimeScene);} //End of subevents
 }
 
 }
@@ -1061,8 +1199,50 @@ gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects5.length = 0;
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects6.length = 0;
 
-gdjs.Puzzle_32ImpressionismoCode.eventsList9(runtimeScene);
+gdjs.Puzzle_32ImpressionismoCode.eventsList11(runtimeScene);
 gdjs.Puzzle_32ImpressionismoCode.GDFundoImpressionismoObjects1.length = 0;
 gdjs.Puzzle_32ImpressionismoCode.GDFundoImpressionismoObjects2.length = 0;
 gdjs.Puzzle_32ImpressionismoCode.GDFundoImpressionismoObjects3.length = 0;
@@ -1189,6 +1369,48 @@ gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects5.length = 0;
 gdjs.Puzzle_32ImpressionismoCode.GDRetratoDialogoObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudDesenhoObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudIconeObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDHudTextoPObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMapaObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniMarcaObjects6.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects1.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects2.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects3.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects4.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects5.length = 0;
+gdjs.Puzzle_32ImpressionismoCode.GDMiniTextoObjects6.length = 0;
 
 
 return;

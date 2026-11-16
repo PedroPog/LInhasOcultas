@@ -108,6 +108,41 @@ gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects2= [];
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects3= [];
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects4= [];
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects5= [];
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects1= [];
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects2= [];
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects3= [];
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects4= [];
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects5= [];
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects1= [];
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects2= [];
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects3= [];
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects4= [];
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects5= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects1= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects2= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects3= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects4= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects5= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects1= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects2= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects3= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects4= [];
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects5= [];
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects1= [];
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects2= [];
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects3= [];
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects4= [];
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects5= [];
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects1= [];
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects2= [];
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects3= [];
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects4= [];
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects5= [];
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects1= [];
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects2= [];
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects3= [];
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects4= [];
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects5= [];
 
 
 gdjs.Loja_32QuimicaCode.mapOfGDgdjs_9546Loja_959532QuimicaCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Loja_32QuimicaCode.GDSensorObjects1});
@@ -2818,6 +2853,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -3254,6 +3294,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Loja_32QuimicaCode.GDPlay
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3300,6 +3344,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -3805,6 +3850,41 @@ gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects5.length = 0;
 
 gdjs.Loja_32QuimicaCode.eventsList27(runtimeScene);
 gdjs.Loja_32QuimicaCode.GDMapObjects1.length = 0;
@@ -3902,6 +3982,41 @@ gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Loja_32QuimicaCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudIconeObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDHudTextoPObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMapaObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects1.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects2.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects3.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects4.length = 0;
+gdjs.Loja_32QuimicaCode.GDMiniTextoObjects5.length = 0;
 
 
 return;

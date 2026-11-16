@@ -13,6 +13,8 @@ gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3_1final = [];
 
 gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4_1final = [];
 
+gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6_1final = [];
+
 gdjs.Cena_32Floor_32TesteCode.forEachIndex2 = 0;
 
 gdjs.Cena_32Floor_32TesteCode.forEachIndex3 = 0;
@@ -173,6 +175,62 @@ gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects5= [];
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects6= [];
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects7= [];
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects8= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects1= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects2= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects3= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects4= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects5= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects6= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects7= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects8= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects1= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects2= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects3= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects4= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects5= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects6= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects7= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects8= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects1= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects2= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects3= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects4= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects5= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects6= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects7= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects8= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects1= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects2= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects3= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects4= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects5= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects6= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects7= [];
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects8= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects1= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects2= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects3= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects4= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects5= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects6= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects7= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects8= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects1= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects2= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects3= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects4= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects5= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects6= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects7= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects8= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects1= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects2= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects3= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects4= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects5= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects6= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects7= [];
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects8= [];
 
 
 gdjs.Cena_32Floor_32TesteCode.mapOfGDgdjs_9546Cena_959532Floor_959532TesteCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Cena_32Floor_32TesteCode.GDSensorObjects1});
@@ -2969,17 +3027,17 @@ isConditionTrue_0 = false;
 }
 }
 if (isConditionTrue_0) {
-/* Reuse gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4 */
-{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length ;i < len;++i) {
-    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(0);
+/* Reuse gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6 */
+{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].getVariables().getFromIndex(15)).setNumber(0);
 }
 }
-{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length ;i < len;++i) {
-    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].getVariables().getFromIndex(16)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(34).getAsNumber());
+{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].getVariables().getFromIndex(16)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(34).getAsNumber());
 }
 }
-{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length ;i < len;++i) {
-    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].getVariables().getFromIndex(17)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber());
+{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].getVariables().getFromIndex(17)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber());
 }
 }
 }
@@ -2991,17 +3049,99 @@ if (isConditionTrue_0) {
 
 {
 
+gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5, gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6);
+
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(23).getAsString()) > 0);
+for (var i = 0, k = 0, l = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6.length;i<l;++i) {
+    if ( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].getVariableNumber(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].getVariables().getFromIndex(15)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[k] = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i];
+        ++k;
+    }
+}
+gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6.length;i<l;++i) {
+    if ( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].getVariableNumber(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].getVariables().getFromIndex(16)) >= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[k] = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i];
+        ++k;
+    }
+}
+gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber() >= 0);
+}
+}
 }
 if (isConditionTrue_0) {
-/* Reuse gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4 */
-{runtimeScene.getScene().getVariables().getFromIndex(34).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(23).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(27).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(27)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[0].getPointX("")) + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(27).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(27)) - 1)).getAsString()) - 1))));
+/* Reuse gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6 */
+{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6[i].getVariables().getFromIndex(17)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber());
 }
-{runtimeScene.getScene().getVariables().getFromIndex(35).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(23).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(27).getChild(gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(29).getAsNumber() + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(27)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(28).getAsNumber() + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(27).getChild(gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(29).getAsNumber() + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(27)) - 1)).getAsString()) - 1))));
 }
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5, gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5, gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7);
+
+for (var i = 0, k = 0, l = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7.length;i<l;++i) {
+    if ( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[i].getVariableNumber(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[i].getVariables().getFromIndex(15)) == 1 ) {
+        isConditionTrue_1 = true;
+        gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[k] = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[i];
+        ++k;
+    }
+}
+gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7.length; j < jLen ; ++j) {
+        if ( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6_1final.indexOf(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[j]) === -1 )
+            gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6_1final.push(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5, gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7);
+
+for (var i = 0, k = 0, l = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7.length;i<l;++i) {
+    if ( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[i].getVariableNumber(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[i].getVariables().getFromIndex(16)) < 0 ) {
+        isConditionTrue_1 = true;
+        gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[k] = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[i];
+        ++k;
+    }
+}
+gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7.length; j < jLen ; ++j) {
+        if ( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6_1final.indexOf(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[j]) === -1 )
+            gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6_1final.push(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects7[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6_1final, gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects6);
+}
+}
+if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.Cena_32Floor_32TesteCode.eventsList29(runtimeScene);} //End of subevents
@@ -3010,7 +3150,67 @@ gdjs.Cena_32Floor_32TesteCode.eventsList29(runtimeScene);} //End of subevents
 }
 
 
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber() < 0);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5 */
+{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5.length ;i < len;++i) {
+    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5[i].getVariables().getFromIndex(15)).setNumber(1);
+}
+}
+}
+
+}
+
+
 };gdjs.Cena_32Floor_32TesteCode.eventsList31 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(23).getAsString()) > 0);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4, gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5);
+
+{runtimeScene.getScene().getVariables().getFromIndex(34).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(23).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(27).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5.length === 0 ) ? 0 :gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(27)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5.length === 0 ) ? 0 :gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5[0].getPointX("")) + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(27).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5.length === 0 ) ? 0 :gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(27)) - 1)).getAsString()) - 1))));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(35).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(23).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(27).getChild(gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(29).getAsNumber() + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(27)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(28).getAsNumber() + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(27).getChild(gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(29).getAsNumber() + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(27)) - 1)).getAsString()) - 1))));
+}
+
+{ //Subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList30(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(23).getAsString()) == 0);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4 */
+{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(1);
+}
+}
+}
+
+}
+
+
+};gdjs.Cena_32Floor_32TesteCode.eventsList32 = function(runtimeScene) {
 
 {
 
@@ -3044,7 +3244,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList32 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList33 = function(runtimeScene) {
 
 {
 
@@ -3078,7 +3278,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList31(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList32(runtimeScene);} //End of subevents
 }
 
 }
@@ -3109,7 +3309,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList33 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList34 = function(runtimeScene) {
 
 {
 
@@ -3175,13 +3375,13 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList32(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList33(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList34 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList35 = function(runtimeScene) {
 
 {
 
@@ -3260,7 +3460,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList35 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList36 = function(runtimeScene) {
 
 {
 
@@ -3280,7 +3480,7 @@ gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects5.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList33(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList34(runtimeScene);} //End of subevents
 }
 
 }
@@ -3303,13 +3503,13 @@ gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList34(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList35(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList36 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList37 = function(runtimeScene) {
 
 {
 
@@ -3406,7 +3606,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList37 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList38 = function(runtimeScene) {
 
 {
 
@@ -3470,13 +3670,9 @@ if (isConditionTrue_0) {
     gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].getVariables().getFromIndex(14)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(29).getAsNumber());
 }
 }
-{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4.length ;i < len;++i) {
-    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(1);
-}
-}
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList30(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList31(runtimeScene);} //End of subevents
 }
 
 }
@@ -3569,7 +3765,7 @@ gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2, gdjs.Cena_32Floor_
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList35(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList36(runtimeScene);} //End of subevents
 }
 
 }
@@ -3595,13 +3791,13 @@ gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2, gdjs.Cena_32Floor_
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList36(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList37(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList38 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList39 = function(runtimeScene) {
 
 {
 
@@ -3650,7 +3846,7 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getScene().getVariables().getFromIndex(29).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3[0].getVariables()).getFromIndex(12))));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(30).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3[0].getVariables()).getFromIndex(2))) * 1.8);
+{runtimeScene.getScene().getVariables().getFromIndex(30).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3[0].getVariables()).getFromIndex(2))) * (gdjs.RuntimeObject.getVariableNumber(((gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3[0].getVariables()).getFromIndex(20))));
 }
 {runtimeScene.getScene().getVariables().getFromIndex(31).setNumber(1);
 }
@@ -3669,13 +3865,13 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList37(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList38(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList39 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList40 = function(runtimeScene) {
 
 {
 
@@ -3785,7 +3981,7 @@ if (isConditionTrue_0) {
 
 };gdjs.Cena_32Floor_32TesteCode.mapOfGDgdjs_9546Cena_959532Floor_959532TesteCode_9546GDVigiaObjects3Objects = Hashtable.newFrom({"Vigia": gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3});
 gdjs.Cena_32Floor_32TesteCode.mapOfGDgdjs_9546Cena_959532Floor_959532TesteCode_9546GDPlayerObjects3Objects = Hashtable.newFrom({"Player": gdjs.Cena_32Floor_32TesteCode.GDPlayerObjects3});
-gdjs.Cena_32Floor_32TesteCode.eventsList40 = function(runtimeScene) {
+gdjs.Cena_32Floor_32TesteCode.eventsList41 = function(runtimeScene) {
 
 {
 
@@ -3802,7 +3998,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList41 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList42 = function(runtimeScene) {
 
 {
 
@@ -3932,7 +4128,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList40(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList41(runtimeScene);} //End of subevents
 }
 
 }
@@ -3982,7 +4178,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList42 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList43 = function(runtimeScene) {
 
 {
 
@@ -4269,13 +4465,13 @@ gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2, gdjs.Cena_32Floor_
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList41(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList42(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList43 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList44 = function(runtimeScene) {
 
 {
 
@@ -4304,7 +4500,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList44 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList45 = function(runtimeScene) {
 
 {
 
@@ -4337,14 +4533,14 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList43(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList44(runtimeScene);} //Subevents end.
 }
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList45 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList46 = function(runtimeScene) {
 
 {
 
@@ -4356,7 +4552,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList44(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList45(runtimeScene);} //End of subevents
 }
 
 }
@@ -4406,7 +4602,7 @@ gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Cena_32Floor_32TesteCode.G
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList46 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList47 = function(runtimeScene) {
 
 {
 
@@ -4435,16 +4631,16 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList47 = function(runtimeScene) {
-
 };gdjs.Cena_32Floor_32TesteCode.eventsList48 = function(runtimeScene) {
 
 };gdjs.Cena_32Floor_32TesteCode.eventsList49 = function(runtimeScene) {
 
-};gdjs.Cena_32Floor_32TesteCode.mapOfGDgdjs_9546Cena_959532Floor_959532TesteCode_9546GDLuzCameraObjects2Objects = Hashtable.newFrom({"LuzCamera": gdjs.Cena_32Floor_32TesteCode.GDLuzCameraObjects2});
-gdjs.Cena_32Floor_32TesteCode.eventsList50 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList50 = function(runtimeScene) {
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList51 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.mapOfGDgdjs_9546Cena_959532Floor_959532TesteCode_9546GDLuzCameraObjects2Objects = Hashtable.newFrom({"LuzCamera": gdjs.Cena_32Floor_32TesteCode.GDLuzCameraObjects2});
+gdjs.Cena_32Floor_32TesteCode.eventsList51 = function(runtimeScene) {
+
+};gdjs.Cena_32Floor_32TesteCode.eventsList52 = function(runtimeScene) {
 
 {
 
@@ -4490,7 +4686,7 @@ if (true) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList52 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList53 = function(runtimeScene) {
 
 {
 
@@ -4547,7 +4743,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList53 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList54 = function(runtimeScene) {
 
 {
 
@@ -4598,13 +4794,13 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList52(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList53(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList54 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList55 = function(runtimeScene) {
 
 {
 
@@ -4658,7 +4854,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList55 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList56 = function(runtimeScene) {
 
 {
 
@@ -4675,7 +4871,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList56 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList57 = function(runtimeScene) {
 
 {
 
@@ -4694,7 +4890,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList55(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList56(runtimeScene);} //End of subevents
 }
 
 }
@@ -4746,7 +4942,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList57 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList58 = function(runtimeScene) {
 
 {
 
@@ -4781,7 +4977,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList54(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList55(runtimeScene);} //End of subevents
 }
 
 }
@@ -4862,13 +5058,13 @@ gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDPlayerObjects2, gdjs.Cena_32Floor
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList56(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList57(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList58 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList59 = function(runtimeScene) {
 
 {
 
@@ -4897,7 +5093,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList59 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList60 = function(runtimeScene) {
 
 {
 
@@ -4930,16 +5126,16 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList58(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList59(runtimeScene);} //Subevents end.
 }
 }
 
 }
 
-
-};gdjs.Cena_32Floor_32TesteCode.eventsList60 = function(runtimeScene) {
 
 };gdjs.Cena_32Floor_32TesteCode.eventsList61 = function(runtimeScene) {
+
+};gdjs.Cena_32Floor_32TesteCode.eventsList62 = function(runtimeScene) {
 
 {
 
@@ -4960,9 +5156,9 @@ gdjs.copyArray(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects3, gdjs.Cena_32Floor_
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList62 = function(runtimeScene) {
-
 };gdjs.Cena_32Floor_32TesteCode.eventsList63 = function(runtimeScene) {
+
+};gdjs.Cena_32Floor_32TesteCode.eventsList64 = function(runtimeScene) {
 
 {
 
@@ -4990,6 +5186,10 @@ if (isConditionTrue_0) {
 }
 }
 {for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2[i].getVariables().getFromIndex(20)).setNumber(1.8);
+}
+}
+{for(var i = 0, len = gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2.length ;i < len;++i) {
     gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2[i].returnVariable(gdjs.Cena_32Floor_32TesteCode.GDVigiaObjects2[i].getVariables().getFromIndex(11)).setNumber(runtimeScene.getGame().getVariables().getFromIndex(19).getChild("VistoX").getAsNumber() - 16);
 }
 }
@@ -5003,7 +5203,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList64 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList65 = function(runtimeScene) {
 
 {
 
@@ -5080,7 +5280,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList61(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList62(runtimeScene);} //Subevents end.
 }
 }
 
@@ -5097,13 +5297,13 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList63(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList64(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList65 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList66 = function(runtimeScene) {
 
 {
 
@@ -5115,7 +5315,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList59(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList60(runtimeScene);} //End of subevents
 }
 
 }
@@ -5153,13 +5353,13 @@ gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Cena_32Floor_32TesteC
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList64(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList65(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList66 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList67 = function(runtimeScene) {
 
 {
 
@@ -5188,7 +5388,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList67 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList68 = function(runtimeScene) {
 
 {
 
@@ -5237,7 +5437,7 @@ gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.Cena_32Floor_32TesteCode.GDM
 
 
 };gdjs.Cena_32Floor_32TesteCode.mapOfGDgdjs_9546Cena_959532Floor_959532TesteCode_9546GDRetratoDialogoObjects1Objects = Hashtable.newFrom({"RetratoDialogo": gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects1});
-gdjs.Cena_32Floor_32TesteCode.eventsList68 = function(runtimeScene) {
+gdjs.Cena_32Floor_32TesteCode.eventsList69 = function(runtimeScene) {
 
 {
 
@@ -5336,7 +5536,7 @@ gdjs.copyArray(runtimeScene.getObjects("RetratoDialogo"), gdjs.Cena_32Floor_32Te
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList69 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList70 = function(runtimeScene) {
 
 {
 
@@ -5360,7 +5560,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Cena_32Floor_32TesteCode.eventsList70 = function(runtimeScene) {
+};gdjs.Cena_32Floor_32TesteCode.eventsList71 = function(runtimeScene) {
 
 {
 
@@ -5429,6 +5629,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -5850,6 +6055,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Cena_32Floor_32TesteCode.
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -5896,6 +6105,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -6110,7 +6320,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList38(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList39(runtimeScene);} //Subevents end.
 }
 }
 
@@ -6169,7 +6379,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList39(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList40(runtimeScene);} //Subevents end.
 }
 }
 
@@ -6203,7 +6413,7 @@ if (true) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList42(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList43(runtimeScene);} //Subevents end.
 }
 }
 
@@ -6236,7 +6446,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList45(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList46(runtimeScene);} //End of subevents
 }
 
 }
@@ -6305,7 +6515,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList46(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList47(runtimeScene);} //Subevents end.
 }
 }
 
@@ -6480,7 +6690,7 @@ gdjs.copyArray(runtimeScene.getObjects("LuzCamera"), gdjs.Cena_32Floor_32TesteCo
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList51(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList52(runtimeScene);} //End of subevents
 }
 
 }
@@ -6529,7 +6739,7 @@ gdjs.Cena_32Floor_32TesteCode.GDCameraObjects2.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList53(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList54(runtimeScene);} //Subevents end.
 }
 }
 
@@ -6565,7 +6775,7 @@ if (true) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList57(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList58(runtimeScene);} //Subevents end.
 }
 }
 
@@ -6598,7 +6808,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList65(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList66(runtimeScene);} //End of subevents
 }
 
 }
@@ -6703,7 +6913,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents: 
-gdjs.Cena_32Floor_32TesteCode.eventsList66(runtimeScene);} //Subevents end.
+gdjs.Cena_32Floor_32TesteCode.eventsList67(runtimeScene);} //Subevents end.
 }
 }
 
@@ -6886,7 +7096,7 @@ gdjs.copyArray(runtimeScene.getObjects("Transicao"), gdjs.Cena_32Floor_32TesteCo
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList67(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList68(runtimeScene);} //End of subevents
 }
 
 }
@@ -7018,7 +7228,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList68(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList69(runtimeScene);} //End of subevents
 }
 
 }
@@ -7055,7 +7265,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Cena_32Floor_32TesteCode.eventsList69(runtimeScene);} //End of subevents
+gdjs.Cena_32Floor_32TesteCode.eventsList70(runtimeScene);} //End of subevents
 }
 
 }
@@ -7270,8 +7480,64 @@ gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects5.length = 0;
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects6.length = 0;
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects7.length = 0;
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects8.length = 0;
 
-gdjs.Cena_32Floor_32TesteCode.eventsList70(runtimeScene);
+gdjs.Cena_32Floor_32TesteCode.eventsList71(runtimeScene);
 gdjs.Cena_32Floor_32TesteCode.GDMapObjects1.length = 0;
 gdjs.Cena_32Floor_32TesteCode.GDMapObjects2.length = 0;
 gdjs.Cena_32Floor_32TesteCode.GDMapObjects3.length = 0;
@@ -7416,6 +7682,62 @@ gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects5.length = 0;
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects6.length = 0;
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects7.length = 0;
 gdjs.Cena_32Floor_32TesteCode.GDRetratoDialogoObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudDesenhoObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudIconeObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDHudTextoPObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMapaObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniMarcaObjects8.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects1.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects2.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects3.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects4.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects5.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects6.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects7.length = 0;
+gdjs.Cena_32Floor_32TesteCode.GDMiniTextoObjects8.length = 0;
 
 
 return;

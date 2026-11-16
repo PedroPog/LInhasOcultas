@@ -7,127 +7,230 @@ gdjs.CidadeCode.GDPlayerObjects1_1final = [];
 
 gdjs.CidadeCode.forEachIndex2 = 0;
 
+gdjs.CidadeCode.forEachIndex5 = 0;
+
 gdjs.CidadeCode.forEachObjects2 = [];
+
+gdjs.CidadeCode.forEachObjects5 = [];
 
 gdjs.CidadeCode.forEachTemporary2 = null;
 
+gdjs.CidadeCode.forEachTemporary5 = null;
+
 gdjs.CidadeCode.forEachTotalCount2 = 0;
+
+gdjs.CidadeCode.forEachTotalCount5 = 0;
 
 gdjs.CidadeCode.GDMapObjects1= [];
 gdjs.CidadeCode.GDMapObjects2= [];
 gdjs.CidadeCode.GDMapObjects3= [];
 gdjs.CidadeCode.GDMapObjects4= [];
 gdjs.CidadeCode.GDMapObjects5= [];
+gdjs.CidadeCode.GDMapObjects6= [];
+gdjs.CidadeCode.GDMapObjects7= [];
 gdjs.CidadeCode.GDMapAcimaObjects1= [];
 gdjs.CidadeCode.GDMapAcimaObjects2= [];
 gdjs.CidadeCode.GDMapAcimaObjects3= [];
 gdjs.CidadeCode.GDMapAcimaObjects4= [];
 gdjs.CidadeCode.GDMapAcimaObjects5= [];
+gdjs.CidadeCode.GDMapAcimaObjects6= [];
+gdjs.CidadeCode.GDMapAcimaObjects7= [];
 gdjs.CidadeCode.GDMapColissionObjects1= [];
 gdjs.CidadeCode.GDMapColissionObjects2= [];
 gdjs.CidadeCode.GDMapColissionObjects3= [];
 gdjs.CidadeCode.GDMapColissionObjects4= [];
 gdjs.CidadeCode.GDMapColissionObjects5= [];
+gdjs.CidadeCode.GDMapColissionObjects6= [];
+gdjs.CidadeCode.GDMapColissionObjects7= [];
 gdjs.CidadeCode.GDPredioObjects1= [];
 gdjs.CidadeCode.GDPredioObjects2= [];
 gdjs.CidadeCode.GDPredioObjects3= [];
 gdjs.CidadeCode.GDPredioObjects4= [];
 gdjs.CidadeCode.GDPredioObjects5= [];
+gdjs.CidadeCode.GDPredioObjects6= [];
+gdjs.CidadeCode.GDPredioObjects7= [];
 gdjs.CidadeCode.GDPlacaRuaObjects1= [];
 gdjs.CidadeCode.GDPlacaRuaObjects2= [];
 gdjs.CidadeCode.GDPlacaRuaObjects3= [];
 gdjs.CidadeCode.GDPlacaRuaObjects4= [];
 gdjs.CidadeCode.GDPlacaRuaObjects5= [];
+gdjs.CidadeCode.GDPlacaRuaObjects6= [];
+gdjs.CidadeCode.GDPlacaRuaObjects7= [];
 gdjs.CidadeCode.GDTextoHUDObjects1= [];
 gdjs.CidadeCode.GDTextoHUDObjects2= [];
 gdjs.CidadeCode.GDTextoHUDObjects3= [];
 gdjs.CidadeCode.GDTextoHUDObjects4= [];
 gdjs.CidadeCode.GDTextoHUDObjects5= [];
+gdjs.CidadeCode.GDTextoHUDObjects6= [];
+gdjs.CidadeCode.GDTextoHUDObjects7= [];
 gdjs.CidadeCode.GDDecoracaoObjects1= [];
 gdjs.CidadeCode.GDDecoracaoObjects2= [];
 gdjs.CidadeCode.GDDecoracaoObjects3= [];
 gdjs.CidadeCode.GDDecoracaoObjects4= [];
 gdjs.CidadeCode.GDDecoracaoObjects5= [];
+gdjs.CidadeCode.GDDecoracaoObjects6= [];
+gdjs.CidadeCode.GDDecoracaoObjects7= [];
 gdjs.CidadeCode.GDPlayerObjects1= [];
 gdjs.CidadeCode.GDPlayerObjects2= [];
 gdjs.CidadeCode.GDPlayerObjects3= [];
 gdjs.CidadeCode.GDPlayerObjects4= [];
 gdjs.CidadeCode.GDPlayerObjects5= [];
+gdjs.CidadeCode.GDPlayerObjects6= [];
+gdjs.CidadeCode.GDPlayerObjects7= [];
 gdjs.CidadeCode.GDObstacleObjects1= [];
 gdjs.CidadeCode.GDObstacleObjects2= [];
 gdjs.CidadeCode.GDObstacleObjects3= [];
 gdjs.CidadeCode.GDObstacleObjects4= [];
 gdjs.CidadeCode.GDObstacleObjects5= [];
+gdjs.CidadeCode.GDObstacleObjects6= [];
+gdjs.CidadeCode.GDObstacleObjects7= [];
 gdjs.CidadeCode.GDSensorObjects1= [];
 gdjs.CidadeCode.GDSensorObjects2= [];
 gdjs.CidadeCode.GDSensorObjects3= [];
 gdjs.CidadeCode.GDSensorObjects4= [];
 gdjs.CidadeCode.GDSensorObjects5= [];
+gdjs.CidadeCode.GDSensorObjects6= [];
+gdjs.CidadeCode.GDSensorObjects7= [];
 gdjs.CidadeCode.GDInterativoObjects1= [];
 gdjs.CidadeCode.GDInterativoObjects2= [];
 gdjs.CidadeCode.GDInterativoObjects3= [];
 gdjs.CidadeCode.GDInterativoObjects4= [];
 gdjs.CidadeCode.GDInterativoObjects5= [];
+gdjs.CidadeCode.GDInterativoObjects6= [];
+gdjs.CidadeCode.GDInterativoObjects7= [];
 gdjs.CidadeCode.GDDialogBoxObjects1= [];
 gdjs.CidadeCode.GDDialogBoxObjects2= [];
 gdjs.CidadeCode.GDDialogBoxObjects3= [];
 gdjs.CidadeCode.GDDialogBoxObjects4= [];
 gdjs.CidadeCode.GDDialogBoxObjects5= [];
+gdjs.CidadeCode.GDDialogBoxObjects6= [];
+gdjs.CidadeCode.GDDialogBoxObjects7= [];
 gdjs.CidadeCode.GDDialogTextObjects1= [];
 gdjs.CidadeCode.GDDialogTextObjects2= [];
 gdjs.CidadeCode.GDDialogTextObjects3= [];
 gdjs.CidadeCode.GDDialogTextObjects4= [];
 gdjs.CidadeCode.GDDialogTextObjects5= [];
+gdjs.CidadeCode.GDDialogTextObjects6= [];
+gdjs.CidadeCode.GDDialogTextObjects7= [];
 gdjs.CidadeCode.GDTransicaoObjects1= [];
 gdjs.CidadeCode.GDTransicaoObjects2= [];
 gdjs.CidadeCode.GDTransicaoObjects3= [];
 gdjs.CidadeCode.GDTransicaoObjects4= [];
 gdjs.CidadeCode.GDTransicaoObjects5= [];
+gdjs.CidadeCode.GDTransicaoObjects6= [];
+gdjs.CidadeCode.GDTransicaoObjects7= [];
 gdjs.CidadeCode.GDFadeObjects1= [];
 gdjs.CidadeCode.GDFadeObjects2= [];
 gdjs.CidadeCode.GDFadeObjects3= [];
 gdjs.CidadeCode.GDFadeObjects4= [];
 gdjs.CidadeCode.GDFadeObjects5= [];
+gdjs.CidadeCode.GDFadeObjects6= [];
+gdjs.CidadeCode.GDFadeObjects7= [];
 gdjs.CidadeCode.GDSombraObjects1= [];
 gdjs.CidadeCode.GDSombraObjects2= [];
 gdjs.CidadeCode.GDSombraObjects3= [];
 gdjs.CidadeCode.GDSombraObjects4= [];
 gdjs.CidadeCode.GDSombraObjects5= [];
+gdjs.CidadeCode.GDSombraObjects6= [];
+gdjs.CidadeCode.GDSombraObjects7= [];
 gdjs.CidadeCode.GDLuzLanternaObjects1= [];
 gdjs.CidadeCode.GDLuzLanternaObjects2= [];
 gdjs.CidadeCode.GDLuzLanternaObjects3= [];
 gdjs.CidadeCode.GDLuzLanternaObjects4= [];
 gdjs.CidadeCode.GDLuzLanternaObjects5= [];
+gdjs.CidadeCode.GDLuzLanternaObjects6= [];
+gdjs.CidadeCode.GDLuzLanternaObjects7= [];
 gdjs.CidadeCode.GDVigiaObjects1= [];
 gdjs.CidadeCode.GDVigiaObjects2= [];
 gdjs.CidadeCode.GDVigiaObjects3= [];
 gdjs.CidadeCode.GDVigiaObjects4= [];
 gdjs.CidadeCode.GDVigiaObjects5= [];
+gdjs.CidadeCode.GDVigiaObjects6= [];
+gdjs.CidadeCode.GDVigiaObjects7= [];
 gdjs.CidadeCode.GDPontoRotaObjects1= [];
 gdjs.CidadeCode.GDPontoRotaObjects2= [];
 gdjs.CidadeCode.GDPontoRotaObjects3= [];
 gdjs.CidadeCode.GDPontoRotaObjects4= [];
 gdjs.CidadeCode.GDPontoRotaObjects5= [];
+gdjs.CidadeCode.GDPontoRotaObjects6= [];
+gdjs.CidadeCode.GDPontoRotaObjects7= [];
 gdjs.CidadeCode.GDLuzVigiaObjects1= [];
 gdjs.CidadeCode.GDLuzVigiaObjects2= [];
 gdjs.CidadeCode.GDLuzVigiaObjects3= [];
 gdjs.CidadeCode.GDLuzVigiaObjects4= [];
 gdjs.CidadeCode.GDLuzVigiaObjects5= [];
+gdjs.CidadeCode.GDLuzVigiaObjects6= [];
+gdjs.CidadeCode.GDLuzVigiaObjects7= [];
 gdjs.CidadeCode.GDCameraObjects1= [];
 gdjs.CidadeCode.GDCameraObjects2= [];
 gdjs.CidadeCode.GDCameraObjects3= [];
 gdjs.CidadeCode.GDCameraObjects4= [];
 gdjs.CidadeCode.GDCameraObjects5= [];
+gdjs.CidadeCode.GDCameraObjects6= [];
+gdjs.CidadeCode.GDCameraObjects7= [];
 gdjs.CidadeCode.GDLuzCameraObjects1= [];
 gdjs.CidadeCode.GDLuzCameraObjects2= [];
 gdjs.CidadeCode.GDLuzCameraObjects3= [];
 gdjs.CidadeCode.GDLuzCameraObjects4= [];
 gdjs.CidadeCode.GDLuzCameraObjects5= [];
+gdjs.CidadeCode.GDLuzCameraObjects6= [];
+gdjs.CidadeCode.GDLuzCameraObjects7= [];
 gdjs.CidadeCode.GDRetratoDialogoObjects1= [];
 gdjs.CidadeCode.GDRetratoDialogoObjects2= [];
 gdjs.CidadeCode.GDRetratoDialogoObjects3= [];
 gdjs.CidadeCode.GDRetratoDialogoObjects4= [];
 gdjs.CidadeCode.GDRetratoDialogoObjects5= [];
+gdjs.CidadeCode.GDRetratoDialogoObjects6= [];
+gdjs.CidadeCode.GDRetratoDialogoObjects7= [];
+gdjs.CidadeCode.GDHudDesenhoObjects1= [];
+gdjs.CidadeCode.GDHudDesenhoObjects2= [];
+gdjs.CidadeCode.GDHudDesenhoObjects3= [];
+gdjs.CidadeCode.GDHudDesenhoObjects4= [];
+gdjs.CidadeCode.GDHudDesenhoObjects5= [];
+gdjs.CidadeCode.GDHudDesenhoObjects6= [];
+gdjs.CidadeCode.GDHudDesenhoObjects7= [];
+gdjs.CidadeCode.GDHudIconeObjects1= [];
+gdjs.CidadeCode.GDHudIconeObjects2= [];
+gdjs.CidadeCode.GDHudIconeObjects3= [];
+gdjs.CidadeCode.GDHudIconeObjects4= [];
+gdjs.CidadeCode.GDHudIconeObjects5= [];
+gdjs.CidadeCode.GDHudIconeObjects6= [];
+gdjs.CidadeCode.GDHudIconeObjects7= [];
+gdjs.CidadeCode.GDHudTextoObjects1= [];
+gdjs.CidadeCode.GDHudTextoObjects2= [];
+gdjs.CidadeCode.GDHudTextoObjects3= [];
+gdjs.CidadeCode.GDHudTextoObjects4= [];
+gdjs.CidadeCode.GDHudTextoObjects5= [];
+gdjs.CidadeCode.GDHudTextoObjects6= [];
+gdjs.CidadeCode.GDHudTextoObjects7= [];
+gdjs.CidadeCode.GDHudTextoPObjects1= [];
+gdjs.CidadeCode.GDHudTextoPObjects2= [];
+gdjs.CidadeCode.GDHudTextoPObjects3= [];
+gdjs.CidadeCode.GDHudTextoPObjects4= [];
+gdjs.CidadeCode.GDHudTextoPObjects5= [];
+gdjs.CidadeCode.GDHudTextoPObjects6= [];
+gdjs.CidadeCode.GDHudTextoPObjects7= [];
+gdjs.CidadeCode.GDMiniMapaObjects1= [];
+gdjs.CidadeCode.GDMiniMapaObjects2= [];
+gdjs.CidadeCode.GDMiniMapaObjects3= [];
+gdjs.CidadeCode.GDMiniMapaObjects4= [];
+gdjs.CidadeCode.GDMiniMapaObjects5= [];
+gdjs.CidadeCode.GDMiniMapaObjects6= [];
+gdjs.CidadeCode.GDMiniMapaObjects7= [];
+gdjs.CidadeCode.GDMiniMarcaObjects1= [];
+gdjs.CidadeCode.GDMiniMarcaObjects2= [];
+gdjs.CidadeCode.GDMiniMarcaObjects3= [];
+gdjs.CidadeCode.GDMiniMarcaObjects4= [];
+gdjs.CidadeCode.GDMiniMarcaObjects5= [];
+gdjs.CidadeCode.GDMiniMarcaObjects6= [];
+gdjs.CidadeCode.GDMiniMarcaObjects7= [];
+gdjs.CidadeCode.GDMiniTextoObjects1= [];
+gdjs.CidadeCode.GDMiniTextoObjects2= [];
+gdjs.CidadeCode.GDMiniTextoObjects3= [];
+gdjs.CidadeCode.GDMiniTextoObjects4= [];
+gdjs.CidadeCode.GDMiniTextoObjects5= [];
+gdjs.CidadeCode.GDMiniTextoObjects6= [];
+gdjs.CidadeCode.GDMiniTextoObjects7= [];
 
 
 gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.CidadeCode.GDSensorObjects1});
@@ -2680,8 +2783,741 @@ gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.CidadeCode.GDMapObjects1);
 
 };gdjs.CidadeCode.eventsList26 = function(runtimeScene) {
 
-};gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDRetratoDialogoObjects1Objects = Hashtable.newFrom({"RetratoDialogo": gdjs.CidadeCode.GDRetratoDialogoObjects1});
+};gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMapaObjects2Objects = Hashtable.newFrom({"MiniMapa": gdjs.CidadeCode.GDMiniMapaObjects2});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects3Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects3});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects6Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects6});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects6Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects6});
 gdjs.CidadeCode.eventsList27 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.CidadeCode.GDInterativoObjects5, gdjs.CidadeCode.GDInterativoObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild(((gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.CidadeCode.GDInterativoObjects6[0].getVariables()).getFromIndex(9).getAsString()).getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.CidadeCode.GDInterativoObjects6 */
+gdjs.CidadeCode.GDMiniMarcaObjects6.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects6Objects, runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() + ((( gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? 0 :gdjs.CidadeCode.GDInterativoObjects6[0].getPointX("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - 5, runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() + ((( gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? 0 :gdjs.CidadeCode.GDInterativoObjects6[0].getPointY("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - 5, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects6.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects6[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects6.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects6[i].setZOrder(410);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(5).concatenateString("• (resolvido) " + ((gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.CidadeCode.GDInterativoObjects6[0].getVariables()).getFromIndex(24).getAsString() + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine());
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.CidadeCode.GDInterativoObjects5, gdjs.CidadeCode.GDInterativoObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(9).getChild(((gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.CidadeCode.GDInterativoObjects6[0].getVariables()).getFromIndex(9).getAsString()).getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(15).getChild(((gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.CidadeCode.GDInterativoObjects6[0].getVariables()).getFromIndex(19).getAsString()).getAsBoolean();
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.CidadeCode.GDInterativoObjects6 */
+gdjs.CidadeCode.GDMiniMarcaObjects6.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects6Objects, runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() + ((( gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? 0 :gdjs.CidadeCode.GDInterativoObjects6[0].getPointX("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - 5, runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() + ((( gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? 0 :gdjs.CidadeCode.GDInterativoObjects6[0].getPointY("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - 5, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects6.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects6[i].getBehavior("Animation").setAnimationName("pista");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects6.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects6[i].setZOrder(410);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(5).concatenateString("• " + ((gdjs.CidadeCode.GDInterativoObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.CidadeCode.GDInterativoObjects6[0].getVariables()).getFromIndex(24).getAsString() + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine());
+}
+}
+
+}
+
+
+};gdjs.CidadeCode.eventsList28 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Interativo"), gdjs.CidadeCode.GDInterativoObjects4);
+
+for (gdjs.CidadeCode.forEachIndex5 = 0;gdjs.CidadeCode.forEachIndex5 < gdjs.CidadeCode.GDInterativoObjects4.length;++gdjs.CidadeCode.forEachIndex5) {
+gdjs.CidadeCode.GDInterativoObjects5.length = 0;
+
+
+gdjs.CidadeCode.forEachTemporary5 = gdjs.CidadeCode.GDInterativoObjects4[gdjs.CidadeCode.forEachIndex5];
+gdjs.CidadeCode.GDInterativoObjects5.push(gdjs.CidadeCode.forEachTemporary5);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.CidadeCode.GDInterativoObjects5.length;i<l;++i) {
+    if ( gdjs.CidadeCode.GDInterativoObjects5[i].getVariableString(gdjs.CidadeCode.GDInterativoObjects5[i].getVariables().getFromIndex(0)) == "puzzle" ) {
+        isConditionTrue_0 = true;
+        gdjs.CidadeCode.GDInterativoObjects5[k] = gdjs.CidadeCode.GDInterativoObjects5[i];
+        ++k;
+    }
+}
+gdjs.CidadeCode.GDInterativoObjects5.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents: 
+gdjs.CidadeCode.eventsList27(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsString() == "");
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString("Nenhuma pista neste andar ainda. As conversas da cidade viram estrelas aqui.");
+}
+}
+
+}
+
+
+};gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects4});
+gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects3Objects = Hashtable.newFrom({"MiniMarca": gdjs.CidadeCode.GDMiniMarcaObjects3});
+gdjs.CidadeCode.eventsList29 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa1_historiador").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 56, 124, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa2_rosa").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 92, 124, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa3_escultor").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 226, 124, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa4_arquivista").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 262, 124, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja1_antiquario").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 62, 194, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja2_livraria").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 112, 194, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja3_quimico").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 212, 194, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja4_relojoeiro").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 262, 194, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja5_molduras").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 262, 258, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("visto");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa1_historiador").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 56, 124, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa2_rosa").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 92, 124, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa3_escultor").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 226, 124, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("casa4_arquivista").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 262, 124, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja1_antiquario").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 62, 194, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja2_livraria").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 112, 194, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja3_quimico").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 212, 194, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja4_relojoeiro").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects4Objects, 262, 194, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects4.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects4[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild("loja5_molduras").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMarcaObjects3.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects3Objects, 262, 258, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects3[i].getBehavior("Animation").setAnimationName("falta");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects3[i].setZOrder(410);
+}
+}
+}
+
+}
+
+
+};gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniTextoObjects2Objects = Hashtable.newFrom({"MiniTexto": gdjs.CidadeCode.GDMiniTextoObjects2});
+gdjs.CidadeCode.eventsList30 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.CidadeCode.GDPlayerObjects3);
+gdjs.CidadeCode.GDMiniMarcaObjects3.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMarcaObjects3Objects, runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() + ((( gdjs.CidadeCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.CidadeCode.GDPlayerObjects3[0].getPointX("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - 5, runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() + ((( gdjs.CidadeCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.CidadeCode.GDPlayerObjects3[0].getPointY("")) + 24) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - 5, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects3[i].getBehavior("Animation").setAnimationName("voce");
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects3[i].setZOrder(420);
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects3.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects3[i].returnVariable(gdjs.CidadeCode.GDMiniMarcaObjects3[i].getVariables().getFromIndex(0)).setString("voce");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsString() != "cidade");
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.CidadeCode.eventsList28(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsString() == "cidade");
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString("Já conversei com " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(24).getAsNumber()) + " de 9.");
+}
+
+{ //Subevents
+gdjs.CidadeCode.eventsList29(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.CidadeCode.GDMiniTextoObjects2.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniTextoObjects2Objects, runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber(), "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniTextoObjects2.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniTextoObjects2[i].setZOrder(420);
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniTextoObjects2.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniTextoObjects2[i].setWrapping(true);
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniTextoObjects2.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniTextoObjects2[i].setWrappingWidth(runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniTextoObjects2.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniTextoObjects2[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(5).getAsString());
+}
+}
+}
+
+}
+
+
+};gdjs.CidadeCode.eventsList31 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Mapa").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.CidadeCode.GDMiniMapaObjects2.length = 0;
+
+{runtimeScene.getGame().getVariables().getFromIndex(46).setBoolean(true);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/dialogo_avancar.wav", false, 60, 1);
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDMiniMapaObjects2Objects, 0, 0, "UI");
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMapaObjects2.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMapaObjects2[i].getBehavior("Animation").setAnimationName(runtimeScene.getScene().getVariables().getFromIndex(4).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMapaObjects2.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMapaObjects2[i].setZOrder(400);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(5).setString("");
+}
+
+{ //Subevents
+gdjs.CidadeCode.eventsList30(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Mapa").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("[pensativa]Eu não peguei o mapa do vô... ele ficou no meu quarto.");
+}
+}
+
+}
+
+
+};gdjs.CidadeCode.mapOfGDgdjs_9546CidadeCode_9546GDRetratoDialogoObjects1Objects = Hashtable.newFrom({"RetratoDialogo": gdjs.CidadeCode.GDRetratoDialogoObjects1});
+gdjs.CidadeCode.eventsList32 = function(runtimeScene) {
 
 {
 
@@ -2780,7 +3616,7 @@ gdjs.copyArray(runtimeScene.getObjects("RetratoDialogo"), gdjs.CidadeCode.GDRetr
 }
 
 
-};gdjs.CidadeCode.eventsList28 = function(runtimeScene) {
+};gdjs.CidadeCode.eventsList33 = function(runtimeScene) {
 
 {
 
@@ -2804,7 +3640,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.CidadeCode.eventsList29 = function(runtimeScene) {
+};gdjs.CidadeCode.eventsList34 = function(runtimeScene) {
 
 {
 
@@ -2888,6 +3724,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -3324,6 +4165,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.CidadeCode.GDPlayerObject
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3370,6 +4215,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -3628,7 +4474,157 @@ let isConditionTrue_0 = false;
 {
 gdjs.copyArray(runtimeScene.getObjects("TextoHUD"), gdjs.CidadeCode.GDTextoHUDObjects1);
 {for(var i = 0, len = gdjs.CidadeCode.GDTextoHUDObjects1.length ;i < len;++i) {
-    gdjs.CidadeCode.GDTextoHUDObjects1[i].getBehavior("Text").setText("DIA  -  Locais visitados: " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(24).getAsNumber()) + "/9      E: conversar     Shift: correr");
+    gdjs.CidadeCode.GDTextoHUDObjects1[i].getBehavior("Text").setText("E: conversar     Shift: correr     M: mapa");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(46).setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(47).setBoolean(false);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getGame().getVariables().getFromIndex(47).setBoolean(false);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "m");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Escape");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("MiniMapa"), gdjs.CidadeCode.GDMiniMapaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("MiniMarca"), gdjs.CidadeCode.GDMiniMarcaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("MiniTexto"), gdjs.CidadeCode.GDMiniTextoObjects1);
+{runtimeScene.getGame().getVariables().getFromIndex(46).setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(47).setBoolean(true);
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMapaObjects1.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMapaObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects1.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniTextoObjects1.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniTextoObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/dialogo_avancar.wav", false, 55, 1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "m");
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(47).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+}
+}
+}
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.CidadeCode.eventsList31(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("MiniMarca"), gdjs.CidadeCode.GDMiniMarcaObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.CidadeCode.GDMiniMarcaObjects1.length;i<l;++i) {
+    if ( gdjs.CidadeCode.GDMiniMarcaObjects1[i].getVariableString(gdjs.CidadeCode.GDMiniMarcaObjects1[i].getVariables().getFromIndex(0)) == "voce" ) {
+        isConditionTrue_0 = true;
+        gdjs.CidadeCode.GDMiniMarcaObjects1[k] = gdjs.CidadeCode.GDMiniMarcaObjects1[i];
+        ++k;
+    }
+}
+gdjs.CidadeCode.GDMiniMarcaObjects1.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.CidadeCode.GDMiniMarcaObjects1 */
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.CidadeCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects1.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects1[i].setPosition(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() + ((( gdjs.CidadeCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.CidadeCode.GDPlayerObjects1[0].getPointX("")) + 16) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - 5,runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() + ((( gdjs.CidadeCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.CidadeCode.GDPlayerObjects1[0].getPointY("")) + 24) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() - 5);
+}
+}
+{for(var i = 0, len = gdjs.CidadeCode.GDMiniMarcaObjects1.length ;i < len;++i) {
+    gdjs.CidadeCode.GDMiniMarcaObjects1[i].getBehavior("Opacity").setOpacity(150 + 105 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 8));
 }
 }
 }
@@ -3744,7 +4740,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.CidadeCode.eventsList27(runtimeScene);} //End of subevents
+gdjs.CidadeCode.eventsList32(runtimeScene);} //End of subevents
 }
 
 }
@@ -3781,7 +4777,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.CidadeCode.eventsList28(runtimeScene);} //End of subevents
+gdjs.CidadeCode.eventsList33(runtimeScene);} //End of subevents
 }
 
 }
@@ -3857,233 +4853,423 @@ gdjs.CidadeCode.GDMapObjects2.length = 0;
 gdjs.CidadeCode.GDMapObjects3.length = 0;
 gdjs.CidadeCode.GDMapObjects4.length = 0;
 gdjs.CidadeCode.GDMapObjects5.length = 0;
+gdjs.CidadeCode.GDMapObjects6.length = 0;
+gdjs.CidadeCode.GDMapObjects7.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects1.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects2.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects3.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects4.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects5.length = 0;
+gdjs.CidadeCode.GDMapAcimaObjects6.length = 0;
+gdjs.CidadeCode.GDMapAcimaObjects7.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects1.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects2.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects3.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects4.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects5.length = 0;
+gdjs.CidadeCode.GDMapColissionObjects6.length = 0;
+gdjs.CidadeCode.GDMapColissionObjects7.length = 0;
 gdjs.CidadeCode.GDPredioObjects1.length = 0;
 gdjs.CidadeCode.GDPredioObjects2.length = 0;
 gdjs.CidadeCode.GDPredioObjects3.length = 0;
 gdjs.CidadeCode.GDPredioObjects4.length = 0;
 gdjs.CidadeCode.GDPredioObjects5.length = 0;
+gdjs.CidadeCode.GDPredioObjects6.length = 0;
+gdjs.CidadeCode.GDPredioObjects7.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects1.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects2.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects3.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects4.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects5.length = 0;
+gdjs.CidadeCode.GDPlacaRuaObjects6.length = 0;
+gdjs.CidadeCode.GDPlacaRuaObjects7.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects1.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects2.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects3.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects4.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects5.length = 0;
+gdjs.CidadeCode.GDTextoHUDObjects6.length = 0;
+gdjs.CidadeCode.GDTextoHUDObjects7.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects1.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects2.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects3.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects4.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects5.length = 0;
+gdjs.CidadeCode.GDDecoracaoObjects6.length = 0;
+gdjs.CidadeCode.GDDecoracaoObjects7.length = 0;
 gdjs.CidadeCode.GDPlayerObjects1.length = 0;
 gdjs.CidadeCode.GDPlayerObjects2.length = 0;
 gdjs.CidadeCode.GDPlayerObjects3.length = 0;
 gdjs.CidadeCode.GDPlayerObjects4.length = 0;
 gdjs.CidadeCode.GDPlayerObjects5.length = 0;
+gdjs.CidadeCode.GDPlayerObjects6.length = 0;
+gdjs.CidadeCode.GDPlayerObjects7.length = 0;
 gdjs.CidadeCode.GDObstacleObjects1.length = 0;
 gdjs.CidadeCode.GDObstacleObjects2.length = 0;
 gdjs.CidadeCode.GDObstacleObjects3.length = 0;
 gdjs.CidadeCode.GDObstacleObjects4.length = 0;
 gdjs.CidadeCode.GDObstacleObjects5.length = 0;
+gdjs.CidadeCode.GDObstacleObjects6.length = 0;
+gdjs.CidadeCode.GDObstacleObjects7.length = 0;
 gdjs.CidadeCode.GDSensorObjects1.length = 0;
 gdjs.CidadeCode.GDSensorObjects2.length = 0;
 gdjs.CidadeCode.GDSensorObjects3.length = 0;
 gdjs.CidadeCode.GDSensorObjects4.length = 0;
 gdjs.CidadeCode.GDSensorObjects5.length = 0;
+gdjs.CidadeCode.GDSensorObjects6.length = 0;
+gdjs.CidadeCode.GDSensorObjects7.length = 0;
 gdjs.CidadeCode.GDInterativoObjects1.length = 0;
 gdjs.CidadeCode.GDInterativoObjects2.length = 0;
 gdjs.CidadeCode.GDInterativoObjects3.length = 0;
 gdjs.CidadeCode.GDInterativoObjects4.length = 0;
 gdjs.CidadeCode.GDInterativoObjects5.length = 0;
+gdjs.CidadeCode.GDInterativoObjects6.length = 0;
+gdjs.CidadeCode.GDInterativoObjects7.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects1.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects2.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects3.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects4.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects5.length = 0;
+gdjs.CidadeCode.GDDialogBoxObjects6.length = 0;
+gdjs.CidadeCode.GDDialogBoxObjects7.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects1.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects2.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects3.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects4.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects5.length = 0;
+gdjs.CidadeCode.GDDialogTextObjects6.length = 0;
+gdjs.CidadeCode.GDDialogTextObjects7.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects1.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects2.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects3.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects4.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects5.length = 0;
+gdjs.CidadeCode.GDTransicaoObjects6.length = 0;
+gdjs.CidadeCode.GDTransicaoObjects7.length = 0;
 gdjs.CidadeCode.GDFadeObjects1.length = 0;
 gdjs.CidadeCode.GDFadeObjects2.length = 0;
 gdjs.CidadeCode.GDFadeObjects3.length = 0;
 gdjs.CidadeCode.GDFadeObjects4.length = 0;
 gdjs.CidadeCode.GDFadeObjects5.length = 0;
+gdjs.CidadeCode.GDFadeObjects6.length = 0;
+gdjs.CidadeCode.GDFadeObjects7.length = 0;
 gdjs.CidadeCode.GDSombraObjects1.length = 0;
 gdjs.CidadeCode.GDSombraObjects2.length = 0;
 gdjs.CidadeCode.GDSombraObjects3.length = 0;
 gdjs.CidadeCode.GDSombraObjects4.length = 0;
 gdjs.CidadeCode.GDSombraObjects5.length = 0;
+gdjs.CidadeCode.GDSombraObjects6.length = 0;
+gdjs.CidadeCode.GDSombraObjects7.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects1.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects2.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects3.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects4.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects5.length = 0;
+gdjs.CidadeCode.GDLuzLanternaObjects6.length = 0;
+gdjs.CidadeCode.GDLuzLanternaObjects7.length = 0;
 gdjs.CidadeCode.GDVigiaObjects1.length = 0;
 gdjs.CidadeCode.GDVigiaObjects2.length = 0;
 gdjs.CidadeCode.GDVigiaObjects3.length = 0;
 gdjs.CidadeCode.GDVigiaObjects4.length = 0;
 gdjs.CidadeCode.GDVigiaObjects5.length = 0;
+gdjs.CidadeCode.GDVigiaObjects6.length = 0;
+gdjs.CidadeCode.GDVigiaObjects7.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects1.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects2.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects3.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects4.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects5.length = 0;
+gdjs.CidadeCode.GDPontoRotaObjects6.length = 0;
+gdjs.CidadeCode.GDPontoRotaObjects7.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects1.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects2.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects3.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects4.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects5.length = 0;
+gdjs.CidadeCode.GDLuzVigiaObjects6.length = 0;
+gdjs.CidadeCode.GDLuzVigiaObjects7.length = 0;
 gdjs.CidadeCode.GDCameraObjects1.length = 0;
 gdjs.CidadeCode.GDCameraObjects2.length = 0;
 gdjs.CidadeCode.GDCameraObjects3.length = 0;
 gdjs.CidadeCode.GDCameraObjects4.length = 0;
 gdjs.CidadeCode.GDCameraObjects5.length = 0;
+gdjs.CidadeCode.GDCameraObjects6.length = 0;
+gdjs.CidadeCode.GDCameraObjects7.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects1.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects2.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects3.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects4.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects5.length = 0;
+gdjs.CidadeCode.GDLuzCameraObjects6.length = 0;
+gdjs.CidadeCode.GDLuzCameraObjects7.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects1.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.CidadeCode.GDRetratoDialogoObjects6.length = 0;
+gdjs.CidadeCode.GDRetratoDialogoObjects7.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects1.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects2.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects3.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects4.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects5.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects6.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects7.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects1.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects2.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects3.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects4.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects5.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects6.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects7.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects1.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects2.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects3.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects4.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects5.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects6.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects7.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects1.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects2.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects3.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects4.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects5.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects6.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects7.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects1.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects2.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects3.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects4.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects5.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects6.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects7.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects1.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects2.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects3.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects5.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects6.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects7.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects1.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects2.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects3.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects4.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects5.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects6.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects7.length = 0;
 
-gdjs.CidadeCode.eventsList29(runtimeScene);
+gdjs.CidadeCode.eventsList34(runtimeScene);
 gdjs.CidadeCode.GDMapObjects1.length = 0;
 gdjs.CidadeCode.GDMapObjects2.length = 0;
 gdjs.CidadeCode.GDMapObjects3.length = 0;
 gdjs.CidadeCode.GDMapObjects4.length = 0;
 gdjs.CidadeCode.GDMapObjects5.length = 0;
+gdjs.CidadeCode.GDMapObjects6.length = 0;
+gdjs.CidadeCode.GDMapObjects7.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects1.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects2.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects3.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects4.length = 0;
 gdjs.CidadeCode.GDMapAcimaObjects5.length = 0;
+gdjs.CidadeCode.GDMapAcimaObjects6.length = 0;
+gdjs.CidadeCode.GDMapAcimaObjects7.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects1.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects2.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects3.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects4.length = 0;
 gdjs.CidadeCode.GDMapColissionObjects5.length = 0;
+gdjs.CidadeCode.GDMapColissionObjects6.length = 0;
+gdjs.CidadeCode.GDMapColissionObjects7.length = 0;
 gdjs.CidadeCode.GDPredioObjects1.length = 0;
 gdjs.CidadeCode.GDPredioObjects2.length = 0;
 gdjs.CidadeCode.GDPredioObjects3.length = 0;
 gdjs.CidadeCode.GDPredioObjects4.length = 0;
 gdjs.CidadeCode.GDPredioObjects5.length = 0;
+gdjs.CidadeCode.GDPredioObjects6.length = 0;
+gdjs.CidadeCode.GDPredioObjects7.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects1.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects2.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects3.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects4.length = 0;
 gdjs.CidadeCode.GDPlacaRuaObjects5.length = 0;
+gdjs.CidadeCode.GDPlacaRuaObjects6.length = 0;
+gdjs.CidadeCode.GDPlacaRuaObjects7.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects1.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects2.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects3.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects4.length = 0;
 gdjs.CidadeCode.GDTextoHUDObjects5.length = 0;
+gdjs.CidadeCode.GDTextoHUDObjects6.length = 0;
+gdjs.CidadeCode.GDTextoHUDObjects7.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects1.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects2.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects3.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects4.length = 0;
 gdjs.CidadeCode.GDDecoracaoObjects5.length = 0;
+gdjs.CidadeCode.GDDecoracaoObjects6.length = 0;
+gdjs.CidadeCode.GDDecoracaoObjects7.length = 0;
 gdjs.CidadeCode.GDPlayerObjects1.length = 0;
 gdjs.CidadeCode.GDPlayerObjects2.length = 0;
 gdjs.CidadeCode.GDPlayerObjects3.length = 0;
 gdjs.CidadeCode.GDPlayerObjects4.length = 0;
 gdjs.CidadeCode.GDPlayerObjects5.length = 0;
+gdjs.CidadeCode.GDPlayerObjects6.length = 0;
+gdjs.CidadeCode.GDPlayerObjects7.length = 0;
 gdjs.CidadeCode.GDObstacleObjects1.length = 0;
 gdjs.CidadeCode.GDObstacleObjects2.length = 0;
 gdjs.CidadeCode.GDObstacleObjects3.length = 0;
 gdjs.CidadeCode.GDObstacleObjects4.length = 0;
 gdjs.CidadeCode.GDObstacleObjects5.length = 0;
+gdjs.CidadeCode.GDObstacleObjects6.length = 0;
+gdjs.CidadeCode.GDObstacleObjects7.length = 0;
 gdjs.CidadeCode.GDSensorObjects1.length = 0;
 gdjs.CidadeCode.GDSensorObjects2.length = 0;
 gdjs.CidadeCode.GDSensorObjects3.length = 0;
 gdjs.CidadeCode.GDSensorObjects4.length = 0;
 gdjs.CidadeCode.GDSensorObjects5.length = 0;
+gdjs.CidadeCode.GDSensorObjects6.length = 0;
+gdjs.CidadeCode.GDSensorObjects7.length = 0;
 gdjs.CidadeCode.GDInterativoObjects1.length = 0;
 gdjs.CidadeCode.GDInterativoObjects2.length = 0;
 gdjs.CidadeCode.GDInterativoObjects3.length = 0;
 gdjs.CidadeCode.GDInterativoObjects4.length = 0;
 gdjs.CidadeCode.GDInterativoObjects5.length = 0;
+gdjs.CidadeCode.GDInterativoObjects6.length = 0;
+gdjs.CidadeCode.GDInterativoObjects7.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects1.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects2.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects3.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects4.length = 0;
 gdjs.CidadeCode.GDDialogBoxObjects5.length = 0;
+gdjs.CidadeCode.GDDialogBoxObjects6.length = 0;
+gdjs.CidadeCode.GDDialogBoxObjects7.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects1.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects2.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects3.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects4.length = 0;
 gdjs.CidadeCode.GDDialogTextObjects5.length = 0;
+gdjs.CidadeCode.GDDialogTextObjects6.length = 0;
+gdjs.CidadeCode.GDDialogTextObjects7.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects1.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects2.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects3.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects4.length = 0;
 gdjs.CidadeCode.GDTransicaoObjects5.length = 0;
+gdjs.CidadeCode.GDTransicaoObjects6.length = 0;
+gdjs.CidadeCode.GDTransicaoObjects7.length = 0;
 gdjs.CidadeCode.GDFadeObjects1.length = 0;
 gdjs.CidadeCode.GDFadeObjects2.length = 0;
 gdjs.CidadeCode.GDFadeObjects3.length = 0;
 gdjs.CidadeCode.GDFadeObjects4.length = 0;
 gdjs.CidadeCode.GDFadeObjects5.length = 0;
+gdjs.CidadeCode.GDFadeObjects6.length = 0;
+gdjs.CidadeCode.GDFadeObjects7.length = 0;
 gdjs.CidadeCode.GDSombraObjects1.length = 0;
 gdjs.CidadeCode.GDSombraObjects2.length = 0;
 gdjs.CidadeCode.GDSombraObjects3.length = 0;
 gdjs.CidadeCode.GDSombraObjects4.length = 0;
 gdjs.CidadeCode.GDSombraObjects5.length = 0;
+gdjs.CidadeCode.GDSombraObjects6.length = 0;
+gdjs.CidadeCode.GDSombraObjects7.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects1.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects2.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects3.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects4.length = 0;
 gdjs.CidadeCode.GDLuzLanternaObjects5.length = 0;
+gdjs.CidadeCode.GDLuzLanternaObjects6.length = 0;
+gdjs.CidadeCode.GDLuzLanternaObjects7.length = 0;
 gdjs.CidadeCode.GDVigiaObjects1.length = 0;
 gdjs.CidadeCode.GDVigiaObjects2.length = 0;
 gdjs.CidadeCode.GDVigiaObjects3.length = 0;
 gdjs.CidadeCode.GDVigiaObjects4.length = 0;
 gdjs.CidadeCode.GDVigiaObjects5.length = 0;
+gdjs.CidadeCode.GDVigiaObjects6.length = 0;
+gdjs.CidadeCode.GDVigiaObjects7.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects1.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects2.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects3.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects4.length = 0;
 gdjs.CidadeCode.GDPontoRotaObjects5.length = 0;
+gdjs.CidadeCode.GDPontoRotaObjects6.length = 0;
+gdjs.CidadeCode.GDPontoRotaObjects7.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects1.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects2.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects3.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects4.length = 0;
 gdjs.CidadeCode.GDLuzVigiaObjects5.length = 0;
+gdjs.CidadeCode.GDLuzVigiaObjects6.length = 0;
+gdjs.CidadeCode.GDLuzVigiaObjects7.length = 0;
 gdjs.CidadeCode.GDCameraObjects1.length = 0;
 gdjs.CidadeCode.GDCameraObjects2.length = 0;
 gdjs.CidadeCode.GDCameraObjects3.length = 0;
 gdjs.CidadeCode.GDCameraObjects4.length = 0;
 gdjs.CidadeCode.GDCameraObjects5.length = 0;
+gdjs.CidadeCode.GDCameraObjects6.length = 0;
+gdjs.CidadeCode.GDCameraObjects7.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects1.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects2.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects3.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects4.length = 0;
 gdjs.CidadeCode.GDLuzCameraObjects5.length = 0;
+gdjs.CidadeCode.GDLuzCameraObjects6.length = 0;
+gdjs.CidadeCode.GDLuzCameraObjects7.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects1.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.CidadeCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.CidadeCode.GDRetratoDialogoObjects6.length = 0;
+gdjs.CidadeCode.GDRetratoDialogoObjects7.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects1.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects2.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects3.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects4.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects5.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects6.length = 0;
+gdjs.CidadeCode.GDHudDesenhoObjects7.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects1.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects2.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects3.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects4.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects5.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects6.length = 0;
+gdjs.CidadeCode.GDHudIconeObjects7.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects1.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects2.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects3.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects4.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects5.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects6.length = 0;
+gdjs.CidadeCode.GDHudTextoObjects7.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects1.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects2.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects3.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects4.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects5.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects6.length = 0;
+gdjs.CidadeCode.GDHudTextoPObjects7.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects1.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects2.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects3.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects4.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects5.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects6.length = 0;
+gdjs.CidadeCode.GDMiniMapaObjects7.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects1.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects2.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects3.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects4.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects5.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects6.length = 0;
+gdjs.CidadeCode.GDMiniMarcaObjects7.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects1.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects2.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects3.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects4.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects5.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects6.length = 0;
+gdjs.CidadeCode.GDMiniTextoObjects7.length = 0;
 
 
 return;

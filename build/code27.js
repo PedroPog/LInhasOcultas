@@ -108,6 +108,41 @@ gdjs.Casa_32IreneCode.GDRetratoDialogoObjects2= [];
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects3= [];
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects4= [];
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects5= [];
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects1= [];
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects2= [];
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects3= [];
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects4= [];
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects5= [];
+gdjs.Casa_32IreneCode.GDHudIconeObjects1= [];
+gdjs.Casa_32IreneCode.GDHudIconeObjects2= [];
+gdjs.Casa_32IreneCode.GDHudIconeObjects3= [];
+gdjs.Casa_32IreneCode.GDHudIconeObjects4= [];
+gdjs.Casa_32IreneCode.GDHudIconeObjects5= [];
+gdjs.Casa_32IreneCode.GDHudTextoObjects1= [];
+gdjs.Casa_32IreneCode.GDHudTextoObjects2= [];
+gdjs.Casa_32IreneCode.GDHudTextoObjects3= [];
+gdjs.Casa_32IreneCode.GDHudTextoObjects4= [];
+gdjs.Casa_32IreneCode.GDHudTextoObjects5= [];
+gdjs.Casa_32IreneCode.GDHudTextoPObjects1= [];
+gdjs.Casa_32IreneCode.GDHudTextoPObjects2= [];
+gdjs.Casa_32IreneCode.GDHudTextoPObjects3= [];
+gdjs.Casa_32IreneCode.GDHudTextoPObjects4= [];
+gdjs.Casa_32IreneCode.GDHudTextoPObjects5= [];
+gdjs.Casa_32IreneCode.GDMiniMapaObjects1= [];
+gdjs.Casa_32IreneCode.GDMiniMapaObjects2= [];
+gdjs.Casa_32IreneCode.GDMiniMapaObjects3= [];
+gdjs.Casa_32IreneCode.GDMiniMapaObjects4= [];
+gdjs.Casa_32IreneCode.GDMiniMapaObjects5= [];
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects1= [];
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects2= [];
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects3= [];
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects4= [];
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects5= [];
+gdjs.Casa_32IreneCode.GDMiniTextoObjects1= [];
+gdjs.Casa_32IreneCode.GDMiniTextoObjects2= [];
+gdjs.Casa_32IreneCode.GDMiniTextoObjects3= [];
+gdjs.Casa_32IreneCode.GDMiniTextoObjects4= [];
+gdjs.Casa_32IreneCode.GDMiniTextoObjects5= [];
 
 
 gdjs.Casa_32IreneCode.mapOfGDgdjs_9546Casa_959532IreneCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Casa_32IreneCode.GDSensorObjects1});
@@ -2818,6 +2853,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -3254,6 +3294,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Casa_32IreneCode.GDPlayer
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3300,6 +3344,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -3805,6 +3850,41 @@ gdjs.Casa_32IreneCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects5.length = 0;
 
 gdjs.Casa_32IreneCode.eventsList27(runtimeScene);
 gdjs.Casa_32IreneCode.GDMapObjects1.length = 0;
@@ -3902,6 +3982,41 @@ gdjs.Casa_32IreneCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Casa_32IreneCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDHudIconeObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDHudTextoPObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMapaObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects1.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects2.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects3.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects4.length = 0;
+gdjs.Casa_32IreneCode.GDMiniTextoObjects5.length = 0;
 
 
 return;

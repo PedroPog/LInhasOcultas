@@ -108,6 +108,41 @@ gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects2= [];
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects3= [];
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects4= [];
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects5= [];
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects1= [];
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects2= [];
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects3= [];
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects4= [];
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects5= [];
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects1= [];
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects2= [];
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects3= [];
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects4= [];
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects5= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects1= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects2= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects3= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects4= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects5= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects1= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects2= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects3= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects4= [];
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects5= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects1= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects2= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects3= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects4= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects5= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects1= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects2= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects3= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects4= [];
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects5= [];
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects1= [];
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects2= [];
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects3= [];
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects4= [];
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects5= [];
 
 
 gdjs.Loja_32RelojoariaCode.mapOfGDgdjs_9546Loja_959532RelojoariaCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Loja_32RelojoariaCode.GDSensorObjects1});
@@ -2818,6 +2853,11 @@ isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGa
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -3254,6 +3294,10 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Loja_32RelojoariaCode.GDP
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(46).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3300,6 +3344,7 @@ if(isConditionTrue_1) {
 }
 }
 {
+}
 }
 }
 }
@@ -3805,6 +3850,41 @@ gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects5.length = 0;
 
 gdjs.Loja_32RelojoariaCode.eventsList27(runtimeScene);
 gdjs.Loja_32RelojoariaCode.GDMapObjects1.length = 0;
@@ -3902,6 +3982,41 @@ gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects2.length = 0;
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects3.length = 0;
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects4.length = 0;
 gdjs.Loja_32RelojoariaCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudDesenhoObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudIconeObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDHudTextoPObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMapaObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniMarcaObjects5.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects1.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects2.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects3.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects4.length = 0;
+gdjs.Loja_32RelojoariaCode.GDMiniTextoObjects5.length = 0;
 
 
 return;
