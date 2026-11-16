@@ -1,71 +1,537 @@
-gdjs.Puzzle_32BarrocoCode = {};
-gdjs.Puzzle_32BarrocoCode.localVariables = [];
-gdjs.Puzzle_32BarrocoCode.idToCallbackMap = new Map();
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects3= [];
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects1= [];
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects2= [];
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects3= [];
+gdjs.Museu_322_32AndarCode = {};
+gdjs.Museu_322_32AndarCode.localVariables = [];
+gdjs.Museu_322_32AndarCode.idToCallbackMap = new Map();
+gdjs.Museu_322_32AndarCode.GDCameraObjects1_1final = [];
+
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects1_1final = [];
+
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1_1final = [];
+
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final = [];
+
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final = [];
+
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4_1final = [];
+
+gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;
+
+gdjs.Museu_322_32AndarCode.forEachIndex3 = 0;
+
+gdjs.Museu_322_32AndarCode.forEachObjects2 = [];
+
+gdjs.Museu_322_32AndarCode.forEachObjects3 = [];
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = null;
+
+gdjs.Museu_322_32AndarCode.forEachTemporary3 = null;
+
+gdjs.Museu_322_32AndarCode.forEachTotalCount2 = 0;
+
+gdjs.Museu_322_32AndarCode.forEachTotalCount3 = 0;
+
+gdjs.Museu_322_32AndarCode.GDMapObjects1= [];
+gdjs.Museu_322_32AndarCode.GDMapObjects2= [];
+gdjs.Museu_322_32AndarCode.GDMapObjects3= [];
+gdjs.Museu_322_32AndarCode.GDMapObjects4= [];
+gdjs.Museu_322_32AndarCode.GDMapObjects5= [];
+gdjs.Museu_322_32AndarCode.GDMapObjects6= [];
+gdjs.Museu_322_32AndarCode.GDMapObjects7= [];
+gdjs.Museu_322_32AndarCode.GDMapObjects8= [];
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects1= [];
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects2= [];
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects3= [];
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects4= [];
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects5= [];
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects6= [];
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects7= [];
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects8= [];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects8= [];
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1= [];
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2= [];
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects3= [];
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects4= [];
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects5= [];
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects6= [];
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects7= [];
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects8= [];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects8= [];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects1= [];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects2= [];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects3= [];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects4= [];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects5= [];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects6= [];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects7= [];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects8= [];
+gdjs.Museu_322_32AndarCode.GDLuarObjects1= [];
+gdjs.Museu_322_32AndarCode.GDLuarObjects2= [];
+gdjs.Museu_322_32AndarCode.GDLuarObjects3= [];
+gdjs.Museu_322_32AndarCode.GDLuarObjects4= [];
+gdjs.Museu_322_32AndarCode.GDLuarObjects5= [];
+gdjs.Museu_322_32AndarCode.GDLuarObjects6= [];
+gdjs.Museu_322_32AndarCode.GDLuarObjects7= [];
+gdjs.Museu_322_32AndarCode.GDLuarObjects8= [];
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects8= [];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects8= [];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1= [];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2= [];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3= [];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects4= [];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects5= [];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects6= [];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects7= [];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects8= [];
+gdjs.Museu_322_32AndarCode.GDLustreObjects1= [];
+gdjs.Museu_322_32AndarCode.GDLustreObjects2= [];
+gdjs.Museu_322_32AndarCode.GDLustreObjects3= [];
+gdjs.Museu_322_32AndarCode.GDLustreObjects4= [];
+gdjs.Museu_322_32AndarCode.GDLustreObjects5= [];
+gdjs.Museu_322_32AndarCode.GDLustreObjects6= [];
+gdjs.Museu_322_32AndarCode.GDLustreObjects7= [];
+gdjs.Museu_322_32AndarCode.GDLustreObjects8= [];
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects8= [];
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects1= [];
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects2= [];
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects3= [];
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects4= [];
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects5= [];
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects6= [];
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects7= [];
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects8= [];
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects8= [];
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1= [];
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2= [];
+gdjs.Museu_322_32AndarCode.GDPlayerObjects3= [];
+gdjs.Museu_322_32AndarCode.GDPlayerObjects4= [];
+gdjs.Museu_322_32AndarCode.GDPlayerObjects5= [];
+gdjs.Museu_322_32AndarCode.GDPlayerObjects6= [];
+gdjs.Museu_322_32AndarCode.GDPlayerObjects7= [];
+gdjs.Museu_322_32AndarCode.GDPlayerObjects8= [];
+gdjs.Museu_322_32AndarCode.GDObstacleObjects1= [];
+gdjs.Museu_322_32AndarCode.GDObstacleObjects2= [];
+gdjs.Museu_322_32AndarCode.GDObstacleObjects3= [];
+gdjs.Museu_322_32AndarCode.GDObstacleObjects4= [];
+gdjs.Museu_322_32AndarCode.GDObstacleObjects5= [];
+gdjs.Museu_322_32AndarCode.GDObstacleObjects6= [];
+gdjs.Museu_322_32AndarCode.GDObstacleObjects7= [];
+gdjs.Museu_322_32AndarCode.GDObstacleObjects8= [];
+gdjs.Museu_322_32AndarCode.GDSensorObjects1= [];
+gdjs.Museu_322_32AndarCode.GDSensorObjects2= [];
+gdjs.Museu_322_32AndarCode.GDSensorObjects3= [];
+gdjs.Museu_322_32AndarCode.GDSensorObjects4= [];
+gdjs.Museu_322_32AndarCode.GDSensorObjects5= [];
+gdjs.Museu_322_32AndarCode.GDSensorObjects6= [];
+gdjs.Museu_322_32AndarCode.GDSensorObjects7= [];
+gdjs.Museu_322_32AndarCode.GDSensorObjects8= [];
+gdjs.Museu_322_32AndarCode.GDInterativoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDInterativoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDInterativoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDInterativoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDInterativoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDInterativoObjects8= [];
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1= [];
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2= [];
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3= [];
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects4= [];
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects5= [];
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects6= [];
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects7= [];
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects8= [];
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects1= [];
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects2= [];
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects3= [];
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects4= [];
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects5= [];
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects6= [];
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects7= [];
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects8= [];
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects8= [];
+gdjs.Museu_322_32AndarCode.GDFadeObjects1= [];
+gdjs.Museu_322_32AndarCode.GDFadeObjects2= [];
+gdjs.Museu_322_32AndarCode.GDFadeObjects3= [];
+gdjs.Museu_322_32AndarCode.GDFadeObjects4= [];
+gdjs.Museu_322_32AndarCode.GDFadeObjects5= [];
+gdjs.Museu_322_32AndarCode.GDFadeObjects6= [];
+gdjs.Museu_322_32AndarCode.GDFadeObjects7= [];
+gdjs.Museu_322_32AndarCode.GDFadeObjects8= [];
+gdjs.Museu_322_32AndarCode.GDSombraObjects1= [];
+gdjs.Museu_322_32AndarCode.GDSombraObjects2= [];
+gdjs.Museu_322_32AndarCode.GDSombraObjects3= [];
+gdjs.Museu_322_32AndarCode.GDSombraObjects4= [];
+gdjs.Museu_322_32AndarCode.GDSombraObjects5= [];
+gdjs.Museu_322_32AndarCode.GDSombraObjects6= [];
+gdjs.Museu_322_32AndarCode.GDSombraObjects7= [];
+gdjs.Museu_322_32AndarCode.GDSombraObjects8= [];
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1= [];
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2= [];
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3= [];
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4= [];
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects5= [];
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects6= [];
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects7= [];
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects8= [];
+gdjs.Museu_322_32AndarCode.GDCameraObjects1= [];
+gdjs.Museu_322_32AndarCode.GDCameraObjects2= [];
+gdjs.Museu_322_32AndarCode.GDCameraObjects3= [];
+gdjs.Museu_322_32AndarCode.GDCameraObjects4= [];
+gdjs.Museu_322_32AndarCode.GDCameraObjects5= [];
+gdjs.Museu_322_32AndarCode.GDCameraObjects6= [];
+gdjs.Museu_322_32AndarCode.GDCameraObjects7= [];
+gdjs.Museu_322_32AndarCode.GDCameraObjects8= [];
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1= [];
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects2= [];
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3= [];
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4= [];
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects5= [];
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects6= [];
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects7= [];
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects8= [];
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1= [];
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects2= [];
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects3= [];
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects4= [];
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects5= [];
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects6= [];
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects7= [];
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects8= [];
 
 
-gdjs.Puzzle_32BarrocoCode.eventsList0 = function(runtimeScene) {
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Museu_322_32AndarCode.GDSensorObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDTransicaoObjects1Objects = Hashtable.newFrom({"Transicao": gdjs.Museu_322_32AndarCode.GDTransicaoObjects1});
+gdjs.Museu_322_32AndarCode.eventsList0 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDTransicaoObjects1, gdjs.Museu_322_32AndarCode.GDTransicaoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[i].getVariables().getFromIndex(3), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[k] = gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].setString("[preocupada]Não posso sair sem a lanterna... à noite vou precisar dela.");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDTransicaoObjects1, gdjs.Museu_322_32AndarCode.GDTransicaoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[i].getVariables().getFromIndex(3), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[k] = gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDTransicaoObjects2 */
+{runtimeScene.getGame().getVariables().getFromIndex(2).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[0].getVariables()).getFromIndex(1))));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(3).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[0].getVariables()).getFromIndex(2))));
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDTransicaoObjects2[0].getVariables()).getFromIndex(0))));
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDTransicaoObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDTransicaoObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDTransicaoObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDTransicaoObjects1[i].getVariables().getFromIndex(3), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDTransicaoObjects1[k] = gdjs.Museu_322_32AndarCode.GDTransicaoObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDTransicaoObjects1 */
+{runtimeScene.getGame().getVariables().getFromIndex(2).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDTransicaoObjects1.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDTransicaoObjects1[0].getVariables()).getFromIndex(1))));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(3).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDTransicaoObjects1.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDTransicaoObjects1[0].getVariables()).getFromIndex(2))));
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDTransicaoObjects1.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDTransicaoObjects1[0].getVariables()).getFromIndex(0))));
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList1 = function(runtimeScene) {
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDSensorObjects1 */
+gdjs.copyArray(runtimeScene.getObjects("Transicao"), gdjs.Museu_322_32AndarCode.GDTransicaoObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSensorObjects1Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDTransicaoObjects1Objects, false, runtimeScene, false);
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList0(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList2 = function(runtimeScene) {
 
 {
 
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber() < 1.5);
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+gdjs.copyArray(runtimeScene.getObjects("Sensor"), gdjs.Museu_322_32AndarCode.GDSensorObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSensorObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSensorObjects1[i].setPosition((( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointX("")) + 8,(( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointY("")) + 16);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList1(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Museu_322_32AndarCode.GDSensorObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDMapColissionObjects1Objects = Hashtable.newFrom({"MapColission": gdjs.Museu_322_32AndarCode.GDMapColissionObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Museu_322_32AndarCode.GDSensorObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDInterativoObjects1Objects = Hashtable.newFrom({"Interativo": gdjs.Museu_322_32AndarCode.GDInterativoObjects1});
+gdjs.Museu_322_32AndarCode.eventsList3 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Interativo"), gdjs.Museu_322_32AndarCode.GDInterativoObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.Museu_322_32AndarCode.GDMapObjects1);
+gdjs.copyArray(runtimeScene.getObjects("MapColission"), gdjs.Museu_322_32AndarCode.GDMapColissionObjects1);
+/* Reuse gdjs.Museu_322_32AndarCode.GDSensorObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = ((( gdjs.Museu_322_32AndarCode.GDSensorObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDSensorObjects1[0].getPointX("")) >= 0);
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(3);
+isConditionTrue_0 = false;
+{isConditionTrue_0 = ((( gdjs.Museu_322_32AndarCode.GDSensorObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDSensorObjects1[0].getPointX("")) + 16 <= (( gdjs.Museu_322_32AndarCode.GDMapObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects1[0].getWidth()));
 }
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(42);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = ((( gdjs.Museu_322_32AndarCode.GDSensorObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDSensorObjects1[0].getPointY("")) >= 0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(255);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = ((( gdjs.Museu_322_32AndarCode.GDSensorObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDSensorObjects1[0].getPointY("")) + 16 <= (( gdjs.Museu_322_32AndarCode.GDMapObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects1[0].getHeight()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSensorObjects1Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDMapColissionObjects1Objects, true, runtimeScene, false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSensorObjects1Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDInterativoObjects1Objects, true, runtimeScene, false);
+}
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0)).setBoolean(true);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getBehavior("Tween").addObjectPositionTween2("walk", (gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getPointX("")) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(4))) * 16, (gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getPointY("")) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(5))) * 16, runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(2))), false);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList4 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "LShift");
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(2)).setNumber(0.12);
+}
 }
 }
 
@@ -77,19 +543,13 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber() >= 1.5);
-}
+isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "LShift"));
 if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber() < 2.5);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(2)).setNumber(0.22);
 }
-}
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(6);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(30);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(255);
 }
 }
 
@@ -101,14 +561,21 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber() >= 2.5);
-}
+isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Up");
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(10);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(4)).setNumber(0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(20);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(150);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(5)).setNumber(-1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)).setString("up");
+}
 }
 }
 
@@ -116,13 +583,96 @@ if (isConditionTrue_0) {
 
 
 {
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
 
 
 let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Down");
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(4)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(5)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(4)).setNumber(0);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(5)).setNumber(1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)).setString("down");
+}
+}
+}
+
+}
+
+
 {
-gdjs.copyArray(runtimeScene.getObjects("SombraDensa"), gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1[i].getBehavior("Opacity").setOpacity(runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber());
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Left");
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(4)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(5)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(4)).setNumber(-1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(5)).setNumber(0);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)).setString("left");
 }
 }
 }
@@ -130,17 +680,1103 @@ gdjs.copyArray(runtimeScene.getObjects("SombraDensa"), gdjs.Puzzle_32BarrocoCode
 }
 
 
-};gdjs.Puzzle_32BarrocoCode.eventsList1 = function(runtimeScene) {
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Right");
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(4)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(5)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(4)).setNumber(1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(5)).setNumber(0);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)).setString("right");
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_322_32AndarCode.GDPlayerObjects1_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(4)) != 0 ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1_1final.indexOf(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDPlayerObjects1_1final.push(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(5)) != 0 ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1_1final.indexOf(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDPlayerObjects1_1final.push(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1_1final, gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+gdjs.copyArray(runtimeScene.getObjects("Sensor"), gdjs.Museu_322_32AndarCode.GDSensorObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSensorObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSensorObjects1[i].setPosition((( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointX("")) + 8 + (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getVariables()).getFromIndex(4))) * 16,(( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointY("")) + 16 + (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getVariables()).getFromIndex(5))) * 16);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList3(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList5 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Up");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Up Idle");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Up lantern");
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getBehavior("Animation").setAnimationName("Up Idle lantern");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList6 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Down");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Idle");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Down lantern");
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getBehavior("Animation").setAnimationName("Down Idle lantern");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList7 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Left");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Left Idle");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Left lantern");
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getBehavior("Animation").setAnimationName("Left Idle lantern");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList8 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Right");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Right Idle");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getBehavior("Animation").setAnimationName("Right lantern");
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getBehavior("Animation").setAnimationName("Right Idle lantern");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSombraObjects1Objects = Hashtable.newFrom({"Sombra": gdjs.Museu_322_32AndarCode.GDSombraObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDLuzLanternaObjects1Objects = Hashtable.newFrom({"LuzLanterna": gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1});
+gdjs.Museu_322_32AndarCode.eventsList9 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)) == "right" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1, gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2[i].setAngle(0);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)) == "down" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1, gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2[i].setAngle(90);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)) == "left" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1, gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2[i].setAngle(180);
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(3)) == "up" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1[i].setAngle(270);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDDialogBoxObjects1Objects = Hashtable.newFrom({"DialogBox": gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDDialogTextObjects1Objects = Hashtable.newFrom({"DialogText": gdjs.Museu_322_32AndarCode.GDDialogTextObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSensorObjects1Objects = Hashtable.newFrom({"Sensor": gdjs.Museu_322_32AndarCode.GDSensorObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDInterativoObjects1Objects = Hashtable.newFrom({"Interativo": gdjs.Museu_322_32AndarCode.GDInterativoObjects1});
+gdjs.Museu_322_32AndarCode.eventsList10 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects2, gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(3), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects3[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].setString("O bau esta vazio.");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(3), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects2);
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(3)).setBoolean(true);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(1).getChild("ChaveDourada"), true);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(1))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList11 = function(runtimeScene) {
 
 {
 
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").getAsString() == "");
-}
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(1).getChild("ChaveDourada"), true);
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").setString("teste_barroco");
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects2, gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(2)).setBoolean(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].setString("Voce usou a Chave Dourada e destrancou a porta! Pressione interagir de novo para entrar.");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
 }
 }
 
@@ -152,10 +1788,297 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString() == "");
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(1).getChild("ChaveDourada"), false);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects2);
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(1))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList12 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects2, gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(2), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects3[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].setString("A porta esta aberta! Entrando na casa...");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(2).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(6))));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(3).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(7))));
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(5))));
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(2), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList11(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList13 = function(runtimeScene) {
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects3 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(16)) != "" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects3[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDDialogTextObjects3 */
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(15).getAsString() + " " + runtimeScene.getGame().getVariables().getFromIndex(11).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(16).getAsString()).getChild("Codigo").getAsString());
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList14 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects3, gdjs.Museu_322_32AndarCode.GDInterativoObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(15).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects4[0].getVariables()).getFromIndex(19).getAsString()).getAsBoolean();
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").setString(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").getAsString());
+{runtimeScene.getGame().getVariables().getFromIndex(16).setNumber(gdjs.evtTools.common.clamp(Math.round(runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber()) - 1, 1, 3));
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects3 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(15).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(19).getAsString()).getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(16).setNumber(gdjs.evtTools.common.clamp(Math.round(runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber()) + 1, 1, 3));
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList15 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects2, gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(19)) != "" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects3[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList14(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.runtimeScene.pushScene(runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Cena").getAsString());
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList16 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects2, gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(9).getAsString()).getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].getBehavior("Text").setText(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(15).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].hide(false);
+}
+}
+{runtimeScene.getGame().getVariables().getFromIndex(0).setBoolean(true);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList13(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(9).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(9).getAsString()).getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(9).getAsString());
+}
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Cena").setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(10).getAsString());
+}
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Layout").setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(11).getAsString());
+}
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("ResultadoTipo").setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(12).getAsString());
+}
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("ResultadoValor").setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(13).getAsString());
+}
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("MensagemSucesso").setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(14).getAsString());
+}
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Status").setString("jogando");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Processado").setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(16).getAsString());
+}
+{runtimeScene.getGame().getVariables().getFromIndex(16).setNumber(gdjs.evtTools.common.clamp(Math.round(runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber()), 1, 3));
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList15(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList17 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects2, gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(19)) != "" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects3[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects3 */
+{runtimeScene.getGame().getVariables().getFromIndex(15).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(19).getAsString()).setBoolean(true);
 }
 }
 
@@ -167,16 +2090,693 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Sorteado").getAsBoolean();
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(24).getAsNumber() >= 9);
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").setString(gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)) + gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)) + gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)));
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(15).getChild("chave_metal").getAsBoolean();
 }
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").setNumber(gdjs.randomInRange(0, 1) * 300 + gdjs.randomInRange(110, 230));
 }
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").setNumber(gdjs.randomInRange(90, 270));
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(15).getChild("chave_metal").setBoolean(true);
 }
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Sorteado").setBoolean(true);
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString(runtimeScene.getGame().getVariables().getFromIndex(21).getAsString() + "|" + "Ao sair, Camila encontra no bolso do casaco uma chave de metal com um bilhete do vô: \"Para o último segredo.\"|(Conquista do Dia - Chave de Metal: o Criptex ficará mais fácil.)");
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList18 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects2, gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(25).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(20).getAsString()).getAsBoolean();
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects3 */
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects3[0].getVariables()).getFromIndex(22).getAsString());
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(25).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(20).getAsString()).getAsBoolean();
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{runtimeScene.getGame().getVariables().getFromIndex(25).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(20).getAsString()).setBoolean(true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(24).add(1);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(21).getAsString());
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList17(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList19 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(24).getAsNumber() >= 9);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(20).setString("anoitecer");
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString("Narrativa");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("Camila senta na escadaria do museu e espera o sol se pôr...");
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects2, gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(24).getAsNumber() < 9);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(23), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects3[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = k;
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(20).setString("anoitecer");
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString("Narrativa");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("Camila senta na escadaria do museu e espera o sol se pôr...");
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(24).getAsNumber() < 9);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(23), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(23)).setBoolean(true);
+}
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("O Museu da Cidade. A visita noturna começa ao anoitecer.|" + "[pensativa]Visitei " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(24).getAsNumber()) + " de 9 lugares. Se eu entrar agora, a noite começa e não dá para voltar.|(Interaja de novo com a porta para ir ao museu mesmo assim.)");
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList20 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("criptex01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(20).setString("confronto");
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString("Narrativa");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(32).setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("Camila empurra a porta pesada da Reserva Técnica. Lá dentro, o escuro é absoluto...");
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(9).getChild("criptex01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(23), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(20).setString("confronto");
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString("Narrativa");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(32).setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("Camila empurra a porta pesada da Reserva Técnica. Lá dentro, o escuro é absoluto...");
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(9).getChild("criptex01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i].getVariables().getFromIndex(23), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects1[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects1.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDInterativoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i].getVariables().getFromIndex(23)).setBoolean(true);
+}
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("A porta da Reserva Técnica. O criptex do vô ainda está trancado...|[preocupada]Se eu entrar agora, não haverá volta. (Interaja de novo para entrar mesmo assim.)");
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList21 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "bau" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList10(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "porta" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList12(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "placa" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects2);
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(1))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "recurso" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects2);
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{runtimeScene.getGame().getVariables().getFromIndex(15).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(19).getAsString()).setBoolean(true);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(1))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "pista" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects2);
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{runtimeScene.getGame().getVariables().getFromIndex(14).getChild(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(18).getAsString()).setBoolean(true);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(1))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "puzzle" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList16(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "debug" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects2 */
+{runtimeScene.getGame().getVariables().getFromIndex(13).setString(((gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDInterativoObjects2[0].getVariables()).getFromIndex(17).getAsString());
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "local" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList18(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDInterativoObjects1, gdjs.Museu_322_32AndarCode.GDInterativoObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i].getVariables().getFromIndex(0)) == "museu" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects2[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList19(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects1 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i].getVariables().getFromIndex(0)) == "reserva" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects1[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects1.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList20(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList22 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)) == "up" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("Sensor"), gdjs.Museu_322_32AndarCode.GDSensorObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSensorObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSensorObjects2[i].setPosition((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointX("")) + 8,(( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointY("")));
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)) == "down" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("Sensor"), gdjs.Museu_322_32AndarCode.GDSensorObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSensorObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSensorObjects2[i].setPosition((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointX("")) + 8,(( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointY("")) + 32);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)) == "left" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("Sensor"), gdjs.Museu_322_32AndarCode.GDSensorObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSensorObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSensorObjects2[i].setPosition((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointX("")) - 8,(( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointY("")) + 16);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)) == "right" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects2[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("Sensor"), gdjs.Museu_322_32AndarCode.GDSensorObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSensorObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSensorObjects2[i].setPosition((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointX("")) + 24,(( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointY("")) + 16);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Interativo"), gdjs.Museu_322_32AndarCode.GDInterativoObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Sensor"), gdjs.Museu_322_32AndarCode.GDSensorObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSensorObjects1Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDInterativoObjects1Objects, false, runtimeScene, false);
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList21(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList23 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(23).getAsNumber() >= 0);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(22).setString(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(21).getAsString(), 0, runtimeScene.getGame().getVariables().getFromIndex(23).getAsNumber()));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(21).getAsString(), runtimeScene.getGame().getVariables().getFromIndex(23).getAsNumber() + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(21).getAsString())));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(23).getAsNumber() < 0);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(22).setString(runtimeScene.getGame().getVariables().getFromIndex(21).getAsString());
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("");
 }
 }
 
@@ -188,19 +2788,41 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("NumeroPlaca"), gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1);
-gdjs.copyArray(runtimeScene.getObjects("Placa"), gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1);
-gdjs.copyArray(runtimeScene.getObjects("SombraDensa"), gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1[i].setPosition(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber(),runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").getAsNumber());
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(22).getAsString());
 }
 }
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1[i].setPosition(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber(),runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").getAsNumber());
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].hide(false);
 }
 }
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").getAsString());
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList24 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString() != "");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDDialogTextObjects2, gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].setString(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("MensagemSucesso").getAsString() + " " + runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").getAsString());
 }
 }
 }
@@ -208,7 +2830,1249 @@ gdjs.copyArray(runtimeScene.getObjects("SombraDensa"), gdjs.Puzzle_32BarrocoCode
 }
 
 
-};gdjs.Puzzle_32BarrocoCode.eventsList2 = function(runtimeScene) {
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("ResultadoTipo").getAsString() == "item");
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(1).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("ResultadoValor").getAsString()).setBoolean(true);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Interativo"), gdjs.Museu_322_32AndarCode.GDInterativoObjects3);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("ResultadoTipo").getAsString() == "destrancar");
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(8)) == runtimeScene.getGame().getVariables().getFromIndex(10).getChild("ResultadoValor").getAsString() ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDInterativoObjects3[k] = gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDInterativoObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDInterativoObjects3[i].getVariables().getFromIndex(2)).setBoolean(false);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("ResultadoTipo").getAsString() == "cena");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("ResultadoValor").getAsString());
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList25 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Status").getAsString() == "resolvido");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].setString(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("MensagemSucesso").getAsString());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/puzzle_sucesso.wav", false, 60, 1);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList24(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Status").getAsString() == "cancelado");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].setString("Voce se afastou do desenho... ainda ha linhas ocultas aqui.");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDLuzVigiaObjects2Objects = Hashtable.newFrom({"LuzVigia": gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2});
+gdjs.Museu_322_32AndarCode.eventsList26 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.eventsList27 = function(runtimeScene) {
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects1 */
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1, gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2);
+
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(9)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(11).getAsNumber());
+}
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDLuzVigiaObjects2Objects, (( gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects2[0].getPointX("")) + 16, (( gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects2[0].getPointY("")) + 16, "");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2[i].getVariables().getFromIndex(0)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(11).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2[i].getBehavior("Scale").setScale((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects2[0].getVariables()).getFromIndex(8))) / 100);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(11).add(1);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList28 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("PontoRota"), gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[i].getVariables().getFromIndex(0)) == (gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getVariables()).getFromIndex(0))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[k] = gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[i].getVariables().getFromIndex(1)) == (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getVariables()).getFromIndex(1))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[k] = gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4 */
+{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber((( gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[0].getPointX("")));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber((( gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4[0].getPointY("")));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(1)) > 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects4 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(1)).setNumber(0);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() == 1);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(34).setNumber(runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(35).setNumber(runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(37).setNumber(1);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList29 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(40).getAsNumber() >= 0);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(41).getAsNumber() >= 0);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects4 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(0);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(16)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(40).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(17)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(41).getAsNumber());
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList30 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString()) > 0);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects4 */
+{runtimeScene.getScene().getVariables().getFromIndex(40).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getPointX("")) + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor(((( gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getPointY("")) + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString()) - 1))));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(41).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber() + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString(), gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(34).getAsNumber() + 16) / 16), 0, gdjs.evtTools.string.strLen(runtimeScene.getScene().getVariables().getFromIndex(33).getChild(gdjs.evtTools.common.clamp(Math.floor((runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber() + 24) / 16), 0, gdjs.evtTools.variable.getVariableChildCount(runtimeScene.getScene().getVariables().getFromIndex(33)) - 1)).getAsString()) - 1))));
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList29(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList31 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects6, gdjs.Museu_322_32AndarCode.GDVigiaObjects7);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(42).getAsNumber() >= (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects7.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects7[0].getVariables()).getFromIndex(1))));
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(42).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects6 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(1)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(42).getAsNumber());
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList32 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects5, gdjs.Museu_322_32AndarCode.GDVigiaObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(18), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects6[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(19)) > 1 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects6[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects6 */
+{runtimeScene.getScene().getVariables().getFromIndex(42).setNumber(gdjs.randomInRange(0, (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects6[0].getVariables()).getFromIndex(19))) - 2));
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList31(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects5 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(18), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects5 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(1)).add(1);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList33 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects5, gdjs.Museu_322_32AndarCode.GDVigiaObjects6);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(3)) == "alerta" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects6[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects6 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(13)).setNumber(-99999);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(3)).setString("procurando");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects6[i].getVariables().getFromIndex(7)).setNumber(3);
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects5 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(3)) == "patrulha" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects5 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(13)).setNumber(-99999);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(3)).setString("procurando");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(7)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(6))));
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList32(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList34 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects4, gdjs.Museu_322_32AndarCode.GDVigiaObjects5);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(16)) == (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(17))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects5 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(15)).setNumber(1);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects4, gdjs.Museu_322_32AndarCode.GDVigiaObjects5);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(16)) != (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(17))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects5 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(16)).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getScene().getVariables().getFromIndex(29).getAsString(), gdjs.evtTools.string.strAt(runtimeScene.getScene().getVariables().getFromIndex(32).getChild((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(16)))).getAsString(), (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(17))))));
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects4 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(16)) < 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects4 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(1);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList35 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects4, gdjs.Museu_322_32AndarCode.GDVigiaObjects5);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(15)) == 1 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList33(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects4 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList34(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList36 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber()) >= Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() > 0);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(4)).setString("Right");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber()) >= Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() < 0);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(4)).setString("Left");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber()) < Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() > 0);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(4)).setString("Down");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber()) < Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() < 0);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(4)).setString("Up");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList37 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_322_32AndarCode.GDVigiaObjects4_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects5);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(13)) != runtimeScene.getScene().getVariables().getFromIndex(34).getAsNumber() ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects4_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects5);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i].getVariables().getFromIndex(14)) != runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber() ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects5[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects5[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects4_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects5[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects4_1final, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects4 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(13)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(34).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(14)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)).setNumber(1);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList30(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)) == 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects4 */
+{runtimeScene.getScene().getVariables().getFromIndex(38).setNumber(runtimeScene.getScene().getVariables().getFromIndex(30).getChild((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getVariables()).getFromIndex(16)))).getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(39).setNumber(runtimeScene.getScene().getVariables().getFromIndex(31).getChild((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getVariables()).getFromIndex(16)))).getAsNumber());
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(15)) == 1 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = k;
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(38).setNumber(runtimeScene.getScene().getVariables().getFromIndex(34).getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(39).setNumber(runtimeScene.getScene().getVariables().getFromIndex(35).getAsNumber());
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(runtimeScene.getScene().getVariables().getFromIndex(38).getAsNumber() - (( gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getPointX("")));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(runtimeScene.getScene().getVariables().getFromIndex(39).getAsNumber() - (( gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getPointY("")));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(Math.sqrt(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(runtimeScene.getScene().getVariables().getFromIndex(36).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber() <= runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber());
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].setPosition(runtimeScene.getScene().getVariables().getFromIndex(38).getAsNumber(),runtimeScene.getScene().getVariables().getFromIndex(39).getAsNumber());
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList35(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber());
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].setX(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getX() + (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() / runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber()));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].setY(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getY() + (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() / runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber()));
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList36(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList38 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "patrulha" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(0);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList28(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "alerta" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects3 */
+{runtimeScene.getScene().getVariables().getFromIndex(34).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(11))));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(35).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(12))));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(36).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(2))) * 1.8);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(37).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(37).getAsNumber() == 1);
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList37(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList39 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.common.mod(Math.floor((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(7))) / 0.75), 4) == 0);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(4)).setString("Down");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.common.mod(Math.floor((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(7))) / 0.75), 4) == 1);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(4)).setString("Left");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.common.mod(Math.floor((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(7))) / 0.75), 4) == 2);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(4)).setString("Up");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.common.mod(Math.floor((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(7))) / 0.75), 4) == 3);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(4)).setString("Right");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(7)) <= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)).setString("patrulha");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDVigiaObjects3Objects = Hashtable.newFrom({"Vigia": gdjs.Museu_322_32AndarCode.GDVigiaObjects3});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects3Objects = Hashtable.newFrom({"Player": gdjs.Museu_322_32AndarCode.GDPlayerObjects3});
+gdjs.Museu_322_32AndarCode.eventsList40 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Tipo").getAsNumber() >= runtimeScene.getGame().getVariables().getFromIndex(17).getChild("UltimoTipo").getAsNumber());
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Tipo").add(1);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList41 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber()) >= Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() >= 0);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(4)).setString("Right");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber()) >= Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() < 0);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(4)).setString("Left");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber()) < Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() >= 0);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(4)).setString("Down");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber()) < Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() < 0);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(4)).setString("Up");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(18).getAsNumber() > 0);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(13).setNumber(5);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("UltimoTipo").getAsNumber() >= 1);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("UltimoTipo").getAsNumber() <= runtimeScene.getScene().getVariables().getFromIndex(13).getAsNumber());
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Tipo").setNumber(gdjs.randomInRange(1, runtimeScene.getScene().getVariables().getFromIndex(13).getAsNumber() - 1));
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList40(runtimeScene);} //End of subevents
+}
+
+}
+
 
 {
 
@@ -218,13 +4082,15 @@ isConditionTrue_0 = false;
 {let isConditionTrue_1 = false;
 isConditionTrue_0 = false;
 {
-isConditionTrue_1 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "d");
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("UltimoTipo").getAsNumber() < 1);
+}
 if(isConditionTrue_1) {
     isConditionTrue_0 = true;
 }
 }
 {
-isConditionTrue_1 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Right");
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("UltimoTipo").getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(13).getAsNumber());
+}
 if(isConditionTrue_1) {
     isConditionTrue_0 = true;
 }
@@ -233,8 +4099,738 @@ if(isConditionTrue_1) {
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(0).add(160 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+{runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Tipo").setNumber(gdjs.randomInRange(1, runtimeScene.getScene().getVariables().getFromIndex(13).getAsNumber()));
 }
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.runtimeScene.pushScene(runtimeScene, "Combate Vigia");
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList42 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(4)) == "Down" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(9).setNumber(90);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(4)) == "Left" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(9).setNumber(180);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(4)) == "Up" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(9).setNumber(270);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("LuzVigia"), gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i].getVariables().getFromIndex(0)) == (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(9))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3 */
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i].setPosition((( gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getPointX("")) + 16,(( gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getPointY("")) + 16);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i].setAngle(runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i].getBehavior("Scale").setScale((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(8))) / 100);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber() <= (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(8))));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber() + 540, 360) - 180) <= 30);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber());
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects2, gdjs.Museu_322_32AndarCode.GDPlayerObjects3);
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDVigiaObjects3Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects3Objects, false, runtimeScene, false);
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(22).setNumber(0);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(3)) == "patrulha" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(3)) == "alerta" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i].getVariables().getFromIndex(3)) == "procurando" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects4[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3_1final, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(22).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(12).getAsNumber() == 1);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(22).getAsNumber() == 1);
+}
+}
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)).setString("combate");
+}
+}
+{runtimeScene.getGame().getVariables().getFromIndex(17).getChild("VigiaId").setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(9))));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Status").setString("lutando");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Processado").setBoolean(false);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(13).setNumber(4);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList41(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList43 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("LuzVigia"), gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4[i].getVariables().getFromIndex(0)) == (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getVariables()).getFromIndex(9))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4[k] = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4[i].hide();
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList44 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects2);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex3 = 0;gdjs.Museu_322_32AndarCode.forEachIndex3 < gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;++gdjs.Museu_322_32AndarCode.forEachIndex3) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary3 = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[gdjs.Museu_322_32AndarCode.forEachIndex3];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.push(gdjs.Museu_322_32AndarCode.forEachTemporary3);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(9)) == runtimeScene.getGame().getVariables().getFromIndex(17).getChild("VigiaId").getAsNumber() ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)).setString("caido");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(7)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(10))));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList43(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList45 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Status").getAsString() == "venceu");
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList44(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Status").getAsString() == "perdeu");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].getVariables().getFromIndex(3)).setString("parado");
+}
+}
+{runtimeScene.getGame().getVariables().getFromIndex(31).sub(120);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].getBehavior("Text").setText("O vigia te arrasta de volta à entrada do museu e tranca a escada... Você perdeu 2 minutos.");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(2).setNumber(416);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(3).setNumber(512);
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString("Museu 1 Andar");
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList46 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("LuzVigia"), gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i].getVariables().getFromIndex(0)) == (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getVariables()).getFromIndex(9))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3[i].hide(false);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList47 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.eventsList48 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.eventsList49 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDLuzCameraObjects2Objects = Hashtable.newFrom({"LuzCamera": gdjs.Museu_322_32AndarCode.GDLuzCameraObjects2});
+gdjs.Museu_322_32AndarCode.eventsList50 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.eventsList51 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1, gdjs.Museu_322_32AndarCode.GDLuzCameraObjects2);
+
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDCameraObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(11)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(7)).setString("vigiando");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(8)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(0))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(9)).setNumber(1);
+}
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDLuzCameraObjects2Objects, (( gdjs.Museu_322_32AndarCode.GDCameraObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDCameraObjects2[0].getPointX("")), (( gdjs.Museu_322_32AndarCode.GDCameraObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDCameraObjects2[0].getPointY("")), "");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDLuzCameraObjects2[i].getVariables().getFromIndex(0)).setNumber(runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(14).add(1);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList52 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects3, gdjs.Museu_322_32AndarCode.GDCameraObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = ((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects4[0].getVariables()).getFromIndex(8))) >= (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects4[0].getVariables()).getFromIndex(0))) + (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects4[0].getVariables()).getFromIndex(1))));
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects4 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].getVariables().getFromIndex(8)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].getVariables().getFromIndex(0))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].getVariables().getFromIndex(1))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].getVariables().getFromIndex(9)).setNumber(-1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].getVariables().getFromIndex(10)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].getVariables().getFromIndex(6))));
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects3 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = ((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(8))) <= (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(0))) - (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(1))));
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(8)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(0))) - (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(1))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(9)).setNumber(1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(10)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(6))));
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList53 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects2, gdjs.Museu_322_32AndarCode.GDCameraObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(10)) > 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects3[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(10)).sub(gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects2, gdjs.Museu_322_32AndarCode.GDCameraObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(10)) <= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects3[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(8)).add((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(9))) * (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(2))) * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList52(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList54 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects3, gdjs.Museu_322_32AndarCode.GDCameraObjects4);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects4[i].getVariables().getFromIndex(7)) == "alarme" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects4[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects4.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3, gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4[i].setColor("255;90;90");
+}
+}
+}
+
+}
+
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects3 */
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(7)) != "alarme" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects3[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].setColor("255;255;255");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList55 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Tipo").getAsNumber() >= runtimeScene.getGame().getVariables().getFromIndex(19).getChild("UltimoTipo").getAsNumber());
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Tipo").add(1);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList56 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("UltimoTipo").getAsNumber() >= 1);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("UltimoTipo").getAsNumber() <= 3);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Tipo").setNumber(gdjs.randomInRange(1, 2));
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList55(runtimeScene);} //End of subevents
 }
 
 }
@@ -248,13 +4844,15 @@ isConditionTrue_0 = false;
 {let isConditionTrue_1 = false;
 isConditionTrue_0 = false;
 {
-isConditionTrue_1 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "a");
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("UltimoTipo").getAsNumber() < 1);
+}
 if(isConditionTrue_1) {
     isConditionTrue_0 = true;
 }
 }
 {
-isConditionTrue_1 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Left");
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("UltimoTipo").getAsNumber() > 3);
+}
 if(isConditionTrue_1) {
     isConditionTrue_0 = true;
 }
@@ -263,7 +4861,362 @@ if(isConditionTrue_1) {
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(0).sub(160 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Tipo").setNumber(gdjs.randomInRange(1, 3));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("UltimoTipo").setNumber(runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Tipo").getAsNumber());
+}
+{gdjs.evtTools.runtimeScene.pushScene(runtimeScene, "Combate Camera");
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList57 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects2, gdjs.Museu_322_32AndarCode.GDCameraObjects3);
+
+gdjs.copyArray(runtimeScene.getObjects("LuzCamera"), gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].getVariables().getFromIndex(0)) == (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(11))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[k] = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects3 */
+/* Reuse gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].setPosition((( gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getPointX("")),(( gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getPointY("")));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].setAngle((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(8))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].getBehavior("Scale").setScale((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(3))) / 100);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList54(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects2, gdjs.Museu_322_32AndarCode.GDCameraObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber() <= (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(3))));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.abs(gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber() - (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(8))) + 540, 360) - 180) <= 20);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(19).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects2, gdjs.Museu_322_32AndarCode.GDCameraObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(7)) == "vigiando" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects3[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber() == 1);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Status").getAsString() != "lutando");
+}
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects3 */
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects2, gdjs.Museu_322_32AndarCode.GDPlayerObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(7)).setString("combate");
+}
+}
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("CameraId").setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(11))));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Status").setString("lutando");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Processado").setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("VistoX").setNumber((( gdjs.Museu_322_32AndarCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects3[0].getPointX("")) + 16);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("VistoY").setNumber((( gdjs.Museu_322_32AndarCode.GDPlayerObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects3[0].getPointY("")) + 16);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList56(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList58 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects3, gdjs.Museu_322_32AndarCode.GDCameraObjects4);
+
+gdjs.copyArray(runtimeScene.getObjects("LuzCamera"), gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4[i].getVariables().getFromIndex(0)) == (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects4[0].getVariables()).getFromIndex(11))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4[k] = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4[i].hide();
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList59 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects2);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex3 = 0;gdjs.Museu_322_32AndarCode.forEachIndex3 < gdjs.Museu_322_32AndarCode.GDCameraObjects2.length;++gdjs.Museu_322_32AndarCode.forEachIndex3) {
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary3 = gdjs.Museu_322_32AndarCode.GDCameraObjects2[gdjs.Museu_322_32AndarCode.forEachIndex3];
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.push(gdjs.Museu_322_32AndarCode.forEachTemporary3);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(11)) == runtimeScene.getGame().getVariables().getFromIndex(19).getChild("CameraId").getAsNumber() ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects3[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = k;
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(7)).setString("desligada");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(10)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(4))));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList58(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList60 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.eventsList61 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber() < runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber());
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects3, gdjs.Museu_322_32AndarCode.GDVigiaObjects4);
+
+{runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(21).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects4[0].getVariables()).getFromIndex(9))));
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList62 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.eventsList63 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(9)) == runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects2[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = k;
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(3)).setString("alerta");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(11)).setNumber(runtimeScene.getGame().getVariables().getFromIndex(19).getChild("VistoX").getAsNumber() - 16);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(12)).setNumber(runtimeScene.getGame().getVariables().getFromIndex(19).getChild("VistoY").getAsNumber() - 16);
+}
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList64 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects2);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex3 = 0;gdjs.Museu_322_32AndarCode.forEachIndex3 < gdjs.Museu_322_32AndarCode.GDCameraObjects2.length;++gdjs.Museu_322_32AndarCode.forEachIndex3) {
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary3 = gdjs.Museu_322_32AndarCode.GDCameraObjects2[gdjs.Museu_322_32AndarCode.forEachIndex3];
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.push(gdjs.Museu_322_32AndarCode.forEachTemporary3);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(11)) == runtimeScene.getGame().getVariables().getFromIndex(19).getChild("CameraId").getAsNumber() ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects3[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = k;
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(7)).setString("alarme");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(10)).setNumber((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects3[i].getVariables().getFromIndex(5))));
+}
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects2);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex3 = 0;gdjs.Museu_322_32AndarCode.forEachIndex3 < gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;++gdjs.Museu_322_32AndarCode.forEachIndex3) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary3 = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[gdjs.Museu_322_32AndarCode.forEachIndex3];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.push(gdjs.Museu_322_32AndarCode.forEachTemporary3);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) != "caido" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) != "combate" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber((( gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getPointX("")) + 16 - runtimeScene.getGame().getVariables().getFromIndex(19).getChild("VistoX").getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(16).setNumber((( gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects3[0].getPointY("")) + 16 - runtimeScene.getGame().getVariables().getFromIndex(19).getChild("VistoY").getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(17).setNumber(Math.sqrt(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber()));
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList61(runtimeScene);} //Subevents end.
 }
 }
 
@@ -275,25 +5228,181 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{let isConditionTrue_1 = false;
-isConditionTrue_0 = false;
-{
-isConditionTrue_1 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "s");
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-isConditionTrue_1 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Down");
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-}
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() >= 0);
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(1).add(160 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList63(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList65 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Status").getAsString() == "venceu");
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList59(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Status").getAsString() == "perdeu");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+{runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(999999);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(21).setNumber(-1);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].setString("ALARME! A camera te viu... passos apressados vem na sua direcao!");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/alarme.wav", false, 50, 1);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList64(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList66 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects2, gdjs.Museu_322_32AndarCode.GDCameraObjects3);
+
+gdjs.copyArray(runtimeScene.getObjects("LuzCamera"), gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].getVariables().getFromIndex(0)) == (gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDCameraObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDCameraObjects3[0].getVariables()).getFromIndex(11))) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[k] = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3[i].hide(false);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList67 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDEspiritoObjects2Objects = Hashtable.newFrom({"Espirito": gdjs.Museu_322_32AndarCode.GDEspiritoObjects2});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects2Objects = Hashtable.newFrom({"Player": gdjs.Museu_322_32AndarCode.GDPlayerObjects2});
+gdjs.Museu_322_32AndarCode.eventsList68 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2, gdjs.Museu_322_32AndarCode.GDEspiritoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(6)) == "x" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[k] = gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDEspiritoObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].setX((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(7))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(5))) * Math.sin((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(9))) * 0.7 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(10)))));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].setY((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(8))) + 3 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 2 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(10)))));
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2, gdjs.Museu_322_32AndarCode.GDEspiritoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(6)) == "y" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[k] = gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDEspiritoObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].setY((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(8))) + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(5))) * Math.sin((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(9))) * 0.7 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[i].getVariables().getFromIndex(10)))));
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList69 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDEspiritoObjects1Objects = Hashtable.newFrom({"Espirito": gdjs.Museu_322_32AndarCode.GDEspiritoObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.Museu_322_32AndarCode.GDPlayerObjects1});
+gdjs.Museu_322_32AndarCode.eventsList70 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(29).getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(27).add(1);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(18).setNumber(runtimeScene.getGame().getVariables().getFromIndex(27).getAsNumber());
 }
 }
 
@@ -305,25 +5414,14 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{let isConditionTrue_1 = false;
-isConditionTrue_0 = false;
-{
-isConditionTrue_1 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "w");
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-isConditionTrue_1 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Up");
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-}
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(29).getAsNumber() < 3);
 }
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(1).sub(160 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2, gdjs.Museu_322_32AndarCode.GDEspiritoObjects3);
+
+{runtimeScene.getGame().getVariables().getFromIndex(26).getChild(((gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[0].getVariables()).getFromIndex(0).getAsString()).getChild("Falas").add(1);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(28).add(1);
 }
 }
 
@@ -335,44 +5433,26 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(gdjs.evtTools.common.lerp(runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber(), gdjs.evtTools.input.getCursorX(runtimeScene, "", 0), 12 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
-}
-{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(gdjs.evtTools.common.lerp(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber(), gdjs.evtTools.input.getCursorY(runtimeScene, "", 0), 12 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
-}
-}
-
-}
-
-
-};gdjs.Puzzle_32BarrocoCode.eventsList3 = function(runtimeScene) {
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() <= runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber());
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(29).getAsNumber() == 0);
 }
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Placa"), gdjs.Puzzle_32BarrocoCode.GDPlacaObjects2);
-gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects2);
-{runtimeScene.getScene().getVariables().getFromIndex(3).setBoolean(true);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber((( gdjs.Puzzle_32BarrocoCode.GDPlacaObjects2.length === 0 ) ? 0 :gdjs.Puzzle_32BarrocoCode.GDPlacaObjects2[0].getPointX("")));
-}
-{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber((( gdjs.Puzzle_32BarrocoCode.GDPlacaObjects2.length === 0 ) ? 0 :gdjs.Puzzle_32BarrocoCode.GDPlacaObjects2[0].getPointY("")));
-}
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects2.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects2[i].getBehavior("Text").setText("Na placa esta gravado: " + runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").getAsString());
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2, gdjs.Museu_322_32AndarCode.GDEspiritoObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].getBehavior("Text").setText(((gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[0].getVariables()).getFromIndex(1).getAsString() + ": " + ((gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[0].getVariables()).getFromIndex(2).getAsString());
 }
 }
-{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Status").setString("resolvido");
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3[i].hide(false);
 }
-{runtimeScene.getGame().getVariables().getFromIndex(9).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").getAsString()).getChild("Resolvido").setBoolean(true);
 }
-{gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "fim");
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
 }
 }
 
@@ -384,12 +5464,301 @@ gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32BarrocoCode
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() > runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber());
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(29).getAsNumber() == 1);
 }
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects1[i].getBehavior("Text").setText("A luz so bate na tinta... procure a sombra mais densa.");
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2, gdjs.Museu_322_32AndarCode.GDEspiritoObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].getBehavior("Text").setText(((gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[0].getVariables()).getFromIndex(1).getAsString() + ": " + ((gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[0].getVariables()).getFromIndex(3).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(29).getAsNumber() == 2);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2, gdjs.Museu_322_32AndarCode.GDEspiritoObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].getBehavior("Text").setText(((gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[0].getVariables()).getFromIndex(1).getAsString() + ": " + ((gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[0].getVariables()).getFromIndex(4).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(29).getAsNumber() >= 3);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2, gdjs.Museu_322_32AndarCode.GDEspiritoObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].getBehavior("Text").setText(((gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects3[0].getVariables()).getFromIndex(1).getAsString() + " sussurra o seu nome e volta a vagar entre as telas.");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects3[i].hide(false);
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList71 = function(runtimeScene) {
+
+{
+
+/* Reuse gdjs.Museu_322_32AndarCode.GDEspiritoObjects1 */
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDEspiritoObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDEspiritoObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(30).getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(30).setBoolean(true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(29).setNumber(runtimeScene.getGame().getVariables().getFromIndex(26).getChild(((gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[0].getVariables()).getFromIndex(0).getAsString()).getChild("Falas").getAsNumber());
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList70(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList72 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("brasao01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("quadro01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("sacra01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("barroco01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("esculturas01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("impressionismo01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("moderna01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("restauracao01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("registro01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(9).getChild("criptex01").getChild("Resolvido").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(34).add(1);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList73 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(38).getAsNumber() < 10);
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(39).setString("0");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("TextoHUD"), gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2[i].getBehavior("Text").setText("Portões fecham em " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(37).getAsNumber()) + ":" + runtimeScene.getGame().getVariables().getFromIndex(39).getAsString() + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(38).getAsNumber()) + "     Puzzles " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(34).getAsNumber()) + "/10     Espíritos " + gdjs.evtTools.common.toString(runtimeScene.getGame().getVariables().getFromIndex(27).getAsNumber()) + "/10");
 }
 }
 }
@@ -397,7 +5766,821 @@ gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32BarrocoCode
 }
 
 
-};gdjs.Puzzle_32BarrocoCode.eventsList4 = function(runtimeScene) {
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(31).getAsNumber() < 60);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("TextoHUD"), gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2[i].setColor("255;110;110");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(31).getAsNumber() >= 60);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("TextoHUD"), gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1[i].setColor("255;240;210");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDBrilhoObjects3Objects = Hashtable.newFrom({"Brilho": gdjs.Museu_322_32AndarCode.GDBrilhoObjects3});
+gdjs.Museu_322_32AndarCode.eventsList74 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPoeiraObjects3Objects = Hashtable.newFrom({"Poeira": gdjs.Museu_322_32AndarCode.GDPoeiraObjects3});
+gdjs.Museu_322_32AndarCode.eventsList75 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.eventsList76 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.eventsList77 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Arandela"), gdjs.Museu_322_32AndarCode.GDArandelaObjects2);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex3 = 0;gdjs.Museu_322_32AndarCode.forEachIndex3 < gdjs.Museu_322_32AndarCode.GDArandelaObjects2.length;++gdjs.Museu_322_32AndarCode.forEachIndex3) {
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects3.length = 0;
+
+gdjs.Museu_322_32AndarCode.GDArandelaObjects3.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary3 = gdjs.Museu_322_32AndarCode.GDArandelaObjects2[gdjs.Museu_322_32AndarCode.forEachIndex3];
+gdjs.Museu_322_32AndarCode.GDArandelaObjects3.push(gdjs.Museu_322_32AndarCode.forEachTemporary3);
+let isConditionTrue_0 = false;
+if (true) {
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDBrilhoObjects3Objects, (( gdjs.Museu_322_32AndarCode.GDArandelaObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDArandelaObjects3[0].getPointX("")) + 8 - 48, (( gdjs.Museu_322_32AndarCode.GDArandelaObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDArandelaObjects3[0].getPointY("")) + 6 - 48, "");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDBrilhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDBrilhoObjects3[i].getBehavior("Animation").setAnimationName(runtimeScene.getScene().getVariables().getFromIndex(23).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDBrilhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDBrilhoObjects3[i].setBlendMode(1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDBrilhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDBrilhoObjects3[i].setZOrder(910);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDArandelaObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDArandelaObjects3[i].setZOrder(911);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDBrilhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDBrilhoObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDBrilhoObjects3[i].getVariables().getFromIndex(0)).setNumber(gdjs.randomInRange(0, 60));
+}
+}
+}
+}
+
+}
+
+
+{
+
+
+const repeatCount3 = 50;
+for (let repeatIndex3 = 0;repeatIndex3 < repeatCount3;++repeatIndex3) {
+gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.Museu_322_32AndarCode.GDMapObjects3);
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects3.length = 0;
+
+
+let isConditionTrue_0 = false;
+if (true)
+{
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPoeiraObjects3Objects, gdjs.randomInRange(32, (( gdjs.Museu_322_32AndarCode.GDMapObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects3[0].getWidth()) - 32), gdjs.randomInRange(32, (( gdjs.Museu_322_32AndarCode.GDMapObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects3[0].getHeight()) - 32), "");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPoeiraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPoeiraObjects3[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPoeiraObjects3[i].getVariables().getFromIndex(0)).setNumber(gdjs.randomInRange(0, 60));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPoeiraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPoeiraObjects3[i].setBlendMode(1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPoeiraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPoeiraObjects3[i].setZOrder(912);
+}
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("QuadroAssombrado"), gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2[i].getVariables().getFromIndex(0)).setNumber((gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2[i].getPointX("")));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2[i].setZOrder(20);
+}
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList78 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.randomInRange(0, 400) == 0);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDBrilhoObjects2, gdjs.Museu_322_32AndarCode.GDBrilhoObjects3);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDBrilhoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDBrilhoObjects3[i].getBehavior("Opacity").setOpacity(40);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList79 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPoeiraObjects2, gdjs.Museu_322_32AndarCode.GDPoeiraObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = ((( gdjs.Museu_322_32AndarCode.GDPoeiraObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPoeiraObjects3[0].getPointY("")) < 24);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.Museu_322_32AndarCode.GDMapObjects3);
+/* Reuse gdjs.Museu_322_32AndarCode.GDPoeiraObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPoeiraObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPoeiraObjects3[i].setY((( gdjs.Museu_322_32AndarCode.GDMapObjects3.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects3[0].getHeight()) - 24);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList80 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(23).getAsString() == "frio");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_322_32AndarCode.GDRelampagoObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRelampagoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRelampagoObjects2[i].getBehavior("Opacity").setOpacity(200);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(23).getAsString() == "quente");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_322_32AndarCode.GDRelampagoObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRelampagoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRelampagoObjects1[i].getBehavior("Opacity").setOpacity(70);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList81 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(23).getAsString() == "frio");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_322_32AndarCode.GDRelampagoObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRelampagoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRelampagoObjects2[i].getBehavior("Opacity").setOpacity(150);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(23).getAsString() == "quente");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_322_32AndarCode.GDRelampagoObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRelampagoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRelampagoObjects1[i].getBehavior("Opacity").setOpacity(50);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDQuadroAssombradoObjects3Objects = Hashtable.newFrom({"QuadroAssombrado": gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects3Objects = Hashtable.newFrom({"Player": gdjs.Museu_322_32AndarCode.GDPlayerObjects3});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDQuadroAssombradoObjects3Objects = Hashtable.newFrom({"QuadroAssombrado": gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects3Objects = Hashtable.newFrom({"Player": gdjs.Museu_322_32AndarCode.GDPlayerObjects3});
+gdjs.Museu_322_32AndarCode.eventsList82 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2, gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.distanceTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDQuadroAssombradoObjects3Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects3Objects, 110, false);
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3[i].getBehavior("Animation").setAnimationName("olhos");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects3);
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2, gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.distanceTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDQuadroAssombradoObjects3Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects3Objects, 60, false);
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3[i].getBehavior("Animation").setAnimationName("vermelho");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3[i].setX((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3[i].getVariables().getFromIndex(0))) + gdjs.randomInRange(-1, 1));
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList83 = function(runtimeScene) {
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDEspiritoObjects1Objects = Hashtable.newFrom({"Espirito": gdjs.Museu_322_32AndarCode.GDEspiritoObjects1});
+gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDTextoSussurroObjects1Objects = Hashtable.newFrom({"TextoSussurro": gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1});
+gdjs.Museu_322_32AndarCode.eventsList84 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(28).getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1, gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].getBehavior("Text").setText("...Camila...");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(28).getAsNumber() == 1);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1, gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].getBehavior("Text").setText("...aqui...");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(28).getAsNumber() == 2);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1, gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].getBehavior("Text").setText("...o vô sabia...");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(28).getAsNumber() == 3);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1, gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].getBehavior("Text").setText("...não olhe para trás...");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(28).getAsNumber() == 4);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1, gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].getBehavior("Text").setText("...frio...");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(28).getAsNumber() == 5);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1[i].getBehavior("Text").setText("...ele está vindo...");
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList85 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2, gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3[i].getBehavior("Opacity").getOpacity() <= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3[k] = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3[i].deleteFromScene(runtimeScene);
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList86 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), true);
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDPlayerObjects1, gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].setX(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(2)) - 8);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].setY(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(3)) - 16);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects2[i].getVariables().getFromIndex(3)).setString(gdjs.evtTools.variable.getVariableString(runtimeScene.getGame().getVariables().getFromIndex(8)));
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), false);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.Museu_322_32AndarCode.GDMapObjects1);
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+{gdjs.evtTools.camera.setCameraX(runtimeScene, (( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointX("")) + 16, "", 0);
+}
+{gdjs.evtTools.camera.setCameraY(runtimeScene, (( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointY("")) + 16, "", 0);
+}
+{gdjs.evtTools.camera.clampCamera(runtimeScene, 0, 0, (( gdjs.Museu_322_32AndarCode.GDMapObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects1[0].getWidth()), (( gdjs.Museu_322_32AndarCode.GDMapObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects1[0].getHeight()), "", 0);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDRetratoDialogoObjects1Objects = Hashtable.newFrom({"RetratoDialogo": gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1});
+gdjs.Museu_322_32AndarCode.eventsList87 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), 0, 1) == "[");
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), "]") > 0);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(45).setString(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), 1, gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), "]") - 1));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(40).setString(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), "]") + 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString())));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), 0, 1) == " ");
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(40).setString(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), 1, gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString())));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(45).getAsString() == "");
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), 0, 6) == "CAMILA");
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(45).setString("normal");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(45).getAsString() != "");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("RetratoDialogo"), gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects2);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects2[i].getBehavior("Animation").setAnimationName(runtimeScene.getGame().getVariables().getFromIndex(45).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects2[i].hide(false);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(45).getAsString() == "");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("RetratoDialogo"), gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1[i].hide();
+}
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList88 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (Math.floor(runtimeScene.getGame().getVariables().getFromIndex(42).getAsNumber()) >= runtimeScene.getGame().getVariables().getFromIndex(43).getAsNumber());
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.string.strAt(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), Math.floor(runtimeScene.getGame().getVariables().getFromIndex(42).getAsNumber()) - 1) != " ");
+}
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/tecla.wav", false, 35, gdjs.randomFloatInRange(0.88, 1.12));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(43).setNumber(Math.floor(runtimeScene.getGame().getVariables().getFromIndex(42).getAsNumber()) + 2);
+}
+}
+
+}
+
+
+};gdjs.Museu_322_32AndarCode.eventsList89 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0), true, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getBehavior("Tween").hasFinished("walk") ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0)).setBoolean(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].setX(Math.round(((gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getPointX("")) + 8) / 16) * 16 - 8);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].setY(Math.round((gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getPointY("")) / 16) * 16);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList2(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(4)).setNumber(0);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(5)).setNumber(0);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList4(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(3)) == "up" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList5(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(3)) == "down" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList6(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(3)) == "left" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList7(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(3)) == "right" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList8(runtimeScene);} //End of subevents
+}
+
+}
+
 
 {
 
@@ -406,9 +6589,31 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+gdjs.Museu_322_32AndarCode.GDSombraObjects1.length = 0;
 
-{ //Subevents
-gdjs.Puzzle_32BarrocoCode.eventsList0(runtimeScene);} //End of subevents
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDSombraObjects1Objects, (( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointX("Pes")), (( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointY("Pes")), "");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Sombra"), gdjs.Museu_322_32AndarCode.GDSombraObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSombraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSombraObjects1[i].setPosition((( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointX("Pes")),(( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointY("Pes")));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSombraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSombraObjects1[i].setZOrder((( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getZOrder()) - 1);
+}
+}
 }
 
 }
@@ -421,15 +6626,15 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(3).setBoolean(false);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(320);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(180);
-}
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length = 0;
 
-{ //Subevents
-gdjs.Puzzle_32BarrocoCode.eventsList1(runtimeScene);} //End of subevents
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDLuzLanternaObjects1Objects, (( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getCenterXInScene()), (( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getCenterYInScene()), "");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1[i].getBehavior("Scale").setScale(1);
+}
+}
 }
 
 }
@@ -440,12 +6645,27 @@ gdjs.Puzzle_32BarrocoCode.eventsList1(runtimeScene);} //End of subevents
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(3).getAsBoolean();
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
 }
 if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("LuzLanterna"), gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1[i].setPosition((( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointX("Laterna")),(( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointY("Laterna")));
+}
+}
 
 { //Subevents
-gdjs.Puzzle_32BarrocoCode.eventsList2(runtimeScene);} //End of subevents
+gdjs.Museu_322_32AndarCode.eventsList9(runtimeScene);} //End of subevents
 }
 
 }
@@ -455,40 +6675,30 @@ gdjs.Puzzle_32BarrocoCode.eventsList2(runtimeScene);} //End of subevents
 
 
 let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("Escuro"), gdjs.Puzzle_32BarrocoCode.GDEscuroObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber(), 24, 616));
+{isConditionTrue_1 = !runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Lanterna").getAsBoolean();
 }
-{runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber(), 24, 336));
-}
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDEscuroObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDEscuroObjects1[i].setPosition(runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber(),runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber());
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
 }
 }
-}
-
-}
-
-
 {
-
-
-let isConditionTrue_0 = false;
+{isConditionTrue_1 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
 {
-gdjs.copyArray(runtimeScene.getObjects("NumeroPlaca"), gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1);
-gdjs.copyArray(runtimeScene.getObjects("Placa"), gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(Math.sqrt((runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() - (( gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1[0].getPointX(""))) * (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() - (( gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1[0].getPointX(""))) + (runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() - (( gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1[0].getPointY(""))) * (runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() - (( gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1[0].getPointY("")))));
-}
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1[i].getBehavior("Opacity").setOpacity(gdjs.evtTools.common.clamp(255 - (runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() - 20) * runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber(), 0, 255));
 }
 }
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1[i].getBehavior("Opacity").setOpacity(gdjs.evtTools.common.clamp(255 - (runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() - 20) * runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber(), 0, 255));
-}
-}
-{for(var i = 0, len = gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1[i].setPosition((( gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1[0].getPointX("")) - (gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1[i].getWidth()) / 2,(( gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1[0].getPointY("")) - (gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1[i].getHeight()) / 2);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("LuzLanterna"), gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1[i].hide();
 }
 }
 }
@@ -501,7 +6711,72 @@ gdjs.copyArray(runtimeScene.getObjects("Placa"), gdjs.Puzzle_32BarrocoCode.GDPla
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(3).getAsBoolean();
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDDialogBoxObjects1Objects, 32, 264, "UI");
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDDialogTextObjects1Objects, 52, 278, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].setZOrder(100);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].setZOrder(101);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].setWrapping(true);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].setWrappingWidth(536);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].hide();
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(4), false);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), true);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(42).getAsNumber() >= gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString()));
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -514,7 +6789,67 @@ if(isConditionTrue_1) {
 }
 }
 {
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Space");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
 isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Return");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "e");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].hide();
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(4), true);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/dialogo_avancar.wav", false, 45, 1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(0).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(42).getAsNumber() < gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "z");
 if(isConditionTrue_1) {
     isConditionTrue_0 = true;
 }
@@ -526,13 +6861,92 @@ if(isConditionTrue_1) {
 }
 }
 {
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Return");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "e");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(42).setNumber(gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString()));
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(4), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "z");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Space");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Return");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "e");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
 }
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Puzzle_32BarrocoCode.eventsList3(runtimeScene);} //End of subevents
+gdjs.Museu_322_32AndarCode.eventsList22(runtimeScene);} //End of subevents
 }
 
 }
@@ -543,14 +6957,75 @@ gdjs.Puzzle_32BarrocoCode.eventsList3(runtimeScene);} //End of subevents
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getScene().getVariables().getFromIndex(3).getAsBoolean();
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(21).getAsString() != "");
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "fim") >= 2.5;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.runtimeScene.popScene(runtimeScene);
+{runtimeScene.getGame().getVariables().getFromIndex(23).setNumber(gdjs.evtTools.string.strFind(runtimeScene.getGame().getVariables().getFromIndex(21).getAsString(), "|"));
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList23(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableString(runtimeScene.getGame().getVariables().getFromIndex(6)) != "";
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Fade"), gdjs.Museu_322_32AndarCode.GDFadeObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), true);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(8).setString((gdjs.RuntimeObject.getVariableString(((gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getVariables()).getFromIndex(3))));
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDFadeObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDFadeObjects1[i].getBehavior("Tween").addObjectOpacityTween2("fadeOut", 255, runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 0.25, false);
+}
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Sons/transicao.wav", false, 50, 1);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Fade"), gdjs.Museu_322_32AndarCode.GDFadeObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), true);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDFadeObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDFadeObjects1[i].getBehavior("Tween").hasFinished("fadeOut") ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDFadeObjects1[k] = gdjs.Museu_322_32AndarCode.GDFadeObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDFadeObjects1.length = k;
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, gdjs.evtTools.variable.getVariableString(runtimeScene.getGame().getVariables().getFromIndex(6)), false);
 }
 }
 
@@ -562,16 +7037,1743 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(3).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Processado").getAsBoolean();
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Escape");
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Status").getAsString() != "jogando");
+}
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Status").setString("cancelado");
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Processado").setBoolean(true);
 }
-{gdjs.evtTools.runtimeScene.popScene(runtimeScene);
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList25(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("LuzVigia"), gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("PontoRota"), gdjs.Museu_322_32AndarCode.GDPontoRotaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPontoRotaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPontoRotaObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].getVariables().getFromIndex(3)).setString("patrulha");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(0);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList27(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "patrulha" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "alerta" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final, gdjs.Museu_322_32AndarCode.GDVigiaObjects2);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(37).setNumber(0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(36).setNumber((gdjs.RuntimeObject.getVariableNumber(((gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDVigiaObjects2[0].getVariables()).getFromIndex(2))));
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList38(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("LuzLanterna"), gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("LuzVigia"), gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1[i].setZOrder(900);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].setZOrder(960);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1[i].setZOrder(950);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(3)) == "procurando" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects2[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = k;
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(7)).sub(gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList39(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{runtimeScene.getScene().getVariables().getFromIndex(9).setNumber(0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointX("")) - (( gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects2[0].getPointX("")));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointY("")) - (( gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDVigiaObjects2[0].getPointY("")));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(Math.sqrt(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber()));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(8).setNumber(gdjs.toDegrees(Math.atan2(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber())));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(0);
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList42(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Processado").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Status").getAsString() != "lutando");
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Status").getAsString() != "");
+}
+}
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.sound.stopMusicOnChannel(runtimeScene, 1);
+}
+{gdjs.evtTools.sound.continueMusicOnChannel(runtimeScene, 0);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(17).getChild("Processado").setBoolean(true);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList45(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].getVariables().getFromIndex(3)) == "caido" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects1[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDVigiaObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects1[i].getVariables().getFromIndex(7)).sub(gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(3)) == "caido" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects2[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(7)) <= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects2[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = k;
+}
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(3)).setString("patrulha");
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList46(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "patrulha" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2, gdjs.Museu_322_32AndarCode.GDVigiaObjects3);
+
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i].getVariables().getFromIndex(3)) == "alerta" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects3[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects3[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.indexOf(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final.push(gdjs.Museu_322_32AndarCode.GDVigiaObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDVigiaObjects2_1final, gdjs.Museu_322_32AndarCode.GDVigiaObjects2);
+}
+}
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getBehavior("Animation").setAnimationName((gdjs.RuntimeObject.getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(4))));
+}
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(3)) != "patrulha" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects2[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(3)) != "caido" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects2[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(3)) != "alerta" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects2[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = k;
+}
+}
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getBehavior("Animation").setAnimationName((gdjs.RuntimeObject.getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(4))) + " Idle");
+}
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Vigia"), gdjs.Museu_322_32AndarCode.GDVigiaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDVigiaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getVariables().getFromIndex(3)) == "caido" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDVigiaObjects2[k] = gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = k;
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDVigiaObjects2[i].getBehavior("Animation").setAnimationName("Caido");
+}
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("LuzCamera"), gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(0);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList51(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+gdjs.copyArray(runtimeScene.getObjects("LuzCamera"), gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].setZOrder(965);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1[i].setZOrder(945);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDCameraObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(7)) == "vigiando" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects2[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList53(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDCameraObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].setAngle((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(8))));
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointX("")) + 16 - (( gdjs.Museu_322_32AndarCode.GDCameraObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDCameraObjects2[0].getPointX("")));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(16).setNumber((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointY("")) + 16 - (( gdjs.Museu_322_32AndarCode.GDCameraObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDCameraObjects2[0].getPointY("")));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(17).setNumber(Math.sqrt(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber()));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(18).setNumber(gdjs.toDegrees(Math.atan2(runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber())));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(19).setNumber(0);
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList57(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Processado").getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Status").getAsString() != "lutando");
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Status").getAsString() != "");
+}
+}
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.sound.stopMusicOnChannel(runtimeScene, 1);
+}
+{gdjs.evtTools.sound.continueMusicOnChannel(runtimeScene, 0);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(19).getChild("Processado").setBoolean(true);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList65(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = 0;
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_322_32AndarCode.GDCameraObjects1_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects2);
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(7)) == "desligada" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects2[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDCameraObjects1_1final.indexOf(gdjs.Museu_322_32AndarCode.GDCameraObjects2[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDCameraObjects1_1final.push(gdjs.Museu_322_32AndarCode.GDCameraObjects2[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects2);
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(7)) == "alarme" ) {
+        isConditionTrue_1 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects2[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDCameraObjects1_1final.indexOf(gdjs.Museu_322_32AndarCode.GDCameraObjects2[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDCameraObjects1_1final.push(gdjs.Museu_322_32AndarCode.GDCameraObjects2[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDCameraObjects1_1final, gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariables().getFromIndex(10)).sub(gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDCameraObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(7)) == "desligada" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects2[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(10)) <= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects2[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = k;
+}
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects2[i].getVariables().getFromIndex(7)).setString("vigiando");
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList66(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariables().getFromIndex(7)) == "alarme" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects1[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariableNumber(gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariables().getFromIndex(10)) <= 0 ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects1[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariables().getFromIndex(7)).setString("vigiando");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariables().getFromIndex(7)) == "desligada" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects1[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getBehavior("Animation").setAnimationName("Desligada");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariables().getFromIndex(7)) == "alarme" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects1[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getBehavior("Animation").setAnimationName("Alarme");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Camera"), gdjs.Museu_322_32AndarCode.GDCameraObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariables().getFromIndex(7)) != "desligada" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects1[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariableString(gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getVariables().getFromIndex(7)) != "alarme" ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDCameraObjects1[k] = gdjs.Museu_322_32AndarCode.GDCameraObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDCameraObjects1 */
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDCameraObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDCameraObjects1[i].getBehavior("Animation").setAnimationName("Ligada");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Espirito"), gdjs.Museu_322_32AndarCode.GDEspiritoObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDEspiritoObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDEspiritoObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].getVariables().getFromIndex(7)).setNumber((gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].getPointX("")));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].getVariables().getFromIndex(8)).setNumber((gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].getPointY("")));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].getVariables().getFromIndex(10)).setNumber(gdjs.randomInRange(0, 6));
+}
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Espirito"), gdjs.Museu_322_32AndarCode.GDEspiritoObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDEspiritoObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDEspiritoObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.distanceTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDEspiritoObjects2Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects2Objects, 56, true);
+if (isConditionTrue_0) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].returnVariable(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].getVariables().getFromIndex(9)).add(gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList68(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Espirito"), gdjs.Museu_322_32AndarCode.GDEspiritoObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDEspiritoObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDEspiritoObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].getBehavior("Opacity").setOpacity(150 + 70 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 2.2 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDEspiritoObjects2[i].getVariables().getFromIndex(10)))));
+}
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Espirito"), gdjs.Museu_322_32AndarCode.GDEspiritoObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(4), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariableBoolean(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0), false, false) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDPlayerObjects1[k] = gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "z");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Space");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Return");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "e");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.distanceTest(gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDEspiritoObjects1Objects, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDPlayerObjects1Objects, 44, false);
+}
+}
+}
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(30).setBoolean(false);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList71(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(32).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(31).sub(gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getGame().getVariables().getFromIndex(34).setNumber(0);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList72(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getGame().getVariables().getFromIndex(37).setNumber(Math.floor(Math.max(runtimeScene.getGame().getVariables().getFromIndex(31).getAsNumber(), 0) / 60));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(38).setNumber(Math.floor(gdjs.evtTools.common.mod(Math.max(runtimeScene.getGame().getVariables().getFromIndex(31).getAsNumber(), 0), 60)));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(39).setString("");
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList73(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(32).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(31).getAsNumber() <= 0);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.variable.getVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+}
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(32).setBoolean(false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(20).setString("portoes");
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(5), false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString("Narrativa");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("Um estalo metálico ecoa pelos corredores... os portões do museu se fecharam.");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Luar"), gdjs.Museu_322_32AndarCode.GDLuarObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_322_32AndarCode.GDRelampagoObjects1);
+gdjs.copyArray(runtimeScene.getObjects("TextoSala"), gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("ZonaSala"), gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRelampagoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRelampagoObjects1[i].getBehavior("Opacity").setOpacity(0);
+}
+}
+{gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "raio");
+}
+{runtimeScene.getScene().getVariables().getFromIndex(25).setNumber(gdjs.randomInRange(6, 14));
+}
+{gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "sussurro");
+}
+{runtimeScene.getScene().getVariables().getFromIndex(27).setNumber(gdjs.randomInRange(12, 20));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(24).setString("");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1[i].getBehavior("Opacity").setOpacity(0);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuarObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuarObjects1[i].setBlendMode(1);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuarObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuarObjects1[i].setZOrder(908);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList77(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Brilho"), gdjs.Museu_322_32AndarCode.GDBrilhoObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDBrilhoObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDBrilhoObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDBrilhoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDBrilhoObjects2[i].getBehavior("Opacity").setOpacity(gdjs.evtTools.common.clamp(150 + 30 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 9 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDBrilhoObjects2[i].getVariables().getFromIndex(0)))) + gdjs.randomInRange(-18, 18), 0, 255));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList78(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Poeira"), gdjs.Museu_322_32AndarCode.GDPoeiraObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDPoeiraObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDPoeiraObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPoeiraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPoeiraObjects2[i].setX(gdjs.Museu_322_32AndarCode.GDPoeiraObjects2[i].getX() + (Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 0.6 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDPoeiraObjects2[i].getVariables().getFromIndex(0)))) * 6 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPoeiraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPoeiraObjects2[i].setY(gdjs.Museu_322_32AndarCode.GDPoeiraObjects2[i].getY() - (5 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPoeiraObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPoeiraObjects2[i].getBehavior("Opacity").setOpacity(70 + 60 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 1.7 + (gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDPoeiraObjects2[i].getVariables().getFromIndex(0)))));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList79(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "raio") >= runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber();
+if (isConditionTrue_0) {
+{gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "raio");
+}
+{runtimeScene.getScene().getVariables().getFromIndex(25).setNumber(gdjs.randomInRange(9, 22));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(26).setBoolean(true);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList80(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getScene().getVariables().getFromIndex(26).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "raio") >= 0.22;
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(26).setBoolean(false);
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList81(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Luar"), gdjs.Museu_322_32AndarCode.GDLuarObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Relampago"), gdjs.Museu_322_32AndarCode.GDRelampagoObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRelampagoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRelampagoObjects1[i].getBehavior("Opacity").setOpacity(Math.max(0, (gdjs.Museu_322_32AndarCode.GDRelampagoObjects1[i].getOpacity()) - 420 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLuarObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLuarObjects1[i].getBehavior("Opacity").setOpacity(Math.min(255, 120 + 20 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 0.8) + (( gdjs.Museu_322_32AndarCode.GDRelampagoObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDRelampagoObjects1[0].getOpacity()) * 0.7));
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Lustre"), gdjs.Museu_322_32AndarCode.GDLustreObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDLustreObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDLustreObjects1[i].setAngle(6 * Math.sin(gdjs.evtTools.runtimeScene.getTimeFromStartInSeconds(runtimeScene) * 0.9));
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("QuadroAssombrado"), gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2[i].getBehavior("Animation").setAnimationName("calmo");
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2[i].setX((gdjs.RuntimeObject.getVariableNumber(gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2[i].getVariables().getFromIndex(0))));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList82(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("ZonaSala"), gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects2);
+gdjs.copyArray(runtimeScene.getObjects("TextoSala"), gdjs.Museu_322_32AndarCode.GDTextoSalaObjects2);
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2[i].isCollidingWithPoint((( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointX("")) + 16, (( gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects2[0].getPointY("")) + 24) ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2[k] = gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2[i].getVariableString(gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2[i].getVariables().getFromIndex(0)) != runtimeScene.getScene().getVariables().getFromIndex(24).getAsString() ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2[k] = gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.length = k;
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(24).setString(((gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2[0].getVariables()).getFromIndex(0).getAsString());
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSalaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSalaObjects2[i].getBehavior("Text").setText(runtimeScene.getScene().getVariables().getFromIndex(24).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSalaObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSalaObjects2[i].getBehavior("Opacity").setOpacity(255);
+}
+}
+{gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "sala");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "sala") >= 2;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("TextoSala"), gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1[i].getBehavior("Opacity").setOpacity(Math.max(0, (gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1[i].getOpacity()) - 200 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("TextoSala"), gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1);
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1[i].setX((640 - (gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1[i].getWidth())) / 2);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Espirito"), gdjs.Museu_322_32AndarCode.GDEspiritoObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "sussurro") >= runtimeScene.getScene().getVariables().getFromIndex(27).getAsNumber();
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.pickRandomObject(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDEspiritoObjects1Objects);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDEspiritoObjects1 */
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1.length = 0;
+
+{gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "sussurro");
+}
+{runtimeScene.getScene().getVariables().getFromIndex(27).setNumber(gdjs.randomInRange(10, 22));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(28).setNumber(gdjs.randomInRange(0, 5));
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDTextoSussurroObjects1Objects, (( gdjs.Museu_322_32AndarCode.GDEspiritoObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDEspiritoObjects1[0].getPointX("")) - 10, (( gdjs.Museu_322_32AndarCode.GDEspiritoObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDEspiritoObjects1[0].getPointY("")) - 10, "");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1[i].setZOrder(950);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList84(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("TextoSussurro"), gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1);
+
+for (gdjs.Museu_322_32AndarCode.forEachIndex2 = 0;gdjs.Museu_322_32AndarCode.forEachIndex2 < gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1.length;++gdjs.Museu_322_32AndarCode.forEachIndex2) {
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length = 0;
+
+
+gdjs.Museu_322_32AndarCode.forEachTemporary2 = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1[gdjs.Museu_322_32AndarCode.forEachIndex2];
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.push(gdjs.Museu_322_32AndarCode.forEachTemporary2);
+let isConditionTrue_0 = false;
+if (true) {
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].setY(gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].getY() - (8 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].getBehavior("Opacity").setOpacity(Math.max(0, (gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2[i].getOpacity()) - 70 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+}
+}
+
+{ //Subevents: 
+gdjs.Museu_322_32AndarCode.eventsList85(runtimeScene);} //Subevents end.
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogBox"), gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Fade"), gdjs.Museu_322_32AndarCode.GDFadeObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Interativo"), gdjs.Museu_322_32AndarCode.GDInterativoObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Sensor"), gdjs.Museu_322_32AndarCode.GDSensorObjects1);
+gdjs.copyArray(runtimeScene.getObjects("TextoHUD"), gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Transicao"), gdjs.Museu_322_32AndarCode.GDTransicaoObjects1);
+{gdjs.evtTools.camera.setCameraZoom(runtimeScene, 2, "", 0);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDSensorObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDSensorObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDInterativoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDInterativoObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTransicaoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTransicaoObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].hide();
+}
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(0), false);
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(4), false);
+}
+{gdjs.evtTools.variable.setVariableBoolean(runtimeScene.getGame().getVariables().getFromIndex(7), false);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(6).setString("");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(21).setString("");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].returnVariable(gdjs.Museu_322_32AndarCode.GDPlayerObjects1[i].getVariables().getFromIndex(0)).setBoolean(false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDFadeObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDFadeObjects1[i].getBehavior("Tween").addObjectOpacityTween2("fadeIn", 0, runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 0.25, false);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1[i].setWrapping(false);
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList86(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Map"), gdjs.Museu_322_32AndarCode.GDMapObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.Museu_322_32AndarCode.GDPlayerObjects1);
+{gdjs.evtTools.camera.setCameraX(runtimeScene, gdjs.evtTools.common.lerp(gdjs.evtTools.camera.getCameraX(runtimeScene, "", 0), (( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointX("")) + 16, 6 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)), "", 0);
+}
+{gdjs.evtTools.camera.setCameraY(runtimeScene, gdjs.evtTools.common.lerp(gdjs.evtTools.camera.getCameraY(runtimeScene, "", 0), (( gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDPlayerObjects1[0].getPointY("")) + 16, 6 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)), "", 0);
+}
+{gdjs.evtTools.camera.clampCamera(runtimeScene, 0, 0, (( gdjs.Museu_322_32AndarCode.GDMapObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects1[0].getWidth()), (( gdjs.Museu_322_32AndarCode.GDMapObjects1.length === 0 ) ? 0 :gdjs.Museu_322_32AndarCode.GDMapObjects1[0].getHeight()), "", 0);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("RetratoDialogo"), gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1);
+{runtimeScene.getGame().getVariables().getFromIndex(40).setString("");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(41).setString("");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(42).setNumber(0);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(43).setNumber(0);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(44).setBoolean(false);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Museu_322_32AndarCode.mapOfGDgdjs_9546Museu_9595322_959532AndarCode_9546GDRetratoDialogoObjects1Objects, 452, 104, "UI");
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1[i].setZOrder(99);
+}
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1[i].hide();
+}
+}
+{runtimeScene.getGame().getVariables().getFromIndex(45).setString("");
+}
+}
+
+}
+
+
+{
+
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length = 0;
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{gdjs.Museu_322_32AndarCode.GDDialogTextObjects1_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects2);
+{let isConditionTrue_2 = false;
+isConditionTrue_2 = false;
+{isConditionTrue_2 = ((( gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length === 0 ) ? "" :gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[0].getString()) != runtimeScene.getGame().getVariables().getFromIndex(41).getAsString());
+}
+if (isConditionTrue_2) {
+isConditionTrue_2 = false;
+{isConditionTrue_2 = ((( gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length === 0 ) ? "" :gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[0].getString()) != runtimeScene.getGame().getVariables().getFromIndex(40).getAsString());
+}
+}
+isConditionTrue_1 = isConditionTrue_2;
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.Museu_322_32AndarCode.GDDialogTextObjects1_1final.indexOf(gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[j]) === -1 )
+            gdjs.Museu_322_32AndarCode.GDDialogTextObjects1_1final.push(gdjs.Museu_322_32AndarCode.GDDialogTextObjects2[j]);
+    }
+}
+}
+{
+{let isConditionTrue_2 = false;
+isConditionTrue_2 = false;
+{isConditionTrue_2 = runtimeScene.getGame().getVariables().getFromIndex(0).getAsBoolean();
+}
+if (isConditionTrue_2) {
+isConditionTrue_2 = false;
+{isConditionTrue_2 = !runtimeScene.getGame().getVariables().getFromIndex(44).getAsBoolean();
+}
+}
+isConditionTrue_1 = isConditionTrue_2;
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+gdjs.copyArray(gdjs.Museu_322_32AndarCode.GDDialogTextObjects1_1final, gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDDialogTextObjects1 */
+{runtimeScene.getGame().getVariables().getFromIndex(40).setString((( gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length === 0 ) ? "" :gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[0].getString()));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(41).setString("");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(42).setNumber(0);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(43).setNumber(0);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].getBehavior("Text").setText("");
+}
+}
+{runtimeScene.getGame().getVariables().getFromIndex(45).setString("");
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList87(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(42).getAsNumber() < gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length;i<l;++i) {
+    if ( gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].isVisible() ) {
+        isConditionTrue_0 = true;
+        gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[k] = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i];
+        ++k;
+    }
+}
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length = k;
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Museu_322_32AndarCode.GDDialogTextObjects1 */
+{runtimeScene.getGame().getVariables().getFromIndex(42).add(55 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(41).setString(gdjs.evtTools.string.subStr(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString(), 0, Math.floor(runtimeScene.getGame().getVariables().getFromIndex(42).getAsNumber())));
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(41).getAsString());
+}
+}
+
+{ //Subevents
+gdjs.Museu_322_32AndarCode.eventsList88(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(42).getAsNumber() >= gdjs.evtTools.string.strLen(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(41).getAsString() != runtimeScene.getGame().getVariables().getFromIndex(40).getAsString());
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("DialogText"), gdjs.Museu_322_32AndarCode.GDDialogTextObjects1);
+{runtimeScene.getGame().getVariables().getFromIndex(41).setString(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString());
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDDialogTextObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(40).getAsString());
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getGame().getVariables().getFromIndex(0).getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(44).setBoolean(true);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(0).getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("RetratoDialogo"), gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1);
+{runtimeScene.getGame().getVariables().getFromIndex(44).setBoolean(false);
+}
+{for(var i = 0, len = gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1.length ;i < len;++i) {
+    gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1[i].hide();
+}
 }
 }
 
@@ -580,111 +8782,575 @@ if (isConditionTrue_0) {
 
 };
 
-gdjs.Puzzle_32BarrocoCode.func = function(runtimeScene) {
+gdjs.Museu_322_32AndarCode.func = function(runtimeScene) {
 runtimeScene.getOnceTriggers().startNewFrame();
 
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects8.length = 0;
 
-gdjs.Puzzle_32BarrocoCode.eventsList4(runtimeScene);
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFundoBarrocoObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraDensaObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlacaObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDNumeroPlacaObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDEscuroObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTextoPuzzleObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDPlayerObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDObstacleObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSensorObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDInterativoObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogBoxObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDDialogTextObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDTransicaoObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDFadeObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDSombraObjects3.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects1.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects2.length = 0;
-gdjs.Puzzle_32BarrocoCode.GDLuzLanternaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.eventsList89(runtimeScene);
+gdjs.Museu_322_32AndarCode.GDMapObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDMapColissionObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDEspiritoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoHUDObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDArandelaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDBrilhoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDPoeiraObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuarObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDRelampagoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroAssombradoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDZonaSalaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSalaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDTextoSussurroObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLustreObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroImpressionistaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroModernoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroRestauroObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDQuadroArquivoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDCriptexMapaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDPlayerObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDObstacleObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDSensorObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDInterativoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogBoxObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDDialogTextObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDTransicaoObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDFadeObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDSombraObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzLanternaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDVigiaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDPontoRotaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzVigiaObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDCameraObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDLuzCameraObjects8.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects1.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects2.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects3.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects4.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects5.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects6.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects7.length = 0;
+gdjs.Museu_322_32AndarCode.GDRetratoDialogoObjects8.length = 0;
 
 
 return;
 
 }
 
-gdjs['Puzzle_32BarrocoCode'] = gdjs.Puzzle_32BarrocoCode;
+gdjs['Museu_322_32AndarCode'] = gdjs.Museu_322_32AndarCode;

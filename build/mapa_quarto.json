@@ -1,0 +1,503 @@
+{ "compressionlevel":-1,
+ "height":12,
+ "infinite":false,
+ "layers":[
+        {
+         "data":[12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12,
+            13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13,
+            13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13,
+            13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13,
+            14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14,
+            21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21,
+            21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21,
+            21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21,
+            21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21,
+            21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21,
+            21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21,
+            1, 1, 1, 1, 1, 1, 1, 21, 21, 1, 1, 1, 1, 1, 1, 1],
+         "height":12,
+         "id":1,
+         "name":"Chao",
+         "opacity":1,
+         "type":"tilelayer",
+         "visible":true,
+         "width":16,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "data":[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3,
+            2, 0, 0, 0, 5, 5, 127, 66, 0, 0, 0, 0, 0, 0, 0, 3,
+            2, 0, 0, 0, 5, 5, 66, 66, 66, 66, 0, 0, 0, 0, 0, 3,
+            2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3,
+            2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 63, 188, 0, 0, 3,
+            2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3,
+            2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 63, 0, 3,
+            2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3,
+            2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 63, 0, 0, 0, 3,
+            2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3,
+            2, 0, 0, 0, 0, 0, 0, 27, 27, 0, 0, 0, 0, 0, 0, 3],
+         "height":12,
+         "id":2,
+         "name":"Paredes_e_Estrutura",
+         "opacity":1,
+         "type":"tilelayer",
+         "visible":true,
+         "width":16,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "data":[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 25, 0, 0, 0, 0, 115, 116, 0, 0, 0,
+            0, 0, 25, 25, 25, 25, 25, 0, 0, 0, 0, 125, 126, 0, 0, 0,
+            0, 0, 0, 177, 0, 0, 0, 61, 62, 66, 0, 0, 0, 86, 87, 0,
+            0, 211, 212, 0, 224, 225, 226, 67, 69, 83, 84, 84, 85, 96, 97, 0,
+            0, 221, 222, 0, 234, 235, 236, 67, 69, 93, 94, 94, 95, 106, 107, 0,
+            0, 231, 232, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 171, 172, 173, 174, 175, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 181, 182, 183, 184, 185, 0, 0, 0, 0, 0, 129, 0,
+            0, 0, 0, 0, 191, 192, 193, 194, 195, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+         "height":12,
+         "id":3,
+         "name":"Moveis",
+         "opacity":1,
+         "type":"tilelayer",
+         "visible":true,
+         "width":16,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "data":[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 25, 25, 25, 25, 25, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 144, 145, 113, 114, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 154, 155, 123, 124, 25, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 88, 89, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 98, 99, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 144, 145, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 154, 155, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+         "height":12,
+         "id":5,
+         "name":"Moveis 2",
+         "opacity":1,
+         "type":"tilelayer",
+         "visible":true,
+         "width":16,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "draworder":"topdown",
+         "id":4,
+         "name":"Interacoes_e_Colisoes",
+         "objects":[
+                {
+                 "height":63.5,
+                 "id":1,
+                 "name":"ColisaoParedeTopo",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":256.75,
+                 "x":0,
+                 "y":0
+                }, 
+                {
+                 "height":192,
+                 "id":2,
+                 "name":"ColisaoParedeEsq",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":16,
+                 "x":-0.875,
+                 "y":0.25
+                }, 
+                {
+                 "height":190.25,
+                 "id":3,
+                 "name":"ColisaoParedeDir",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":16,
+                 "x":241.375,
+                 "y":1.875
+                }, 
+                {
+                 "height":16,
+                 "id":4,
+                 "name":"ColisaoParedeBaixoEsq",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":115.75,
+                 "x":-3.875,
+                 "y":176.708333333333
+                }, 
+                {
+                 "height":16,
+                 "id":5,
+                 "name":"ColisaoParedeBaixoDir",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":110.75,
+                 "x":144.25,
+                 "y":177
+                }, 
+                {
+                 "height":16,
+                 "id":6,
+                 "name":"PortaSaida",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Teleporte",
+                 "visible":true,
+                 "width":32,
+                 "x":112,
+                 "y":177.25
+                }, 
+                {
+                 "height":48.2727272727273,
+                 "id":7,
+                 "name":"ColisaoCama",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":32.6521739130435,
+                 "x":15.25,
+                 "y":64.125
+                }, 
+                {
+                 "height":32,
+                 "id":8,
+                 "name":"ColisaoGuardaRoupa",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":47.625,
+                 "x":64.2119565217391,
+                 "y":63.9510869565217
+                }, 
+                {
+                 "height":47.25,
+                 "id":9,
+                 "name":"ColisaoEstante",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":32,
+                 "x":207.5,
+                 "y":48.25
+                }, 
+                {
+                 "height":16,
+                 "id":10,
+                 "name":"ColisaoMesa",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":63,
+                 "x":143.75,
+                 "y":64
+                }, 
+                {
+                 "height":16,
+                 "id":11,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":16,
+                 "x":223.9375,
+                 "y":128.0625
+                }, 
+                {
+                 "height":27.6363636363636,
+                 "id":12,
+                 "name":"ColisaoVaso",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"Colisao",
+                 "visible":true,
+                 "width":16,
+                 "x":225.090909091364,
+                 "y":84.5454545457273
+                }],
+         "opacity":1,
+         "type":"objectgroup",
+         "visible":true,
+         "x":0,
+         "y":0
+        }],
+ "nextlayerid":6,
+ "nextobjectid":13,
+ "orientation":"orthogonal",
+ "renderorder":"right-down",
+ "tiledversion":"1.12.2",
+ "tileheight":16,
+ "tilesets":[
+        {
+         "columns":10,
+         "firstgid":1,
+         "image":"..\/..\/Smaug 1\/Tilemap\/tileset_quarto_completo.png",
+         "imageheight":480,
+         "imagewidth":160,
+         "margin":0,
+         "name":"tileset_quarto_completo",
+         "spacing":0,
+         "tilecount":300,
+         "tileheight":16,
+         "tiles":[
+                {
+                 "id":0,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":1,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":2,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":10,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":11,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":12,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":13,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":30,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":31,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":32,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":33,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":34,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":35,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":40,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":41,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":42,
+                 "type":"Colisao"
+                },
+            
+                {
+                 "id":43,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":44,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":45,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":60,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":61,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":82,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":83,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":84,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":85,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":86,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":88,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":95,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":96,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":98,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":110,
+                 "objectgroup":
+                    {
+                     "draworder":"index",
+                     "name":"",
+                     "objects":[
+                            {
+                             "height":1,
+                             "id":3,
+                             "name":"",
+                             "opacity":1,
+                             "rotation":0,
+                             "type":"",
+                             "visible":true,
+                             "width":0,
+                             "x":-21,
+                             "y":-74
+                            }, 
+                            {
+                             "height":1,
+                             "id":4,
+                             "name":"",
+                             "opacity":1,
+                             "rotation":0,
+                             "type":"",
+                             "visible":true,
+                             "width":0,
+                             "x":21,
+                             "y":-2
+                            }],
+                     "opacity":1,
+                     "type":"objectgroup",
+                     "visible":true,
+                     "x":0,
+                     "y":0
+                    },
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":111,
+                 "type":"Colisao"
+                },
+            
+                {
+                 "id":120,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":121,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":128,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":210,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":211,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":220,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":221,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":223,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":224,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":225,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":230,
+                 "type":"Colisao"
+                }, 
+                {
+                 "id":231,
+                 "type":"Colisao"
+                }],
+         "tilewidth":16
+        }, 
+        {
+         "columns":20,
+         "firstgid":301,
+         "image":"..\/..\/Smaug 1\/Tilemap\/cidadePequena.png",
+         "imageheight":544,
+         "imagewidth":320,
+         "margin":0,
+         "name":"cidadePequena",
+         "spacing":0,
+         "tilecount":680,
+         "tileheight":16,
+         "tilewidth":16
+        }],
+ "tilewidth":16,
+ "type":"map",
+ "version":"1.10",
+ "width":16
+}

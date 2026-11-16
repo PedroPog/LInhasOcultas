@@ -1,137 +1,121 @@
-gdjs.Puzzle_32ArteModernaCode = {};
-gdjs.Puzzle_32ArteModernaCode.localVariables = [];
-gdjs.Puzzle_32ArteModernaCode.idToCallbackMap = new Map();
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects3= [];
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects1= [];
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects2= [];
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects3= [];
+gdjs.Puzzle_32PontoFugaCode = {};
+gdjs.Puzzle_32PontoFugaCode.localVariables = [];
+gdjs.Puzzle_32PontoFugaCode.idToCallbackMap = new Map();
+gdjs.Puzzle_32PontoFugaCode.forEachIndex2 = 0;
+
+gdjs.Puzzle_32PontoFugaCode.forEachObjects2 = [];
+
+gdjs.Puzzle_32PontoFugaCode.forEachTemporary2 = null;
+
+gdjs.Puzzle_32PontoFugaCode.forEachTotalCount2 = 0;
+
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects4= [];
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects1= [];
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects2= [];
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects3= [];
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects4= [];
 
 
-gdjs.Puzzle_32ArteModernaCode.eventsList0 = function(runtimeScene) {
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber() < 1.5);
-}
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(13).setNumber(0);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(5);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber(14);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(16).setNumber(0.07);
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber() >= 1.5);
-}
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber() < 2.5);
-}
-}
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(13).setNumber(1);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(3);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber(8);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(16).setNumber(0.04);
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(12).getAsNumber() >= 2.5);
-}
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(13).setNumber(1);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(2);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber(4);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(16).setNumber(0.025);
-}
-}
-
-}
-
-
-};gdjs.Puzzle_32ArteModernaCode.eventsList1 = function(runtimeScene) {
+gdjs.Puzzle_32PontoFugaCode.eventsList0 = function(runtimeScene) {
 
 {
 
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(16).getAsNumber() < 1.5);
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").setString("teste_moderna");
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(1.8);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(1);
 }
 }
 
@@ -143,10 +127,17 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString() == "");
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(16).getAsNumber() >= 1.5);
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").setString(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").getAsString());
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(16).getAsNumber() < 2.5);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(1);
 }
 }
 
@@ -158,53 +149,54 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Sorteado").getAsBoolean();
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(16).getAsNumber() >= 2.5);
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").setString(gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)) + gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)) + gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)));
+{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(0.5);
 }
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Sorteado").setBoolean(true);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(1).setBoolean(true);
+{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(0);
 }
 }
 
 }
 
 
-{
-
-
-let isConditionTrue_0 = false;
-{
-gdjs.copyArray(runtimeScene.getObjects("NumeroArte"), gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").getAsString());
-}
-}
-}
-
-}
-
-
-};gdjs.Puzzle_32ArteModernaCode.eventsList2 = function(runtimeScene) {
+};gdjs.Puzzle_32PontoFugaCode.eventsList1 = function(runtimeScene) {
 
 {
 
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Right");
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Layout").getAsString() == "");
+}
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].setX(gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].getX() + (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Layout").setString("PF_Rua01");
 }
+{runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Id").setString("teste");
 }
 }
 
 }
 
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.runtimeScene.createObjectsFromExternalLayout(runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Layout").getAsString(), 0, 0, 0);
+}
+}
+
+}
+
+
+};gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDMarcadorObjects2Objects = Hashtable.newFrom({"Marcador": gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2});
+gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDAlvoFugaObjects2Objects = Hashtable.newFrom({"AlvoFuga": gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2});
+gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDMarcadorObjects1Objects = Hashtable.newFrom({"Marcador": gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1});
+gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDAlvoFugaObjects1Objects = Hashtable.newFrom({"AlvoFuga": gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1});
+gdjs.Puzzle_32PontoFugaCode.eventsList2 = function(runtimeScene) {
 
 {
 
@@ -213,9 +205,9 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Left");
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].setX(gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].getX() - (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].setX(gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].getX() - (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
 }
 }
 }
@@ -228,11 +220,11 @@ gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Down");
+isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Right");
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].setY(gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].getY() + (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].setX(gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].getX() + (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
 }
 }
 }
@@ -247,9 +239,9 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Up");
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].setY(gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].getY() - (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].setY(gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].getY() - (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
 }
 }
 }
@@ -262,113 +254,11 @@ gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "e");
+isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Down");
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() + 90, 360));
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "q");
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() + 270, 360));
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "f");
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(1 - runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber());
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "t");
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(5).add(runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() / 400 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "r");
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(5).sub(runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() / 400 * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene));
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "o");
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(6).sub(85);
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber() < 85);
-}
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(255);
-}
-}
-
-}
-
-
-};gdjs.Puzzle_32ArteModernaCode.eventsList3 = function(runtimeScene) {
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() > 0);
-}
-if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2[i].getBehavior("Text").setText("A proporcao nao se encaixa... restam " + gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber()) + " tentativa(s).");
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].setY(gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].getY() + (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() * gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene)));
 }
 }
 }
@@ -380,72 +270,153 @@ gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32ArteModerna
 
 
 let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].setX(gdjs.evtTools.common.clamp((gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].getPointX("")), 0, 640));
+}
+}
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].setY(gdjs.evtTools.common.clamp((gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].getPointY("")), 0, 360));
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("AlvoFuga"), gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2);
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2);
+
+let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() <= 0);
+isConditionTrue_0 = gdjs.evtTools.object.distanceTest(gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDMarcadorObjects2Objects, gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDAlvoFugaObjects2Objects, (gdjs.RuntimeObject.getVariableNumber(((gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2[0].getVariables()).getFromIndex(0))) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() * 4, false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() == 1);
+}
 }
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1);
-gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects1[i].getBehavior("Text").setText("A composicao se rearranjou! Procure a proporcao de novo.");
+gdjs.copyArray(runtimeScene.getObjects("Linhas"), gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2[i].setOutlineColor("255;220;120");
 }
 }
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("AlvoFuga"), gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.distanceTest(gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDMarcadorObjects1Objects, gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDAlvoFugaObjects1Objects, (gdjs.RuntimeObject.getVariableNumber(((gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1[0].getVariables()).getFromIndex(0))) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() * 4, true);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("Linhas"), gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1[i].setOutlineColor("200;200;200");
+}
+}
+}
+
+}
+
+
+};gdjs.Puzzle_32PontoFugaCode.eventsList3 = function(runtimeScene) {
+
+};gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDMarcadorObjects2Objects = Hashtable.newFrom({"Marcador": gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2});
+gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDAlvoFugaObjects2Objects = Hashtable.newFrom({"AlvoFuga": gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2});
+gdjs.Puzzle_32PontoFugaCode.eventsList4 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Sorteado").getAsBoolean();
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").setString(gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)) + gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)) + gdjs.evtTools.common.toString(gdjs.randomInRange(0, 9)));
+}
+{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Sorteado").setBoolean(true);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+/* Reuse gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2 */
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2[i].getBehavior("Text").setText("As linhas se encontram! No ponto de fuga surge um numero: " + runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").getAsString());
+}
+}
+}
+
+}
+
+
+};gdjs.Puzzle_32PontoFugaCode.eventsList5 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString() != "");
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.Puzzle_32PontoFugaCode.eventsList4(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDMarcadorObjects1Objects = Hashtable.newFrom({"Marcador": gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1});
+gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDAlvoFugaObjects1Objects = Hashtable.newFrom({"AlvoFuga": gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1});
+gdjs.Puzzle_32PontoFugaCode.eventsList6 = function(runtimeScene) {
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("AlvoFuga"), gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2);
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.distanceTest(gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDMarcadorObjects2Objects, gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDAlvoFugaObjects2Objects, (gdjs.RuntimeObject.getVariableNumber(((gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2[0].getVariables()).getFromIndex(0))) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber(), false);
+if (isConditionTrue_0) {
+/* Reuse gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("Linhas"), gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2);
+/* Reuse gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2);
 {runtimeScene.getScene().getVariables().getFromIndex(1).setBoolean(true);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
-}
-{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(0);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(0);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(1);
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].setPosition(320,180);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[i].setPosition((( gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2.length === 0 ) ? 0 :gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2[0].getPointX("")),(( gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2.length === 0 ) ? 0 :gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2[0].getPointY("")));
 }
 }
-}
-
-}
-
-
-};gdjs.Puzzle_32ArteModernaCode.eventsList4 = function(runtimeScene) {
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() == runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Angulo").getAsNumber());
-}
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() == runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Espelhado").getAsNumber());
-}
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() <= runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber());
-}
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(11).getAsNumber() <= runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber());
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2[i].hide(false);
 }
 }
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2[i].setOutlineColor("120;255;160");
 }
 }
-if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2);
-gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2);
-{runtimeScene.getScene().getVariables().getFromIndex(0).setBoolean(true);
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2[i].setPosition(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber(),runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").getAsNumber());
-}
-}
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Escala").getAsNumber());
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2[i].getBehavior("Text").setText("A espiral cruza todos os angulos... no centro esta o numero " + runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Codigo").getAsString());
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2[i].getBehavior("Text").setText("As linhas se encontram!");
 }
 }
 {runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Status").setString("resolvido");
@@ -454,6 +425,9 @@ gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32ArteModerna
 }
 {gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "fim");
 }
+
+{ //Subevents
+gdjs.Puzzle_32PontoFugaCode.eventsList5(runtimeScene);} //End of subevents
 }
 
 }
@@ -461,23 +435,24 @@ gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32ArteModerna
 
 {
 
+gdjs.copyArray(runtimeScene.getObjects("AlvoFuga"), gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
-}
+isConditionTrue_0 = gdjs.evtTools.object.distanceTest(gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDMarcadorObjects1Objects, gdjs.Puzzle_32PontoFugaCode.mapOfGDgdjs_9546Puzzle_959532PontoFugaCode_9546GDAlvoFugaObjects1Objects, (gdjs.RuntimeObject.getVariableNumber(((gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1.length === 0 ) ? gdjs.VariablesContainer.badVariablesContainer : gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1[0].getVariables()).getFromIndex(0))) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber(), true);
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(2).sub(1);
+gdjs.copyArray(runtimeScene.getObjects("TextoPuzzle"), gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects1);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects1.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects1[i].getBehavior("Text").setText("As linhas nao se encontram ai...");
+}
+}
 }
 
-{ //Subevents
-gdjs.Puzzle_32ArteModernaCode.eventsList3(runtimeScene);} //End of subevents
-}
-
 }
 
 
-};gdjs.Puzzle_32ArteModernaCode.eventsList5 = function(runtimeScene) {
+};gdjs.Puzzle_32PontoFugaCode.eventsList7 = function(runtimeScene) {
 
 {
 
@@ -488,7 +463,7 @@ isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Puzzle_32ArteModernaCode.eventsList0(runtimeScene);} //End of subevents
+gdjs.Puzzle_32PontoFugaCode.eventsList0(runtimeScene);} //End of subevents
 }
 
 }
@@ -500,79 +475,14 @@ gdjs.Puzzle_32ArteModernaCode.eventsList0(runtimeScene);} //End of subevents
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
-if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(0).setBoolean(false);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(2).setNumber(runtimeScene.getScene().getVariables().getFromIndex(14).getAsNumber());
-}
-{runtimeScene.getScene().getVariables().getFromIndex(3).setNumber(0);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(4).setNumber(0);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(1);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(6).setNumber(255);
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].setPosition(320,180);
-}
-}
-
-{ //Subevents
-gdjs.Puzzle_32ArteModernaCode.eventsList1(runtimeScene);} //End of subevents
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getScene().getVariables().getFromIndex(1).getAsBoolean();
-}
 if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(1).setBoolean(false);
 }
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Angulo").setNumber(gdjs.randomInRange(0, 3) * 90);
-}
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Espelhado").setNumber(gdjs.randomInRange(0, 1) * runtimeScene.getScene().getVariables().getFromIndex(13).getAsNumber());
-}
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Escala").setNumber(gdjs.randomInRange(70, 90) / 100);
-}
-{runtimeScene.getScene().getVariables().getFromIndex(8).setNumber((326 * (1 - gdjs.evtTools.common.mod(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Angulo").getAsNumber(), 180) / 90) + 201 * gdjs.evtTools.common.mod(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Angulo").getAsNumber(), 180) / 90) / 2 * runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Escala").getAsNumber());
-}
-{runtimeScene.getScene().getVariables().getFromIndex(9).setNumber((201 * (1 - gdjs.evtTools.common.mod(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Angulo").getAsNumber(), 180) / 90) + 326 * gdjs.evtTools.common.mod(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Angulo").getAsNumber(), 180) / 90) / 2 * runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Escala").getAsNumber());
-}
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").setNumber(Math.round(gdjs.randomFloatInRange(26 + runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber(), 614 - runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber())));
-}
-{runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").setNumber(Math.round(gdjs.randomFloatInRange(26 + runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber(), 334 - runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber())));
-}
+{runtimeScene.getScene().getVariables().getFromIndex(2).setBoolean(false);
 }
 
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-{
-gdjs.copyArray(runtimeScene.getObjects("Composicao"), gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1[i].setPosition(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber(),runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").getAsNumber());
-}
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1[i].setAngle(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Angulo").getAsNumber());
-}
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1[i].getBehavior("Scale").setScale(runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Escala").getAsNumber());
-}
-}
+{ //Subevents
+gdjs.Puzzle_32PontoFugaCode.eventsList1(runtimeScene);} //End of subevents
 }
 
 }
@@ -583,30 +493,24 @@ gdjs.copyArray(runtimeScene.getObjects("Composicao"), gdjs.Puzzle_32ArteModernaC
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Espelhado").getAsNumber() == 1);
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(2).getAsBoolean();
 }
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Composicao"), gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1[i].flipX(true);
+gdjs.copyArray(runtimeScene.getObjects("AlvoFuga"), gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Linhas"), gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1);
+{runtimeScene.getScene().getVariables().getFromIndex(2).setBoolean(true);
+}
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1[i].hide();
 }
 }
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1[i].setPosition(320,180);
 }
-
 }
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Espelhado").getAsNumber() == 0);
-}
-if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Composicao"), gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1[i].flipX(false);
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1[i].setOutlineColor("200;200;200");
 }
 }
 }
@@ -621,7 +525,7 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "LShift");
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(30);
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(30);
 }
 }
 
@@ -635,7 +539,7 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "LShift"));
 if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(7).setNumber(140);
+{runtimeScene.getScene().getVariables().getFromIndex(0).setNumber(150);
 }
 }
 
@@ -647,12 +551,12 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(1).getAsBoolean();
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Puzzle_32ArteModernaCode.eventsList2(runtimeScene);} //End of subevents
+gdjs.Puzzle_32PontoFugaCode.eventsList2(runtimeScene);} //End of subevents
 }
 
 }
@@ -660,30 +564,21 @@ gdjs.Puzzle_32ArteModernaCode.eventsList2(runtimeScene);} //End of subevents
 
 {
 
+gdjs.copyArray(runtimeScene.getObjects("Ancora"), gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects1);
 
+for (gdjs.Puzzle_32PontoFugaCode.forEachIndex2 = 0;gdjs.Puzzle_32PontoFugaCode.forEachIndex2 < gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects1.length;++gdjs.Puzzle_32PontoFugaCode.forEachIndex2) {
+gdjs.copyArray(runtimeScene.getObjects("Linhas"), gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2);
+gdjs.copyArray(runtimeScene.getObjects("Marcador"), gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2);
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2.length = 0;
+
+
+gdjs.Puzzle_32PontoFugaCode.forEachTemporary2 = gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects1[gdjs.Puzzle_32PontoFugaCode.forEachIndex2];
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2.push(gdjs.Puzzle_32PontoFugaCode.forEachTemporary2);
 let isConditionTrue_0 = false;
-{
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber(), 0.5, 1.1));
+if (true) {
+{for(var i = 0, len = gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2.length ;i < len;++i) {
+    gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2[i].drawLineV2((( gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2.length === 0 ) ? 0 :gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2[0].getPointX("")), (( gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2.length === 0 ) ? 0 :gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2[0].getPointY("")), (( gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length === 0 ) ? 0 :gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[0].getPointX("")), (( gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length === 0 ) ? 0 :gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2[0].getPointY("")), 1);
 }
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].setX(gdjs.evtTools.common.clamp((gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].getPointX("")), 24, 616));
-}
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].setY(gdjs.evtTools.common.clamp((gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].getPointY("")), 24, 336));
-}
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].setAngle(runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
-}
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].getBehavior("Scale").setScale(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber());
-}
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].getBehavior("Opacity").setOpacity(runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber());
 }
 }
 }
@@ -696,106 +591,18 @@ gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() == 1);
-}
-if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].flipX(true);
-}
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() == 0);
-}
-if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[i].flipX(false);
-}
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-{
-gdjs.copyArray(runtimeScene.getObjects("Composicao"), gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1);
-gdjs.copyArray(runtimeScene.getObjects("Espiral"), gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1);
-gdjs.copyArray(runtimeScene.getObjects("NumeroArte"), gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1);
-{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(Math.sqrt(((( gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[0].getPointX("")) - runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber()) * ((( gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[0].getPointX("")) - runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosX").getAsNumber()) + ((( gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[0].getPointY("")) - runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").getAsNumber()) * ((( gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1[0].getPointY("")) - runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("PosY").getAsNumber())));
-}
-{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(Math.abs(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() - runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Escala").getAsNumber()));
-}
-{runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(0);
-}
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1[i].setPosition((( gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1[0].getPointX("Olho")) - (gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1[i].getWidth()) / 2,(( gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length === 0 ) ? 0 :gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1[0].getPointY("Olho")) - (gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1[i].getHeight()) / 2);
-}
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() == runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Angulo").getAsNumber());
-}
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() == runtimeScene.getGame().getVariables().getFromIndex(11).getChild(runtimeScene.getGame().getVariables().getFromIndex(10).getChild("Segredo").getAsString()).getChild("Espelhado").getAsNumber());
-}
-}
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(gdjs.evtTools.common.clamp(255 - runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() * 12 - runtimeScene.getScene().getVariables().getFromIndex(11).getAsNumber() * 3000, 0, 255));
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-{
-gdjs.copyArray(runtimeScene.getObjects("NumeroArte"), gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1);
-{for(var i = 0, len = gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1.length ;i < len;++i) {
-    gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1[i].getBehavior("Opacity").setOpacity(runtimeScene.getScene().getVariables().getFromIndex(12).getAsNumber());
-}
-}
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(1).getAsBoolean();
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 {let isConditionTrue_1 = false;
 isConditionTrue_0 = false;
+{
+isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "z");
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
 {
 isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Return");
 if(isConditionTrue_1) {
@@ -809,19 +616,13 @@ if(isConditionTrue_1) {
 }
 }
 {
-isConditionTrue_1 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "z");
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
 }
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Puzzle_32ArteModernaCode.eventsList4(runtimeScene);} //End of subevents
+gdjs.Puzzle_32PontoFugaCode.eventsList6(runtimeScene);} //End of subevents
 }
 
 }
@@ -832,11 +633,11 @@ gdjs.Puzzle_32ArteModernaCode.eventsList4(runtimeScene);} //End of subevents
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+{isConditionTrue_0 = runtimeScene.getScene().getVariables().getFromIndex(1).getAsBoolean();
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "fim") >= 2.5;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "fim") >= 1.2;
 }
 if (isConditionTrue_0) {
 {gdjs.evtTools.runtimeScene.popScene(runtimeScene);
@@ -851,7 +652,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(1).getAsBoolean();
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -869,111 +670,199 @@ if (isConditionTrue_0) {
 
 };
 
-gdjs.Puzzle_32ArteModernaCode.func = function(runtimeScene) {
+gdjs.Puzzle_32PontoFugaCode.func = function(runtimeScene) {
 runtimeScene.getOnceTriggers().startNewFrame();
 
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects4.length = 0;
 
-gdjs.Puzzle_32ArteModernaCode.eventsList5(runtimeScene);
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFundoModernoObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDComposicaoObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDNumeroArteObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDEspiralObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoPuzzleObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTextoAjudaObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDPlayerObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDObstacleObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSensorObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDInterativoObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogBoxObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDDialogTextObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDTransicaoObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDFadeObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDSombraObjects3.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects1.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects2.length = 0;
-gdjs.Puzzle_32ArteModernaCode.GDLuzLanternaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.eventsList7(runtimeScene);
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoRua01Objects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFundoQuadro01Objects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAncoraObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDAlvoFugaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDMarcadorObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLinhasObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTextoPuzzleObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPlayerObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDObstacleObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSensorObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDInterativoObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogBoxObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDDialogTextObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDTransicaoObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDFadeObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDSombraObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzLanternaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDVigiaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDPontoRotaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzVigiaObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDCameraObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDLuzCameraObjects4.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects1.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects2.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects3.length = 0;
+gdjs.Puzzle_32PontoFugaCode.GDRetratoDialogoObjects4.length = 0;
 
 
 return;
 
 }
 
-gdjs['Puzzle_32ArteModernaCode'] = gdjs.Puzzle_32ArteModernaCode;
+gdjs['Puzzle_32PontoFugaCode'] = gdjs.Puzzle_32PontoFugaCode;
