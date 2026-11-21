@@ -1,5 +1,5 @@
 {
-    "activeFile": "mapas_oficial/interiores/casa_alvaro.tmj",
+    "activeFile": "mapas_oficial/interiores/loja_livraria.tmj",
     "expandedProjectPaths": [
         "mapas_oficial",
         ".",
@@ -408,7 +408,7 @@
         },
         "mapas_oficial/interior_atlas.tsx": {
             "dynamicWrapping": false,
-            "scaleInDock": 1
+            "scaleInDock": 2
         },
         "mapas_oficial/interiores/casa_alvaro.tmj": {
             "scale": 3.816964285714286,
@@ -424,6 +424,14 @@
             "viewCenter": {
                 "x": 160.07485380116958,
                 "y": 112.13099415204677
+            }
+        },
+        "mapas_oficial/interiores/loja_livraria.tmj": {
+            "scale": 8,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 165.5,
+                "y": 114.75
             }
         },
         "mapas_oficial/mapa_pequeno.tmj": {
@@ -487,11 +495,11 @@
     "map.tileWidth": 16,
     "map.width": 2,
     "openFiles": [
-        "mapas_oficial/interiores/casa_alvaro.tmj",
-        "mapas_oficial/interiores/casa_benedito.tmj"
+        "mapas_oficial/interiores/loja_livraria.tmj"
     ],
     "project": "sem título.tiled-project",
     "recentFiles": [
+        "mapas_oficial/interiores/loja_livraria.tmj",
         "mapas_oficial/interiores/casa_benedito.tmj",
         "mapas_oficial/interiores/casa_alvaro.tmj",
         "mapas_oficial/cidade_compacta.tmj",
@@ -502,8 +510,7 @@
         "mapas_oficial/mapa_pequeno.tmj",
         "mapa_bairro.tmj",
         "mapa_cidade.tmj",
-        "mapa_floor.tmx",
-        "mapa_floor.tmj"
+        "mapa_floor.tmx"
     ],
     "tileset.embedInMap": true,
     "tileset.lastUsedFilter": "Todos os Ficheiros(*)",
