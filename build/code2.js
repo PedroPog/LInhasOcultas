@@ -778,13 +778,90 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "#~creditos~logo~LINHAS OCULTAS~Obrigado por jogar!");
 }
-{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "NOSSA EQUIPE~creditos~pedro~Pedro");
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "NOSSA EQUIPE~creditos~pedro~Pedro Henrique Vieira — Dev.");
 }
-{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "NOSSA EQUIPE~creditos~gui~Gui");
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "NOSSA EQUIPE~creditos~gui~Guilherme Fabiano — Design");
+}
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "NOSSA EQUIPE~creditos~rawany~Rawany — Roteirista");
+}
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "NOSSA EQUIPE~creditos~joao~Joao Victor Leal — Design");
 }
 {gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "~creditos~logo~Linhas Ocultas - projeto da FATEC. Tente outras escolhas: existem três finais!");
 }
-{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), ">~menu");
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(20).getAsString() == "teste_finais");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "?~creditos~logo~[MODO TESTE] Escolha qual final deseja ver:~Final 1: Clássico (TCC)~Outros finais (Incógnita / Abandono)~teste_finais_1~teste_finais_2");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(20).getAsString() == "teste_finais_1");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), ">~ir~final_classico");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(20).getAsString() == "teste_finais_2");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), "?~creditos~logo~[MODO TESTE] Escolha entre os outros finais:~Final 2: Incógnita (com Criptex)~Final 3: Abandono~teste_finais_incognita~teste_finais_abandono");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(20).getAsString() == "teste_finais_incognita");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), ">~ir~final_incognita");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(20).getAsString() == "teste_finais_abandono");
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.variable.valuePush(runtimeScene.getScene().getVariables().getFromIndex(0), ">~ir~final_abandono");
 }
 }
 

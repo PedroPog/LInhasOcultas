@@ -536,7 +536,7 @@ gdjs.copyArray(runtimeScene.getObjects("TextoPainel"), gdjs.Menu_32PrincipalCode
 {runtimeScene.getScene().getVariables().getFromIndex(1).setNumber(2);
 }
 {for(var i = 0, len = gdjs.Menu_32PrincipalCode.GDTextoPainelObjects2.length ;i < len;++i) {
-    gdjs.Menu_32PrincipalCode.GDTextoPainelObjects2[i].getBehavior("Text").setText("CRÉDITOS" + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "Linhas Ocultas" + gdjs.evtTools.string.newLine() + "Projeto FATEC" + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "Equipe: Pedro Henrique, Rawany, Joao Victor Leal, Guilherme Fabiano" + gdjs.evtTools.string.newLine() + "Roteiro: Rawany e IA" + gdjs.evtTools.string.newLine() + "Arte: Guilherme, Joao e IA" + gdjs.evtTools.string.newLine() + "Programação: Pedro e IA" + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "Feito com GDevelop." + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "[Esc] voltar");
+    gdjs.Menu_32PrincipalCode.GDTextoPainelObjects2[i].getBehavior("Text").setText("CRÉDITOS" + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "Linhas Ocultas - Projeto FATEC" + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "Nossa Equipe:" + gdjs.evtTools.string.newLine() + "Pedro Henrique Vieira — Dev." + gdjs.evtTools.string.newLine() + "Guilherme Fabiano — Design" + gdjs.evtTools.string.newLine() + "Rawany — Roteirista" + gdjs.evtTools.string.newLine() + "Joao Victor Leal — Design" + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "Feito com GDevelop." + gdjs.evtTools.string.newLine() + gdjs.evtTools.string.newLine() + "[Esc] voltar");
 }
 }
 }
