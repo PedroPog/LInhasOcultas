@@ -51,7 +51,7 @@ gdjs.Intro_32LogoCode.GDMiniTextoObjects1= [];
 gdjs.Intro_32LogoCode.GDMiniTextoObjects2= [];
 
 
-gdjs.Intro_32LogoCode.userFunc0xdf36f0 = function GDJSInlineCode(runtimeScene) {
+gdjs.Intro_32LogoCode.userFunc0xe030a8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 /*
  * Linhas Ocultas - Controle mobile (gamepad na tela)
@@ -506,7 +506,7 @@ gdjs.Intro_32LogoCode.eventsList0 = function(runtimeScene) {
 {
 
 
-gdjs.Intro_32LogoCode.userFunc0xdf36f0(runtimeScene);
+gdjs.Intro_32LogoCode.userFunc0xe030a8(runtimeScene);
 
 }
 
