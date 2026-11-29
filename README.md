@@ -34,7 +34,7 @@ Projeto desenvolvido para a **[SMAUGJam - 2026/2](https://itch.io/jam/smaugjam-2
 
 - **Web (Vercel):** [linhasocultas.vercel.app](https://linhasocultas.vercel.app/)
 - **Web (itch.io):** [pogdasminas.itch.io/linhas-ocultas](https://pogdasminas.itch.io/linhas-ocultas)
-- **Desktop (Windows e Linux):** Builds disponíveis na pasta [`build/`](build/) (ou na aba **Releases** do repositório):
+- **Desktop (Windows e Linux):** Builds disponíveis na aba **Releases** do repositório):
   - `LinhasOcultas-1_0_0-windows.exe` *(Instalador Windows)*
   - `LinhasOcultas-1_0_0-windows.zip` *(Portátil Windows)*
   - `LinhasOcultas-1_0_0-linux.AppImage` *(Linux AppImage)*
