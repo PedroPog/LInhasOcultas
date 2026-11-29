@@ -1,20 +1,21 @@
 {
-    "activeFile": "mapas_oficial/mapa_quarto.tmj",
+    "activeFile": "mapas_oficial/interiores/loja_livraria.tmj",
     "expandedProjectPaths": [
+        "mapas_oficial",
         ".",
-        "mapas_oficial"
+        "mapas_oficial/interiores"
     ],
     "file.lastUsedOpenFilter": "Todos os Ficheiros (*)",
     "fileStates": {
         "": {
-            "scaleInDock": 1.5,
+            "scaleInDock": 1,
             "scaleInEditor": 1
         },
         "mapa_bairro.tmj": {
             "scale": 2.2265625,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 320.44912280701755,
+                "x": 320.2245614035088,
                 "y": 191.77543859649126
             }
         },
@@ -33,11 +34,11 @@
             "scaleInDock": 2
         },
         "mapa_floor.tmj": {
-            "scale": 2.2265625,
-            "selectedLayer": 0,
+            "scale": 0.5,
+            "selectedLayer": 2,
             "viewCenter": {
-                "x": 320.44912280701755,
-                "y": 191.77543859649126
+                "x": 300,
+                "y": 442
             }
         },
         "mapa_floor.tmj#Tileset16": {
@@ -50,7 +51,7 @@
             "scale": 1,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 519,
+                "x": 518,
                 "y": 96
             }
         },
@@ -69,7 +70,7 @@
             "scale": 2.2265625,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 320.44912280701755,
+                "x": 320.2245614035088,
                 "y": 191.77543859649126
             }
         },
@@ -106,7 +107,7 @@
             "scale": 1,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 485.5,
+                "x": 485,
                 "y": 360
             }
         },
@@ -120,7 +121,7 @@
             "scale": 0.75,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 82,
+                "x": 81.33333333333337,
                 "y": -13.333333333333371
             }
         },
@@ -145,6 +146,50 @@
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "mapas_exportados/cidade_compacta.json": {
+            "scale": 1.1616847826086956,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 400.2807017543859,
+                "y": 367.56959064327486
+            }
+        },
+        "mapas_exportados/cidade_compacta.json#cidade_atlas": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/cidade_pequena.json": {
+            "scale": 0.653125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 640.0000000000001,
+                "y": 448.6124401913875
+            }
+        },
+        "mapas_exportados/cidade_pequena.json#cidade_pequena_atlas": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_bairro.json": {
+            "scale": 1.5239583333333333,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.21872863978126,
+                "y": 285.4408749145591
+            }
+        },
+        "mapas_exportados/mapa_bairro.json#Tileset16": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_cidade.json": {
+            "scale": 0.6862053571428571,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1120.6557803656237,
+                "y": 616.4335436861622
+            }
+        },
+        "mapas_exportados/mapa_cidade.json#Tileset16": {
+            "scaleInDock": 1
+        },
         "mapas_exportados/mapa_floor.json": {
             "scale": 0.8881510416666667,
             "selectedLayer": 0,
@@ -160,11 +205,64 @@
             "scale": 0.8015625,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 363.0409356725147,
-                "y": 276.33528265107213
+                "x": 363.0409356725146,
+                "y": 275.7115009746589
             }
         },
+        "mapas_exportados/mapa_oeste.json#Tileset16": {
+            "scaleInDock": 1
+        },
         "mapas_exportados/mapa_oeste.json#TilesetTeste": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_pequeno.tmj": {
+            "scale": 1.40625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 416,
+                "y": 303.64444444444445
+            }
+        },
+        "mapas_exportados/mapa_pequeno.tmj#cidadePequena": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_quarto.json": {
+            "scale": 4.453125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 128.00000000000003,
+                "y": 95.88771929824563
+            }
+        },
+        "mapas_exportados/mapa_quarto.json#cidadePequena": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_quarto.json#tileset_quarto_completo": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_quarto.tmj": {
+            "scale": 4.453125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 128.00000000000003,
+                "y": 95.88771929824563
+            }
+        },
+        "mapas_exportados/mapa_quarto.tmj#cidadePequena": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_quarto.tmj#tileset_quarto_completo": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/mapa_street.json": {
+            "scale": 1.1842105263157896,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 484.711111111111,
+                "y": 361.42222222222216
+            }
+        },
+        "mapas_exportados/mapa_street.json#Tileset16": {
             "scaleInDock": 1
         },
         "mapas_exportados/mapa_teste.json": {
@@ -175,8 +273,11 @@
             "selectedLayer": 2,
             "viewCenter": {
                 "x": 300,
-                "y": 130
+                "y": 129.33333333333326
             }
+        },
+        "mapas_exportados/mapa_teste.json#Tileset16": {
+            "scaleInDock": 1
         },
         "mapas_exportados/mapa_teste.json#TilesetTeste": {
             "scaleInDock": 1
@@ -192,24 +293,60 @@
         "mapas_exportados/mapa_teste.tmx#TilesetTeste": {
             "scaleInDock": 1
         },
-        "mapas_oficial/CidadePequena.tmj": {
-            "scale": 1,
+        "mapas_exportados/museu_andar1.json": {
+            "scale": 1.484375,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 640,
-                "y": 448
+                "x": 447.99999999999994,
+                "y": 287.6631578947368
+            }
+        },
+        "mapas_exportados/museu_andar1.json#MuseuTileset": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/museu_andar2.json": {
+            "scale": 1.484375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 447.99999999999994,
+                "y": 287.6631578947368
+            }
+        },
+        "mapas_exportados/museu_andar2.json#MuseuTileset": {
+            "scaleInDock": 1
+        },
+        "mapas_exportados/street_oficial.json": {
+            "scale": 0.8096590909090909,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 800.3368421052633,
+                "y": 527.382456140351
+            }
+        },
+        "mapas_exportados/street_oficial.json#street_atlas": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/CidadePequena.tmj": {
+            "scale": 0.33,
+            "selectedLayer": -1,
+            "viewCenter": {
+                "x": 433.33333333333337,
+                "y": -86.36363636363649
             }
         },
         "mapas_oficial/CidadePequena.tmj#Sidewalk": {
+            "dynamicWrapping": false,
             "scaleInDock": 1
         },
         "mapas_oficial/CidadePequena.tmj#TimeMap Street": {
             "scaleInDock": 1
         },
         "mapas_oficial/CidadePequena.tmj#colisao": {
+            "dynamicWrapping": false,
             "scaleInDock": 1
         },
         "mapas_oficial/CidadePequena.tmj#predios": {
+            "dynamicWrapping": true,
             "scaleInDock": 1
         },
         "mapas_oficial/Street.tmj": {
@@ -220,7 +357,7 @@
             "selectedLayer": 3,
             "viewCenter": {
                 "x": 800,
-                "y": 526.6666666666667
+                "y": 527.3333333333333
             }
         },
         "mapas_oficial/Street.tmj#Sidewalk": {
@@ -233,8 +370,8 @@
             "scale": 1.1875,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 480.42105263157896,
-                "y": 137.26315789473685
+                "x": 480.84210526315786,
+                "y": 136.84210526315792
             }
         },
         "mapas_oficial/Street_backup_original.tmj#Sidewalk": {
@@ -243,47 +380,140 @@
         "mapas_oficial/Street_backup_original.tmj#TimeMap Street": {
             "scaleInDock": 1
         },
-        "mapas_oficial/mapa_quarto.tmj": {
+        "mapas_oficial/cidade_atlas.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "mapas_oficial/cidade_compacta.tmj": {
             "scale": 4,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 415.75,
+                "y": 70.5
+            }
+        },
+        "mapas_oficial/cidade_decoracao.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "mapas_oficial/cidade_predios.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "mapas_oficial/colisao.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "mapas_oficial/interior_atlas.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 2
+        },
+        "mapas_oficial/interiores/casa_alvaro.tmj": {
+            "scale": 3.816964285714286,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 160.07485380116958,
+                "y": 112.13099415204677
+            }
+        },
+        "mapas_oficial/interiores/casa_benedito.tmj": {
+            "scale": 3.816964285714286,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 160.07485380116958,
+                "y": 112.13099415204677
+            }
+        },
+        "mapas_oficial/interiores/loja_livraria.tmj": {
+            "scale": 8,
             "selectedLayer": 4,
             "viewCenter": {
-                "x": 91.5,
+                "x": 165.5,
                 "y": 114.75
             }
         },
+        "mapas_oficial/mapa_pequeno.tmj": {
+            "expandedObjectLayers": [
+                8
+            ],
+            "scale": 1,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 528,
+                "y": 206
+            }
+        },
+        "mapas_oficial/mapa_pequeno.tmj#cidadePequena": {
+            "scaleInDock": 1,
+            "scaleInEditor": 2
+        },
+        "mapas_oficial/mapa_pequeno.tmj#cidade_pequena": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/mapa_pequeno_original.tmj": {
+            "scale": 2.1374999999999997,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 279.766081871345,
+                "y": 199.76608187134508
+            }
+        },
+        "mapas_oficial/mapa_pequeno_original.tmj#cidadePequena": {
+            "scaleInDock": 1
+        },
+        "mapas_oficial/mapa_quarto.tmj": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 4,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 134.5,
+                "y": 88.5
+            }
+        },
+        "mapas_oficial/mapa_quarto.tmj#cidadePequena": {
+            "scaleInDock": 1
+        },
         "mapas_oficial/mapa_quarto.tmj#tileset_quarto_completo": {
-            "scaleInDock": 2
+            "scaleInDock": 3,
+            "scaleInEditor": 4
+        },
+        "mapas_oficial/npcs.tsx": {
+            "scaleInDock": 1
         }
     },
     "last.exportedFilePath": "D:/projeto fatec/LInhasOcultas/Mapas/mapas_exportados",
-    "last.externalTilesetPath": "D:/projeto fatec/LInhasOcultas/Smaug 1/Tilemap",
+    "last.externalTilesetPath": "D:/projeto fatec/LInhasOcultas/assets",
     "last.imagePath": "D:/projeto fatec/LInhasOcultas/Smaug 1/Tilemap",
-    "map.height": 45,
+    "map.height": 2,
     "map.lastUsedExportFilter": "Arquivos de mapa JSON (*.tmj *.json)",
     "map.lastUsedFormat": "json",
     "map.tileHeight": 16,
     "map.tileWidth": 16,
-    "map.width": 60,
+    "map.width": 2,
     "openFiles": [
-        "mapas_oficial/mapa_quarto.tmj"
+        "mapas_oficial/interiores/loja_livraria.tmj"
     ],
     "project": "sem título.tiled-project",
     "recentFiles": [
+        "mapas_oficial/interiores/loja_livraria.tmj",
+        "mapas_oficial/interiores/casa_benedito.tmj",
+        "mapas_oficial/interiores/casa_alvaro.tmj",
+        "mapas_oficial/cidade_compacta.tmj",
+        "mapas_oficial/cidade_atlas.tsx",
+        "mapas_oficial/cidade_predios.tsx",
         "mapas_oficial/mapa_quarto.tmj",
-        "mapas_oficial/CidadePequena.tmj",
-        "mapas_oficial/Street.tmj",
-        "mapa_cidade.tmj",
-        "mapa_teste.tmx",
-        "mapa_teste.tmj",
-        "mapa_quarto.tmj",
-        "mapa_oeste.tmx",
-        "mapa_oeste.tmj",
-        "mapa_floor.tmj",
+        "mapas_oficial/mapa_pequeno_original.tmj",
+        "mapas_oficial/mapa_pequeno.tmj",
         "mapa_bairro.tmj",
-        "mapas_oficial/Street_backup_original.tmj"
+        "mapa_cidade.tmj",
+        "mapa_floor.tmx"
     ],
     "tileset.embedInMap": true,
-    "tileset.lastUsedFilter": "Todos os Ficheiros (*)",
+    "tileset.lastUsedFilter": "Todos os Ficheiros(*)",
     "tileset.tileSize": {
         "height": 16,
         "width": 16
